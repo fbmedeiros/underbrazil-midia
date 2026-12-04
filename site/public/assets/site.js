@@ -3,7 +3,7 @@
 const UB = {
   instagram: 'https://www.instagram.com/underbrazil.com.br/',
   playlistOficial: '', // link do Spotify da playlist oficial (a criar)
-  playlistRadar: '',   // link do Spotify da playlist Radar (a criar)
+  playlistRadar: 'https://open.spotify.com/playlist/6ovwJzFbCJMwEgfrf5AXxH', // Radar Under · Nova Geração do Punk BR
   // Endpoint do serviço de newsletter (ex.: Buttondown: https://buttondown.com/api/emails/embed-subscribe/USUARIO)
   newsletterAction: '',
 };
