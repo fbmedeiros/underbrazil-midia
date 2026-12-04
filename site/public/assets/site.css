@@ -659,3 +659,4 @@ html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shado
 .ticket:not([aria-disabled="true"]):hover{transform:translateY(-4px)}
 .t-x{display:none}
 @media (max-width:860px){.mural{padding:0;gap:16px}.t-under,.t-radar{transform:none}}
+.hero .acoes{margin-top:40px}
