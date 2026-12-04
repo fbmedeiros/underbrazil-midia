@@ -164,3 +164,8 @@ a{color:inherit}
 @media (max-width:760px){.pl.grunge-pl{flex-direction:row;align-items:center;min-height:220px;padding:24px 22px}.pl.grunge-pl .pl-txt{max-width:64%}.pl.grunge-pl .sticker{width:110px}}
 .rodape .marcas{display:flex;align-items:center;gap:14px}
 .rodape .mini-gato{width:46px;transform:rotate(8deg)}
+.pl.amarela.radar-am{min-height:280px;align-items:center;padding:32px 36px}
+.pl.amarela.radar-am .titulo{font-size:clamp(34px,3.4vw,48px)}
+.pl.amarela.radar-am p{margin-top:8px}
+.pl.amarela.radar-am .acao{display:inline-block;margin-top:18px}
+@media (max-width:760px){.pl.amarela.radar-am{min-height:220px;padding:24px 22px}}
