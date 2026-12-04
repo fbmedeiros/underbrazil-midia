@@ -643,3 +643,12 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 .hero h1 .faixa-am{display:inline-block;background:#F2C94C;color:#0c0c0c;padding:.06em .16em .02em;margin-top:.08em;transform:rotate(-1.2deg);transform-origin:0 50%;text-shadow:none!important;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .hero h1 .faixa-am .m-pal{color:#0c0c0c}
 html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shadow:none!important}
+/* ingressos v2: borda suave, fonte da casa, título em faixa torta */
+.t-papel{border-radius:2px}
+.t-kicker{font:600 11px/1 Inter;letter-spacing:.12em}
+.t-txt{font:400 15px/1.5 Inter}
+.t-preco{font:700 12px/1 Inter;letter-spacing:.04em;text-transform:uppercase}
+.t-titulo{display:block;margin:14px 0 12px}
+.t-titulo span{display:inline-block;font:900 clamp(30px,3vw,46px)/1 Hubot,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;background:#F2C94C;color:#0c0c0c;padding:.08em .18em .02em;transform:rotate(-1.2deg);transform-origin:0 50%}
+.t-radar .t-titulo span{background:#0c0c0c;color:#FFFBF4}
+@media (max-width:860px){.t-titulo span{font-size:clamp(28px,9vw,38px)}}
