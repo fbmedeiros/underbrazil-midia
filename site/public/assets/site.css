@@ -276,3 +276,4 @@ a{color:inherit}
 .posts span{font:500 18px/1.25 Inter;letter-spacing:-.005em;margin-top:12px}
 .posts small{font-size:14px;margin-top:4px}
 @media (max-width:820px){.tile h3{font-size:21px}.tile p{font-size:15px}.posts span{font-size:16px}}
+.pl.grunge-pl:not([aria-disabled="true"]):hover .acao{background:#F2C94C;color:#0B0B0B;background-size:auto;animation:none}

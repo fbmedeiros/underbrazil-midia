@@ -2,7 +2,7 @@
 // Quando a playlist ou a newsletter existirem, basta preencher aqui: o site inteiro atualiza.
 const UB = {
   instagram: 'https://www.instagram.com/underbrazil.com.br/',
-  playlistOficial: '', // link do Spotify da playlist oficial (a criar)
+  playlistOficial: 'https://open.spotify.com/playlist/4h7IZQ8RJIZIpSqDhNmvs2', // UnderBrazil · Punk Rock Brazuca
   playlistRadar: 'https://open.spotify.com/playlist/6ovwJzFbCJMwEgfrf5AXxH', // Radar Under · Nova Geração do Punk BR
   // Endpoint do serviço de newsletter (ex.: Buttondown: https://buttondown.com/api/emails/embed-subscribe/USUARIO)
   newsletterAction: '',
