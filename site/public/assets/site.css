@@ -360,3 +360,14 @@ body{animation:entra .8s var(--ease) both}
 .rodape .links h3::after{content:none}
 .rodape .news h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 .rodape .news p{margin-top:0}
+/* 04/12: hover sem blur. Em qualquer grupo de links, os vizinhos caem para 20% de opacidade */
+@media (hover:hover){
+  .topo nav:hover a:not(:hover),.rodape .links:hover li a:not(:hover){filter:none}
+  .topo nav a,.rodape .links li a,.tiles > .tile,.posts > a,.duas > .pl,.fontes li a{transition:opacity .35s var(--ease),background-size .45s var(--ease),transform .5s var(--ease)}
+  .topo nav:hover a:not(:hover),
+  .rodape .links:hover li a:not(:hover),
+  .tiles:hover > .tile:not(:hover),
+  .posts:hover > a:not(:hover),
+  .duas:hover > .pl:not(:hover),
+  .fontes:hover li a:not(:hover){opacity:.2}
+}
