@@ -349,3 +349,9 @@ a{color:inherit}
 .rodape .base-txt{grid-column:1/-1}
 @media (max-width:900px){.rodape .links a{font-size:15px}}
 .rodape .base-txt{text-transform:none;letter-spacing:0;font-size:12px}.rodape .credito a{letter-spacing:0}
+/* Carregamento: a página entra num fade e a foto da capa assenta devagar (04/12) */
+body{animation:entra .8s var(--ease) both}
+@keyframes entra{from{opacity:0}to{opacity:1}}
+.hero > img{animation:assenta 1.8s var(--ease) both}
+@keyframes assenta{from{transform:scale(1.06)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){body,.hero > img{animation:none}}
