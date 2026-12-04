@@ -243,3 +243,7 @@ a{color:inherit}
 .capa-disco figcaption{font-size:12px;color:var(--cinza);margin-top:10px;line-height:1.45}
 /* abertura de matéria no celular: largura inteira da foto, sem corte lateral */
 @media (max-width:820px){.mat-hero{height:auto;min-height:0;aspect-ratio:4/3}}
+/* abertura com foto de arquivo pequena: mostra no tamanho real, sem ampliar */
+.mat-hero.contida{height:auto;min-height:0;aspect-ratio:auto;padding-bottom:16px}
+.mat-hero.contida > img{position:relative;inset:auto;display:block;width:100%;max-width:960px;margin:0 auto;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 12%}
+@media (max-width:820px){.mat-hero.contida{aspect-ratio:auto}.mat-hero.contida > img{aspect-ratio:4/3}.mat-hero.contida .cred{position:static;display:block;padding:10px var(--gut) 6px}}
