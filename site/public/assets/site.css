@@ -178,3 +178,7 @@ a{color:inherit}
 .consent a{color:#d6d0c6}
 @media (max-width:900px){.rodape .grade{grid-template-columns:minmax(0,1fr);gap:48px}.rodape .grade>.news{grid-column:auto}.rodape .links{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}}
 @media (min-width:901px){.rodape .grade{grid-template-columns:minmax(0,420px) auto}.rodape .links{grid-template-columns:repeat(3,auto);gap:56px}.rodape .links li{white-space:nowrap}}
+/* Marca horizontal (Felipe, 04/12) */
+.topo .marca img{height:30px;width:auto}
+.rodape .base .marcas img{width:220px;height:auto}
+@media (max-width:820px){.topo .marca img{height:24px}.rodape .base .marcas img{width:180px}}
