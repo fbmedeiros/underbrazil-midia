@@ -31,23 +31,25 @@ float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   vec2 uv=vec2(v.x,1.-v.y);
   // ondas leves com a velocidade do scroll
-  uv.x+=sin(uv.y*9.+time*2.)*vel*.012;
-  uv.y+=sin(uv.x*7.-time*1.5)*vel*.01;
+  uv.x+=sin(uv.y*9.+time*2.)*vel*.006;
+  uv.y+=sin(uv.x*7.-time*1.5)*vel*.005;
   // lente no mouse + zoom suave no hover
   vec2 d=uv-mouse;float r=length(d*vec2(box.x/box.y,1.));
   float he=hover*hover*(3.-2.*hover);
   float lente=smoothstep(.62,0.,r);lente=lente*lente*he;
-  uv-=d*lente*.09;
-  uv=(uv-.5)*(1.-.045*he)+.5;
+  uv-=d*lente*.05;
+  uv=(uv-.5)*(1.-.025*he)+.5;
   // cover
   float ra=box.x/box.y,ri=img.x/img.y;vec2 s=ra>ri?vec2(1.,ri/ra):vec2(ra/ri,1.);
   vec2 cu=(uv-.5)*s+.5;
   // separação RGB no hover e no scroll
-  float k=.0035*he+.005*lente+abs(vel)*.01;
+  float k=.002*he+.0025*lente+abs(vel)*.005;
   vec2 dir=normalize(d+1e-4)*k;
   vec3 c=vec3(texture2D(t,cu+dir).r,texture2D(t,cu).g,texture2D(t,cu-dir).b);
   // grão
-  c+=(h(v*box+time*60.)-.5)*.06;
+  c+=(h(v*box+time*60.)-.5)*.035;
+  // puxa levemente para o branco
+  c=mix(c,vec3(1.),.07);
   // revelação em blocos (eco da faixa em falha da marca)
   vec2 cel=floor(v*vec2(8.,8.*box.y/box.x));
   float n=h(cel);
