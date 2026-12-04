@@ -538,3 +538,4 @@ html.shader-on body{text-shadow:-.5px 0 rgba(255,0,40,.14),.5px 0 rgba(0,140,255
 .obs .st{margin:0 4px}
 .regiao .foto-larga{margin-top:18px}
 .corpo > .obs{margin-top:22px}
+.st.pausa{background:var(--branco);color:var(--cinza);border-style:dashed;border-color:var(--cinza)}
