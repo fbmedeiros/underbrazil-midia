@@ -355,3 +355,8 @@ body{animation:entra .8s var(--ease) both}
 .hero > img{animation:assenta 1.8s var(--ease) both}
 @keyframes assenta{from{transform:scale(1.06)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){body,.hero > img{animation:none}}
+/* 04/12: categorias sem fio e sem ":"; título da newsletter só para leitores de tela (já está no marquee) */
+.rodape .links h3{border-top:0;padding-top:0}
+.rodape .links h3::after{content:none}
+.rodape .news h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.rodape .news p{margin-top:0}
