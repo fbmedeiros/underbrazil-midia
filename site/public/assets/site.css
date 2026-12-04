@@ -660,3 +660,5 @@ html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shado
 .t-x{display:none}
 @media (max-width:860px){.mural{padding:0;gap:16px}.t-under,.t-radar{transform:none}}
 .hero .acoes{margin-top:40px}
+/* hero mais escura para contraste com o título (04/12) */
+.hero::after{z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.3) 35%,rgba(0,0,0,.55) 65%,rgba(0,0,0,.85) 100%)}
