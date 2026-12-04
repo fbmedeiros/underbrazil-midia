@@ -42,12 +42,13 @@ document.querySelectorAll('[data-ano]').forEach((el) => { el.textContent = new D
 
 // Capa da home: sorteia uma foto a cada visita (pedido do Felipe, 04/12).
 const CAPAS = [
-  { src: '/assets/img/hero-laja-festival-2017-pb.jpg', pos: 'center 45%', posCel: '22% 45%',
-    alt: 'Roda punk no Läjä Festival, no Correria Music Bar, em Vila Velha (ES), em 2017',
-    cred: 'Läjä Festival, Vila Velha (ES), 2017. Foto: Felipe Larozza / VICE' },
-  { src: '/assets/img/hero-laja-festival-2017-palco-pb.jpg', pos: 'center 40%', posCel: '45% 40%',
-    alt: 'Banda tocando no palco do Läjä Festival, em Vila Velha (ES), em 2017',
-    cred: 'Läjä Festival, Vila Velha (ES), 2017. Foto: Felipe Larozza / VICE' },
+  // Fotos da VICE (Felipe Larozza) fora até a autorização do fotógrafo. Para voltar, descomente:
+  //   { src: '/assets/img/hero-laja-festival-2017-pb.jpg', pos: 'center 45%', posCel: '22% 45%',
+  //     alt: 'Roda punk no Läjä Festival, no Correria Music Bar, em Vila Velha (ES), em 2017',
+  //     cred: 'Läjä Festival, Vila Velha (ES), 2017. Foto: Felipe Larozza / VICE' },
+  //   { src: '/assets/img/hero-laja-festival-2017-palco-pb.jpg', pos: 'center 40%', posCel: '45% 40%',
+  //     alt: 'Banda tocando no palco do Läjä Festival, em Vila Velha (ES), em 2017',
+  //     cred: 'Läjä Festival, Vila Velha (ES), 2017. Foto: Felipe Larozza / VICE' },
   { src: '/assets/img/hero-hangar-2011-pb.jpg', pos: 'center 40%', posCel: '50% 40%',
     alt: 'Hangar 110 lotado, com o público de braços para o alto, no lançamento do disco Seiva, do Rancore, em 2011',
     cred: 'Rancore no Hangar 110, São Paulo, 2011. Foto: Julio Fugimoto, CC BY 2.0' },
@@ -59,3 +60,41 @@ document.querySelectorAll('.hero[data-rotativo]').forEach((h) => {
   img.src = c.src; img.alt = c.alt; img.style.objectPosition = cel ? c.posCel : c.pos;
   if (cred) cred.textContent = c.cred;
 });
+
+// Imagens com lazy load aparecem suavemente quando terminam de carregar.
+document.documentElement.classList.add('js');
+document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+  const ok = () => img.classList.add('carregada');
+  if (img.complete && img.naturalWidth) ok(); else { img.addEventListener('load', ok); img.addEventListener('error', ok); }
+});
+
+// Botões: texto que rola no hover (cópia entra por baixo).
+document.querySelectorAll('.btn').forEach((b) => {
+  const t = b.textContent.trim(); if (!t) return;
+  b.innerHTML = '<span class="rolo"><span>' + t + '</span><span aria-hidden="true">' + t + '</span></span>';
+});
+
+const semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ponteiroFino = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// Efeito magnético leve nos botões (só com mouse).
+if (ponteiroFino && !semMovimento) {
+  document.querySelectorAll('.btn').forEach((b) => {
+    b.addEventListener('mousemove', (e) => {
+      const r = b.getBoundingClientRect();
+      const x = (e.clientX - r.left - r.width / 2) * 0.18, y = (e.clientY - r.top - r.height / 2) * 0.3;
+      b.style.transform = `translate(${x}px, ${y}px)`;
+    });
+    b.addEventListener('mouseleave', () => { b.style.transform = ''; });
+  });
+}
+
+// Seções entram com um leve deslize ao rolar a página.
+if ('IntersectionObserver' in window && !semMovimento) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('visivel'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.revela').forEach((el) => io.observe(el));
+} else {
+  document.querySelectorAll('.revela').forEach((el) => el.classList.add('visivel'));
+}
