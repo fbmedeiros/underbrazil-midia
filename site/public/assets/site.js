@@ -188,3 +188,46 @@ if ('IntersectionObserver' in window && !semMovimento) {
   ajusta(); window.addEventListener('resize', ajusta);
   if ('ResizeObserver' in window) new ResizeObserver(ajusta).observe(r);
 })();
+
+// Selo da marca: some na rolagem e, no desktop, entra "sendo colado" (peel) uma vez depois do loading
+(function () {
+  const d = document.documentElement, selo = document.querySelector('.selo');
+  if (!selo) return;
+  const confere = () => d.classList.toggle('selo-fora', window.scrollY > 40);
+  confere(); window.addEventListener('scroll', confere, { passive: true });
+  if (!d.classList.contains('selo-espera')) return;
+  const libera = () => d.classList.remove('selo-espera');
+  const seguro = setTimeout(libera, 6000);
+  const box = selo.querySelector('.selo-in'), img = box.querySelector('img');
+  const cola = () => {
+    if (window.scrollY > 40) { clearTimeout(seguro); libera(); return; }
+    const W = box.offsetWidth, H = box.offsetHeight, D = Math.ceil(Math.hypot(W, H)), fi = Math.atan2(H, W);
+    const quadro = (el) => { el.style.cssText = `left:${(W - D) / 2}px;top:${(H - D) / 2}px;width:${D}px;height:${D}px`; };
+    const dentro = (el) => { el.style.cssText = `left:${(D - W) / 2}px;top:${(D - H) / 2}px;width:${W}px;height:${H}px;transform:rotate(${-fi}rad)`; };
+    const pl = document.createElement('div'); pl.className = 'pl'; quadro(pl); pl.style.transform = `rotate(${fi}rad)`;
+    const c = img.cloneNode(); c.removeAttribute('fetchpriority'); c.alt = ''; dentro(c); pl.appendChild(c);
+    const pf = document.createElement('div'); pf.className = 'pf'; quadro(pf);
+    const aba = document.createElement('div'); const v = document.createElement('div'); v.className = 'verso'; dentro(v); aba.appendChild(v); pf.appendChild(aba);
+    box.append(pl, pf);
+    const f0 = D * 0.6, dur = 1700, ini = performance.now();
+    const ease = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const quadroF = (f) => {
+      pl.style.clipPath = `inset(0 ${D - f}px 0 0)`;
+      aba.style.clipPath = `inset(0 0 0 ${f}px)`;
+      aba.style.transform = `translate(${D / 2}px,${D / 2}px) rotate(${fi}rad) translate(${-D / 2}px,${-D / 2}px) translate(${f}px,0) scaleX(-1) translate(${-f}px,0)`;
+    };
+    quadroF(f0);
+    const passo = (t) => {
+      const p = Math.min((t - ini) / dur, 1);
+      quadroF(f0 + (D + 2 - f0) * ease(p));
+      if (p < 1) return requestAnimationFrame(passo);
+      clearTimeout(seguro); libera(); pl.remove(); pf.remove();
+    };
+    requestAnimationFrame(passo);
+  };
+  const vai = () => (img.complete ? setTimeout(cola, 120) : img.addEventListener('load', () => setTimeout(cola, 120), { once: true }));
+  if (d.classList.contains('carregando')) {
+    const mo = new MutationObserver(() => { if (!d.classList.contains('carregando')) { mo.disconnect(); setTimeout(vai, 250); } });
+    mo.observe(d, { attributes: true, attributeFilter: ['class'] });
+  } else vai();
+})();
