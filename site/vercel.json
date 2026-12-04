@@ -3,9 +3,26 @@
   "trailingSlash": false,
   "outputDirectory": "public",
   "headers": [
-    { "source": "/p/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+    {
+      "source": "/p/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ],
   "redirects": [
-    { "source": "/regina", "destination": "/p/cpm22-a-alguns-quilometros", "permanent": false }
+    {
+      "source": "/regina",
+      "destination": "/p/cpm22-a-alguns-quilometros",
+      "permanent": false
+    },
+    {
+      "source": "/versus",
+      "destination": "/p/sugar-kane-vs-zander",
+      "permanent": false
+    }
   ]
 }
