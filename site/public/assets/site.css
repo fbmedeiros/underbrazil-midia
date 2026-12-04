@@ -396,3 +396,11 @@ html.carregando .hero > img{animation:none;transform:scale(1.06)}
 .hero > img{animation:assenta 2.6s var(--suave) both}
 .js .revela{transition:opacity 1.2s var(--suave),transform 1.2s var(--suave)}
 @media (prefers-reduced-motion:reduce){.loader{display:none!important}}
+/* 04/12: hover de opacidade só nos links de texto (cards voltam ao normal); gato no marquee; comunidade sem sticker */
+@media (hover:hover){.tiles:hover > .tile:not(:hover),.posts:hover > a:not(:hover),.duas:hover > .pl:not(:hover){opacity:1}}
+.mq-faixa{padding:.32em 0 .26em}
+.mq-gato{height:1.15em;width:auto;flex:none;margin:0 .2em;transform:rotate(-8deg);filter:drop-shadow(0 .04em .08em rgba(0,0,0,.5))}
+.mq-grupo .mq-gato:nth-of-type(2n){transform:rotate(7deg)}
+.chamada-txt{padding-left:0}
+.mq-faixa{padding:.42em 0 .38em}.mq-gato{height:1.05em}
+.mq-faixa{padding:.62em 0 .5em}.mq-gato{height:1em}
