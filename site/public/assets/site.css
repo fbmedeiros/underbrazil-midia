@@ -230,3 +230,10 @@ a{color:inherit}
 .js .revela{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .js .revela.visivel{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.js .revela{opacity:1;transform:none}}
+/* sticker do gato no bloco da comunidade */
+.chamada .wrap{flex-wrap:nowrap;justify-content:flex-start}
+.chamada-gato{width:168px;height:auto;flex:none;transform:rotate(-7deg);margin:-12px 8px -12px -6px;transition:transform .6s var(--ease)}
+.chamada:hover .chamada-gato{transform:rotate(-2deg) scale(1.04)}
+.chamada-txt{flex:1;min-width:0}
+.chamada .btn{flex:none}
+@media (max-width:820px){.chamada .wrap{flex-wrap:wrap}.chamada-gato{width:120px;margin:0 0 4px -4px}.chamada-txt{flex-basis:100%}}
