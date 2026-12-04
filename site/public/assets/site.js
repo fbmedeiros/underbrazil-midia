@@ -154,3 +154,28 @@ if ('IntersectionObserver' in window && !semMovimento) {
   }), { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.m-titulo, .m-foto, .m-marca').forEach((el) => io2.observe(el));
 }
+
+// Loading com o globo e contagem discreta (só na primeira visita da sessão)
+(function () {
+  const d = document.documentElement;
+  if (!d.classList.contains('carregando')) return;
+  const num = document.querySelector('.loader-num');
+  const ini = performance.now(); let pronto = document.readyState === 'complete'; let fim = false;
+  window.addEventListener('load', () => { pronto = true; });
+  const sai = () => {
+    if (fim) return; fim = true;
+    d.classList.add('saindo'); d.classList.remove('carregando');
+    setTimeout(() => d.classList.remove('saindo'), 1100);
+  };
+  const passo = (t) => {
+    const dt = t - ini;
+    let p = Math.min(dt / 1600, 1);
+    if (!pronto && dt < 3000) p = Math.min(p, 0.9);
+    const v = Math.round((p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2) * 100);
+    if (num) num.textContent = String(v).padStart(3, '0');
+    if (v >= 100) { setTimeout(sai, 180); return; }
+    requestAnimationFrame(passo);
+  };
+  requestAnimationFrame(passo);
+  setTimeout(sai, 4000);
+})();

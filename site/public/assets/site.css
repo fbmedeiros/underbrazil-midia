@@ -377,3 +377,22 @@ body{animation:entra .8s var(--ease) both}
 .rodape .base-esq{display:inline-flex;align-items:center;gap:12px}
 .rodape .selo-globo{height:30px;width:auto;flex:none}
 @media (max-width:900px){.rodape .base-linha{margin-top:120px}.rodape .base-esq{align-items:center}}
+/* ===== Entrada mais calma + loading com o globo (04/12) ===== */
+:root{--suave:cubic-bezier(.22,1,.36,1)}
+body{animation:none}
+html.sem-loader body{animation:entra 1.2s var(--suave) both}
+.loader{display:none}
+html.carregando .loader,html.saindo .loader{display:flex;position:fixed;inset:0;z-index:1000;background:var(--preto);align-items:center;justify-content:center}
+html.carregando{overflow:hidden}
+.loader-globo{width:auto;height:44px;animation:flutua 2.4s ease-in-out infinite}
+@keyframes flutua{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}}
+.loader-num{position:absolute;right:var(--gut);bottom:24px;font:500 12px/1 Inter;letter-spacing:.14em;color:#8a857d;font-variant-numeric:tabular-nums}
+html.saindo .loader{opacity:0;transition:opacity 1s var(--suave);pointer-events:none}
+html.saindo .loader-globo{transform:scale(.9);transition:transform 1s var(--suave)}
+/* enquanto carrega, a capa espera; ao sair, tudo entra com calma */
+html.carregando .m-titulo .m-pal > span{transform:translateY(105%)}
+html.carregando .hero > img{animation:none;transform:scale(1.06)}
+.m-pal > span{transition:transform 1.3s var(--suave);transition-delay:calc(var(--i) * 70ms + .15s)}
+.hero > img{animation:assenta 2.6s var(--suave) both}
+.js .revela{transition:opacity 1.2s var(--suave),transform 1.2s var(--suave)}
+@media (prefers-reduced-motion:reduce){.loader{display:none!important}}
