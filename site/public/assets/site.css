@@ -149,3 +149,15 @@ a{color:inherit}
 .fechamento p{color:var(--cinza);margin-top:8px}
 .fechamento .btn{margin-top:20px}
 @media (max-width:820px){.hero img{object-position:22% 45%}}
+
+/* Mascote: gato em adesivo sobre fundo grunge preto */
+.grunge{background:#0d0d0d url('img/textura-grunge-preta.jpg') center/cover;color:var(--creme);margin-top:64px;overflow:hidden}
+.grunge .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:40px;padding-top:72px;padding-bottom:72px}
+.grunge h2{font-size:clamp(30px,3.4vw,44px);max-width:520px}
+.grunge p{color:#d6d0c6;max-width:460px;margin-top:14px;font-size:16px}
+.grunge .btn{margin-top:24px}
+.grunge .sticker{justify-self:center;width:min(300px,70%);transform:rotate(-9deg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.6));transition:transform .3s ease}
+.grunge .sticker:hover{transform:rotate(-4deg) scale(1.03)}
+@media (max-width:760px){.grunge .wrap{grid-template-columns:minmax(0,1fr);padding-top:52px;padding-bottom:56px}.grunge .sticker{grid-row:1;width:170px;justify-self:start}}
+.rodape .marcas{display:flex;align-items:center;gap:14px}
+.rodape .mini-gato{width:46px;transform:rotate(8deg)}
