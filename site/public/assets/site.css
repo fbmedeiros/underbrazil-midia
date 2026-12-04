@@ -281,3 +281,6 @@ a{color:inherit}
 
 /* Textura do bloco da comunidade refeita: grão fino que se repete em tamanho nativo (2x para retina), sem esticar */
 .chamada{background:var(--cinza2) url("img/textura-chamada-creme-fina.png") 0 0/320px 320px repeat}
+/* cards de playlist sem textura (Felipe, 04/12) */
+.pl.grunge-pl{background:#0d0d0d}
+.pl.amarela.radar-am{background:#F2C94C}
