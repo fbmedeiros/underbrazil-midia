@@ -20,6 +20,7 @@
   if (!gl) return;
   document.body.appendChild(cv);
   document.documentElement.classList.add('shader-on');
+  const crt = document.createElement('div'); crt.className = 'crt-tela'; crt.setAttribute('aria-hidden', 'true'); crt.innerHTML = '<i class="crt-grao"></i>'; document.body.appendChild(crt);
 
   const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
   const FS = `precision mediump float;
@@ -34,7 +35,7 @@ void main(){
   // lente no mouse + zoom suave no hover
   vec2 d=uv-mouse;float r=length(d*vec2(box.x/box.y,1.));
   float lente=smoothstep(.42,0.,r)*hover;
-  uv-=d*lente*.16;
+  uv-=d*lente*.10;
   uv=(uv-.5)*(1.-.05*hover)+.5;
   // cover
   float ra=box.x/box.y,ri=img.x/img.y;vec2 s=ra>ri?vec2(1.,ri/ra):vec2(ra/ri,1.);
