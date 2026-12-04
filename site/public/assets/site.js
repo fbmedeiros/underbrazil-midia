@@ -98,3 +98,22 @@ if ('IntersectionObserver' in window && !semMovimento) {
 } else {
   document.querySelectorAll('.revela').forEach((el) => el.classList.add('visivel'));
 }
+
+// Marquee da newsletter: etiqueta que segue o cursor e clique leva ao formulário
+document.querySelectorAll('[data-marquee]').forEach((m) => {
+  const tag = m.querySelector('.mq-cursor');
+  m.addEventListener('mousemove', (e) => {
+    const r = m.getBoundingClientRect();
+    tag.style.transform = `translate(${e.clientX - r.left}px, ${e.clientY - r.top}px) translate(-50%,-50%) rotate(-8deg)`;
+    m.classList.add('mira');
+  });
+  m.addEventListener('mouseleave', () => m.classList.remove('mira'));
+  m.addEventListener('click', (e) => {
+    const alvo = document.getElementById('radar-semanal');
+    if (!alvo) return;
+    e.preventDefault();
+    alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const input = alvo.querySelector('input[type=email]');
+    if (input) setTimeout(() => input.focus({ preventScroll: true }), 450);
+  });
+});
