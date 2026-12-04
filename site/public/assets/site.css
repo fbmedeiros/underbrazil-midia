@@ -493,3 +493,8 @@ html.intro.intro-on .topo nav a,html.intro.intro-on .topo .dir a{opacity:1;trans
 .topo .dir{grid-column:3}
 @media (max-width:820px){.topo .wrap{grid-template-columns:1fr auto}.topo .dir{grid-column:2}}
 .mq-gato{height:1.12em}
+
+/* Teste de shader nas fotos (assets/shader.js) */
+.shader-tela{position:fixed;inset:0;width:100vw;height:100vh;z-index:5;pointer-events:none}
+html.shader-on .shader-pronto img{opacity:0!important}
+html.shader-on .tile:hover .m-foto img,html.shader-on .posts a:hover .m-foto img{transform:none}
