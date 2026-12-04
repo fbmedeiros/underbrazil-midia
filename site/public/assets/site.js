@@ -273,12 +273,20 @@ if ('IntersectionObserver' in window && !semMovimento) {
   const tag = c.querySelector('.cur-tag');
   let x = -100, y = -100, pend = false;
   const pinta = () => { pend = false; c.style.transform = `translate3d(${x}px,${y}px,0)`; };
+  // Etiqueta = ação real do clique
   const rotulo = (a) => {
     if (a.dataset.cursor) return a.dataset.cursor;
-    const k = a.dataset.link || '';
-    if (k === 'instagram') return 'Seguir';
-    if (k.startsWith('playlist')) return 'Ouvir';
     if (a.matches('button[type=submit], .marquee')) return 'Assinar';
+    if (a.classList.contains('selo')) return 'Início';
+    const href = a.getAttribute('href') || a.href || '', txt = (a.textContent || '').toLowerCase(), k = a.dataset.link || '';
+    if (k.startsWith('playlist') || /spotify\.com|lnk\.to|deezer|bandcamp/.test(href)) return 'Ouvir';
+    if (/indique|conte uma|mande|manda o seu|direct/.test(txt)) return 'Enviar';
+    if (/instagram\.com\/reel\//.test(href)) return 'Assistir';
+    if (/instagram\.com\/p\//.test(href)) return /comentar/.test(txt) ? 'Comentar' : 'Ver';
+    if (k === 'instagram') return a.classList.contains('tile') ? 'Ver' : 'Seguir';
+    if (/^\/?#/.test(href)) return 'Ir';
+    if (/cappen\.com/.test(href)) return 'Visitar';
+    if (/^\/(p\/|privacidade|regina|versus)/.test(href) || /^https?:/.test(href)) return 'Ler';
     return 'Ver';
   };
   document.addEventListener('mousemove', (e) => {
@@ -289,7 +297,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
     const alvo = !campo && t.closest('a, button, label, [role=button], .marquee, input[type=checkbox]');
     c.classList.toggle('campo', !!campo);
     c.classList.toggle('alvo', !!alvo);
-    c.classList.toggle('sem-tag', !alvo || !!t.closest('.marquee') || !!t.closest('label, input[type=checkbox]'));
+    c.classList.toggle('sem-tag', !alvo || !!t.closest('.marquee') || alvo.matches('label, input[type=checkbox]'));
     if (alvo) tag.textContent = rotulo(alvo);
   }, { passive: true });
   document.addEventListener('mouseleave', () => c.classList.remove('on'));

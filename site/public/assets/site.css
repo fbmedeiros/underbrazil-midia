@@ -468,3 +468,11 @@ html.cursor-ub input:not([type=checkbox]):not([type=submit]), html.cursor-ub tex
 .cur-tag{position:absolute;left:30px;top:38px;background:var(--amarelo);color:var(--preto);border:2px solid var(--preto);font:800 11px/1 Inter;letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;white-space:nowrap;opacity:0;transform:translate(-6px,-4px) scale(.7);transform-origin:0 0;transition:opacity .2s ease,transform .35s var(--suave)}
 .cur.alvo:not(.sem-tag) .cur-tag{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.cur svg,.cur-tag{transition:none}}
+
+/* Uma linha só no hover dos links de texto (a linha animada); evita estouro lateral da página */
+.topo nav a:hover,.rodape li a:hover,.rodape .links a:hover,.link:hover,.pl .acao:hover{text-decoration:none}
+html{overflow-x:hidden;overflow-x:clip}
+
+/* Mais respiro no topo do rodapé (desconta o menu fixo de 64px) */
+.marquee{padding-top:160px}
+@media (max-width:820px){.marquee{padding-top:112px}}
