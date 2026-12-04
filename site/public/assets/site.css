@@ -254,3 +254,5 @@ a{color:inherit}
 /* Radar: com a playlist no ar, a ação vira botão */
 .pl.amarela.radar-am:not([aria-disabled="true"]) .acao{background:#0B0B0B;color:#FFFBF4;padding:14px 26px;border-radius:999px;font:700 14px Inter;margin-top:22px;animation:none;transition:background-color .35s var(--ease),color .35s var(--ease),transform .35s var(--ease)}
 .pl.amarela.radar-am:not([aria-disabled="true"]):hover .acao{background:#FFFBF4;color:#0B0B0B;background-size:auto;animation:none;transform:translateY(-2px)}
+/* Playlist oficial: quando o link existir, ação vira botão creme (par do Radar) */
+.pl.grunge-pl:not([aria-disabled="true"]) .acao{background:#FFFBF4;color:#0B0B0B;padding:14px 26px;border-radius:999px;font:700 14px Inter;margin-top:22px;animation:none}
