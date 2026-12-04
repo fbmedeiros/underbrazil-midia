@@ -404,3 +404,10 @@ html.carregando .hero > img{animation:none;transform:scale(1.06)}
 .chamada-txt{padding-left:0}
 .mq-faixa{padding:.42em 0 .38em}.mq-gato{height:1.05em}
 .mq-faixa{padding:.62em 0 .5em}.mq-gato{height:1em}
+/* 04/12: hover dos cards: seta → entra pela esquerda do título (sem recuo fora do hover) */
+.tile h3,.posts span{display:inline-flex;align-items:baseline;transform:none!important}
+.tile h3::before,.posts span::before{content:"→";display:inline-block;overflow:hidden;max-width:0;margin-right:0;opacity:0;transform:translateX(-.6em);transition:max-width .7s var(--suave),margin-right .7s var(--suave),opacity .5s var(--suave),transform .7s var(--suave)}
+@media (hover:hover){
+  .tile:hover h3::before,.posts a:hover span::before{max-width:1.2em;margin-right:.32em;opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.tile h3::before,.posts span::before{transition:none}}
