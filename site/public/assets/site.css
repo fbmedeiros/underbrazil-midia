@@ -186,6 +186,6 @@ a{color:inherit}
 /* teste: Radar em cimento */
 .pl.amarela.radar-am.cimento{background:#9a958d url("img/textura-cimento-teste.jpg") center/cover;color:var(--preto)}
 /* faixa quadriculada da marca, abaixo do menu, com trecho em falha */
-.xadrez{--sq:14px;position:relative;overflow:hidden;height:calc(var(--sq)*2);background:#FFFBF4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='2' shape-rendering='crispEdges'%3E%3Crect width='1' height='1' fill='%230C0C0C'/%3E%3Crect x='1' y='1' width='1' height='1' fill='%230C0C0C'/%3E%3C/svg%3E") 0 0/calc(var(--sq)*2) calc(var(--sq)*2)}
+.xadrez{--sq:8px;position:relative;overflow:hidden;height:calc(var(--sq)*2);background:#FFFBF4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='2' shape-rendering='crispEdges'%3E%3Crect width='1' height='1' fill='%230C0C0C'/%3E%3Crect x='1' y='1' width='1' height='1' fill='%230C0C0C'/%3E%3C/svg%3E") 0 0/calc(var(--sq)*2) calc(var(--sq)*2)}
 .xadrez img{position:absolute;top:0;left:calc(var(--sq)*2*6);height:100%;width:calc(var(--sq)*26);max-width:none;image-rendering:auto}
-@media (max-width:820px){.xadrez{--sq:10px}.xadrez img{left:calc(var(--sq)*2*3)}}
+@media (max-width:820px){.xadrez{--sq:6px}.xadrez img{left:calc(var(--sq)*2*3)}}
