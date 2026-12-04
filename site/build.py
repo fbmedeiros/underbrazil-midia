@@ -13,7 +13,7 @@ for f in (R/'src').rglob('*.html'):
     rel = f.relative_to(R/'src')
     out = R/'public'/rel
     out.parent.mkdir(parents=True, exist_ok=True)
-    html = f.read_text().replace('<!--TOPO-->', topo).replace('<!--RODAPE-->', rodape)
+    html = f.read_text().replace('<!--TOPO-->', topo + '<div class="conteudo">').replace('<!--RODAPE-->', '</div>\n' + rodape)
     for a, b in VER.items(): html = html.replace(a, b)
     out.write_text(html)
     print('ok', out.relative_to(R))

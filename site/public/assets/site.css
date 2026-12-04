@@ -413,3 +413,7 @@ html.carregando .hero > img{animation:none;transform:scale(1.06)}
 @media (prefers-reduced-motion:reduce){.tile h3::before,.posts span::before{transition:none}}
 /* 04/12: marquee com 80px no topo e 50% mais lento */
 .marquee{padding-top:80px}.mq-trilho,.marquee:hover .mq-trilho{animation-duration:52s}
+/* 04/12: rodapé revelado no scroll. O conteúdo rola por cima e descobre o rodapé, que fica parado atrás */
+.conteudo{position:relative;z-index:1;background:var(--branco)}
+html.rodape-fixo .rodape{position:sticky;bottom:0;z-index:0}
+html.rodape-fixo .conteudo{box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}

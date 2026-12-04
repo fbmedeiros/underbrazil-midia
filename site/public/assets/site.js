@@ -179,3 +179,12 @@ if ('IntersectionObserver' in window && !semMovimento) {
   requestAnimationFrame(passo);
   setTimeout(sai, 4000);
 })();
+
+// Rodapé revelado no scroll: só quando o rodapé cabe inteiro na tela (senão o fim dele ficaria inacessível)
+(function () {
+  const d = document.documentElement, r = document.querySelector('.rodape');
+  if (!r || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const ajusta = () => d.classList.toggle('rodape-fixo', r.offsetHeight <= window.innerHeight - 20);
+  ajusta(); window.addEventListener('resize', ajusta);
+  if ('ResizeObserver' in window) new ResizeObserver(ajusta).observe(r);
+})();
