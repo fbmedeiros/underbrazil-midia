@@ -576,3 +576,4 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 /* sem cantos arredondados na moldura do shader */
 .crt-moldura{display:none}
 .crt-tela,.crt-tela::before,.crt-tela::after{border-radius:0}
+.materias figure{aspect-ratio:16/9}
