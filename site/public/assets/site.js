@@ -326,3 +326,26 @@ if ('IntersectionObserver' in window && !semMovimento) {
   while (br.nextSibling) faixa.appendChild(br.nextSibling);
   h.appendChild(faixa);
 })();
+
+// Marquee do rodapé com curvatura leve que reage à rolagem (inspirado no InfiniteScrollParallax do Codrops; Felipe, 04/12)
+(function () {
+  const faixa = document.querySelector('.rodape .mq-faixa');
+  if (!faixa || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const itens = [...faixa.querySelectorAll('.mq-grupo > *')];
+  const BASE = 7, MAX = 34;                // px: curva em repouso e curva máxima
+  let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0;
+  addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
+  function quadro() {
+    vel += (alvo - vel) * 0.12; alvo *= 0.88;
+    const W = innerWidth, A = BASE + Math.abs(vel) * (MAX - BASE), s = vel < -0.02 ? -1 : 1;
+    for (const el of itens) {
+      const r = el.getBoundingClientRect();
+      if (r.right < -200 || r.left > W + 200) continue;
+      const u = ((r.left + r.width / 2) / W) * 2 - 1;     // -1 (esquerda) a 1 (direita)
+      el.style.translate = `0 ${(s * A * (u * u - 0.35)).toFixed(2)}px`;
+      el.style.rotate = `${(s * A * u * 0.09).toFixed(2)}deg`;
+    }
+    raf = ativo ? requestAnimationFrame(quadro) : 0;
+  }
+  new IntersectionObserver(([e]) => { ativo = e.isIntersecting; if (ativo && !raf) raf = requestAnimationFrame(quadro); }, { rootMargin: '100px' }).observe(faixa);
+})();
