@@ -320,3 +320,15 @@ if ('IntersectionObserver' in window && !semMovimento) {
   } else requestAnimationFrame(() => setTimeout(entra, 60));
   setTimeout(() => d.classList.remove('intro', 'intro-on'), 8000);
 })();
+
+// Hero: segunda linha do título sobre faixa amarela levemente torta (teste do Felipe, 04/12)
+(function () {
+  const h = document.querySelector('.hero h1');
+  if (!h) return;
+  const br = h.querySelector('br');
+  if (!br) return;
+  const faixa = document.createElement('span');
+  faixa.className = 'faixa-am';
+  while (br.nextSibling) faixa.appendChild(br.nextSibling);
+  h.appendChild(faixa);
+})();

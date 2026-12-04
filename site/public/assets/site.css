@@ -639,3 +639,7 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 .t-foto img{object-position:50% 35%;filter:grayscale(1) contrast(1.35) brightness(1.15)}
 .t-cred{font-size:8px;right:6px}
 @media (max-width:860px){.ticket{grid-template-columns:minmax(0,1fr)}.t-foto{height:150px;margin:0 0 4px}.t-gato{height:120px;justify-content:flex-start}.t-gato img{width:auto;height:100%}.t-corpo{padding:14px 0 0}.recorte span{font-size:clamp(20px,7vw,30px)}}
+/* hero: 2ª linha sobre faixa amarela torta */
+.hero h1 .faixa-am{display:inline-block;background:#F2C94C;color:#0c0c0c;padding:.06em .16em .02em;margin-top:.08em;transform:rotate(-1.2deg);transform-origin:0 50%;text-shadow:none!important;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.hero h1 .faixa-am .m-pal{color:#0c0c0c}
+html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shadow:none!important}
