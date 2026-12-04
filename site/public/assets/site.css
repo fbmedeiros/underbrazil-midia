@@ -191,3 +191,7 @@ a{color:inherit}
 @media (max-width:820px){.xadrez{--sq:6px}.xadrez img{left:calc(var(--sq)*2*3)}}
 .hero .xadrez,.mat-hero .xadrez{position:absolute;left:0;right:0;bottom:0;z-index:3}
 .hero .cred{bottom:30px}.mat-hero .cred{bottom:28px}
+.chamada .wrap{padding-top:80px;padding-bottom:80px;gap:32px}
+.chamada h2{font:700 30px/1.2 Inter;letter-spacing:-.01em;max-width:none;text-wrap:balance}
+.chamada p{font-size:16px;margin-top:12px}
+@media (max-width:820px){.chamada .wrap{padding-top:56px;padding-bottom:56px}.chamada h2{font-size:23px}.chamada .so-desk{display:none}}
