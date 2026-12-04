@@ -371,3 +371,9 @@ body{animation:entra .8s var(--ease) both}
   .duas:hover > .pl:not(:hover),
   .fontes:hover li a:not(:hover){opacity:.2}
 }
+/* 04/12: sem a marca gigante; espaço triplo antes da linha do ©; selo do globo ao lado do texto */
+.rodape .base .marcas{display:none}
+.rodape .base-linha{margin-top:216px}
+.rodape .base-esq{display:inline-flex;align-items:center;gap:12px}
+.rodape .selo-globo{height:30px;width:auto;flex:none}
+@media (max-width:900px){.rodape .base-linha{margin-top:120px}.rodape .base-esq{align-items:center}}
