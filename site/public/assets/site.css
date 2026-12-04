@@ -277,3 +277,5 @@ a{color:inherit}
 .posts small{font-size:14px;margin-top:4px}
 @media (max-width:820px){.tile h3{font-size:21px}.tile p{font-size:15px}.posts span{font-size:16px}}
 .pl.grunge-pl:not([aria-disabled="true"]):hover .acao{background:#F2C94C;color:#0B0B0B;background-size:auto;animation:none}
+/* Bloco da comunidade: mesma textura riscada das playlists, em preto bem discreto sobre a cor original */
+.chamada{background:var(--cinza2) url("img/textura-chamada-creme.jpg") center/cover}
