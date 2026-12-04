@@ -17,7 +17,7 @@ a{color:inherit}
 .aviso a{text-decoration:underline;text-underline-offset:3px}
 
 /* Cabeçalho */
-.topo{background:var(--branco);border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:10}
+.topo{background:var(--branco);position:sticky;top:0;z-index:10}
 .topo .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
 .topo .marca img{height:40px;width:auto}
 .topo nav{display:flex;gap:28px}
