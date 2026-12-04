@@ -572,3 +572,7 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 .indice a:hover{background:var(--preto);color:var(--branco)}
 .meta-casa{font:500 13px/1.6 Inter!important;color:var(--cinza);margin-top:4px!important}
 .meta-casa a{color:var(--preto)}
+
+/* sem cantos arredondados na moldura do shader */
+.crt-moldura{display:none}
+.crt-tela,.crt-tela::before,.crt-tela::after{border-radius:0}
