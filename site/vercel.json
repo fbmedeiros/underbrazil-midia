@@ -28,6 +28,11 @@
       "source": "/chiclete",
       "destination": "/p/bubblegum-punk-brasil",
       "permanent": false
+    },
+    {
+      "source": "/mapa",
+      "destination": "/p/mapa-punk-nordeste",
+      "permanent": false
     }
   ]
 }

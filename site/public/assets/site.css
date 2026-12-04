@@ -555,3 +555,20 @@ html.shader-on body{text-shadow:-.4px 0 rgba(255,0,40,.08),.4px 0 rgba(0,140,255
 html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on .marquee,html.shader-on .pl.grunge-pl{text-shadow:-.5px 0 rgba(255,90,40,.3),.5px 0 rgba(40,140,255,.28),0 0 6px rgba(255,255,255,.22)}
 .crt-tela::after{background:repeating-linear-gradient(to bottom,rgba(0,0,0,.05) 0 1px,transparent 1px 3px),radial-gradient(130% 110% at 50% 50%,transparent 65%,rgba(0,0,0,.14))}
 .crt-grao{opacity:.04}
+/* feed completo + matérias + mapa */
+.posts.feed-todos{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:28px}
+@media (max-width:980px){.posts.feed-todos{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory}}
+.materias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.materias a{text-decoration:none;color:inherit;display:block}
+.materias figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--cinza2);border-radius:12px}
+.materias img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.materias a:hover img{transform:scale(1.05)}
+.materias small{display:block;margin-top:12px;font:600 11px/1 Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza)}
+.materias span{display:block;font:700 17px/1.25 Inter;margin-top:6px}
+.materias p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--cinza)}
+@media (max-width:980px){.materias{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.materias a{scroll-snap-align:start}}
+.indice{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.indice a{font:600 13px/1 Inter;padding:9px 12px 8px;border:1px solid var(--preto);border-radius:99px;text-decoration:none;color:var(--preto)}
+.indice a:hover{background:var(--preto);color:var(--branco)}
+.meta-casa{font:500 13px/1.6 Inter!important;color:var(--cinza);margin-top:4px!important}
+.meta-casa a{color:var(--preto)}
