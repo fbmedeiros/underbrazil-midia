@@ -127,7 +127,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
   document.querySelectorAll(TITULOS).forEach((el) => {
     if ([...el.childNodes].some((n) => n.nodeType === 1 && n.tagName !== 'BR')) return;
     let i = 0;
-    el.innerHTML = el.innerHTML.split(/(<br\s*\/?>)/i).map((parte) => /^<br/i.test(parte) ? parte :
+    el.innerHTML = el.innerHTML.split(/(<br\b[^>]*>)/i).map((parte) => /^<br\b/i.test(parte) ? parte :
       parte.split(/(\s+)/).map((w) => (!w.trim() ? w : `<span class="m-pal"><span style="--i:${i++}">${w}</span></span>`)).join('')).join('');
     el.classList.add('m-titulo');
   });
