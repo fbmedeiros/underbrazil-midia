@@ -320,3 +320,23 @@ a{color:inherit}
 .rodape .base .marcas img{width:100%;height:auto;max-width:none}
 @media (max-width:900px){.rodape .links a{font-size:19px}.rodape .base .marcas{order:2;margin-top:28px}.rodape .base .marcas img{width:100%}.rodape .base-txt{letter-spacing:.06em}}
 @media (max-width:900px){.rodape .links a{font-size:17px}}
+/* ===== Animações (ref. duo-studio.co, 04/12) ===== */
+.m-pal{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.m-pal > span{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease);transition-delay:calc(var(--i) * 55ms)}
+.m-titulo.em-cena .m-pal > span{transform:none}
+.pixels{position:absolute;inset:0;display:grid;z-index:2;pointer-events:none}
+.pixels i{background:var(--preto)}
+.m-foto.em-cena .pixels i{animation:pix 1ms steps(1) forwards}
+@keyframes pix{to{visibility:hidden}}
+.m-foto img{transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.m-foto.em-cena img{transform:none}
+.tile:hover .m-foto.em-cena img,.posts a:hover .m-foto.em-cena img{transform:scale(1.06)}
+.m-marca{overflow:hidden}
+.m-marca img{transform:translateY(102%);transition:transform 1.2s var(--ease) .1s}
+.m-marca.em-cena img{transform:none}
+/* Menu e links do rodapé: ao passar o mouse, os vizinhos apagam e desfocam */
+@media (hover:hover){
+  .topo nav a,.rodape .links li a{transition:opacity .35s var(--ease),filter .35s var(--ease),background-size .45s var(--ease)}
+  .topo nav:hover a:not(:hover),.rodape .links:hover li a:not(:hover){opacity:.35;filter:blur(1.5px)}
+}
+@media (prefers-reduced-motion:reduce){.pixels{display:none}.m-pal > span,.m-marca img,.m-foto img{transform:none}}

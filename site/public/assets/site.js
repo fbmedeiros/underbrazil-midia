@@ -117,3 +117,40 @@ document.querySelectorAll('[data-marquee]').forEach((m) => {
     if (input) setTimeout(() => input.focus({ preventScroll: true }), 450);
   });
 });
+
+// ===== Animações inspiradas no duo-studio.co (Felipe, 04/12) =====
+// 1) Títulos sobem palavra por palavra de dentro de uma máscara.
+// 2) Fotos aparecem num "glitch" de blocos que somem em ordem aleatória (eco da faixa em falha da marca).
+// 3) A marca gigante do rodapé sobe ao entrar na tela.
+if ('IntersectionObserver' in window && !semMovimento) {
+  const TITULOS = '.hero h1, .cab h2, .chamada h2, .mat-cab h1, .rodape .news h3, .item h2, .faixa h2, .fechamento h2, .pl .titulo';
+  document.querySelectorAll(TITULOS).forEach((el) => {
+    if ([...el.childNodes].some((n) => n.nodeType === 1 && n.tagName !== 'BR')) return;
+    let i = 0;
+    el.innerHTML = el.innerHTML.split(/(<br\s*\/?>)/i).map((parte) => /^<br/i.test(parte) ? parte :
+      parte.split(/(\s+)/).map((w) => (!w.trim() ? w : `<span class="m-pal"><span style="--i:${i++}">${w}</span></span>`)).join('')).join('');
+    el.classList.add('m-titulo');
+  });
+
+  const FOTOS = '.tile figure:not(.cor), .posts figure, .foto-larga, .capa-disco, .mat-hero';
+  document.querySelectorAll(FOTOS).forEach((f) => {
+    const r = f.getBoundingClientRect();
+    const cols = 8, rows = Math.max(3, Math.round(cols * (r.height || 1) / (r.width || 1)));
+    const px = document.createElement('div');
+    px.className = 'pixels'; px.setAttribute('aria-hidden', 'true');
+    px.style.gridTemplateColumns = `repeat(${cols},1fr)`; px.style.gridTemplateRows = `repeat(${rows},1fr)`;
+    for (let k = 0; k < cols * rows; k++) { const c = document.createElement('i'); c.style.animationDelay = Math.round(Math.random() * 650) + 'ms'; px.appendChild(c); }
+    if (getComputedStyle(f).position === 'static') f.style.position = 'relative';
+    f.appendChild(px); f.classList.add('m-foto');
+  });
+
+  document.querySelectorAll('.rodape .base .marcas').forEach((m) => m.classList.add('m-marca'));
+
+  const io2 = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('em-cena'); io2.unobserve(e.target);
+    const px = e.target.querySelector(':scope > .pixels');
+    if (px) setTimeout(() => px.remove(), 1400);
+  }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.m-titulo, .m-foto, .m-marca').forEach((el) => io2.observe(el));
+}
