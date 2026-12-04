@@ -87,23 +87,29 @@
       <div class="news" id="radar-semanal">
         <h3>Radar Semanal</h3>
         <p>Lançamentos, shows e histórias do underground nacional, uma vez por semana no seu e-mail.</p>
-        <form class="form" data-newsletter>
-          <label for="email" style="position:absolute;left:-9999px">Seu e-mail</label>
-          <input id="email" type="email" name="email" placeholder="Seu e-mail" required autocomplete="email">
-          <button type="submit">Assinar →</button>
+        <form data-newsletter>
+          <div class="form">
+            <label for="email" style="position:absolute;left:-9999px">Seu e-mail</label>
+            <input id="email" type="email" name="email" placeholder="Seu e-mail" required autocomplete="email">
+            <button type="submit">Assinar →</button>
+          </div>
+          <label class="consent"><input type="checkbox" name="consentimento" required><span>Quero receber o Radar Semanal por e-mail e li a <a href="/privacidade">Política de Privacidade</a>. Posso cancelar quando quiser.</span></label>
         </form>
         <div class="form-msg" role="status"></div>
       </div>
-      <div><h3>Siga</h3><ul><li><a data-link="instagram">Instagram</a></li></ul></div>
-      <div><h3>Ouça</h3><ul>
-        <li><a data-link="playlistOficial">Playlist UnderBrazil<span data-breve> (em breve)</span></a></li>
-        <li><a data-link="playlistRadar">Playlist Radar<span data-breve> (em breve)</span></a></li>
-      </ul></div>
-      <div><h3>Participe</h3><ul>
-        <li><a data-link="instagram">Indique uma banda</a></li>
-        <li><a data-link="instagram">Conte uma história</a></li>
-        <li><a data-link="instagram">Mande um vídeo de show</a></li>
-      </ul></div>
+      <div class="links">
+        <div><h3>Siga</h3><ul><li><a data-link="instagram">Instagram</a></li></ul></div>
+        <div><h3>Ouça</h3><ul>
+          <li><a data-link="playlistOficial">Playlist UnderBrazil<span data-breve> (em breve)</span></a></li>
+          <li><a data-link="playlistRadar">Playlist Radar<span data-breve> (em breve)</span></a></li>
+        </ul></div>
+        <div><h3>Participe</h3><ul>
+          <li><a data-link="instagram">Indique uma banda</a></li>
+          <li><a data-link="instagram">Conte uma história</a></li>
+          <li><a data-link="instagram">Mande um vídeo de show</a></li>
+          <li><a href="/privacidade">Privacidade</a></li>
+        </ul></div>
+      </div>
     </div>
     <div class="base"><div class="marcas"><img src="/assets/img/logo-creme.png" alt="UnderBrazil"></div><span>© <span data-ano>2026</span> UnderBrazil · Punk, hardcore e as cenas underground do Brasil</span></div>
   </div>

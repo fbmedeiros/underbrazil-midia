@@ -169,3 +169,12 @@ a{color:inherit}
 .pl.amarela.radar-am p{margin-top:8px}
 .pl.amarela.radar-am .acao{display:inline-block;margin-top:18px}
 @media (max-width:760px){.pl.amarela.radar-am{min-height:220px;padding:24px 22px}}
+
+/* Rodapé v2: newsletter e links em dois blocos, com espaço grande entre eles */
+.rodape .grade{display:grid;grid-template-columns:minmax(0,420px) minmax(0,560px);justify-content:space-between;gap:64px}
+.rodape .links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:12.5px;line-height:1.45;color:#a9a39a;cursor:pointer;max-width:420px}
+.consent input{margin-top:2px;width:16px;height:16px;accent-color:var(--amarelo);flex:none}
+.consent a{color:#d6d0c6}
+@media (max-width:900px){.rodape .grade{grid-template-columns:minmax(0,1fr);gap:48px}.rodape .grade>.news{grid-column:auto}.rodape .links{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}}
+@media (min-width:901px){.rodape .grade{grid-template-columns:minmax(0,420px) auto}.rodape .links{grid-template-columns:repeat(3,auto);gap:56px}.rodape .links li{white-space:nowrap}}
