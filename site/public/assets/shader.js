@@ -21,6 +21,7 @@
   document.body.appendChild(cv);
   document.documentElement.classList.add('shader-on');
   const crt = document.createElement('div'); crt.className = 'crt-tela'; crt.setAttribute('aria-hidden', 'true'); crt.innerHTML = '<i class="crt-grao"></i>'; document.body.appendChild(crt);
+  const mold = document.createElement('div'); mold.className = 'crt-moldura'; mold.setAttribute('aria-hidden', 'true'); document.body.appendChild(mold);
 
   const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
   const FS = `precision mediump float;

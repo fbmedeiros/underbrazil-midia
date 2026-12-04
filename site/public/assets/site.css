@@ -515,3 +515,12 @@ html.shader-on body{text-shadow:-.5px 0 rgba(255,0,40,.14),.5px 0 rgba(0,140,255
 .crt-tela::before{box-shadow:0 0 0 60px #050505,inset 0 0 0 1px rgba(255,255,255,.04),inset 0 0 80px 6px rgba(0,0,0,.3)}
 .crt-tela::after{background:repeating-linear-gradient(to bottom,rgba(0,0,0,.025) 0 1px,transparent 1px 3px)}
 .crt-grao{opacity:.07}
+/* Branco puro: moldura em modo normal; vinheta e scanlines em overlay (não tocam no branco, só nos escuros) */
+.crt-tela::before{box-shadow:0 0 0 60px #050505,inset 0 0 0 1px rgba(255,255,255,.04)}
+.crt-tela::after{background:repeating-linear-gradient(to bottom,rgba(0,0,0,.18) 0 1px,transparent 1px 3px),radial-gradient(130% 110% at 50% 50%,transparent 55%,rgba(0,0,0,.55));mix-blend-mode:overlay}
+/* O overlay só funciona se a camada inteira se misturar com a página: tela CRT em overlay, moldura separada */
+.crt-tela{mix-blend-mode:overlay}
+.crt-tela::before{content:none}
+.crt-tela::after{mix-blend-mode:normal}
+.crt-grao{mix-blend-mode:normal}
+.crt-moldura{position:fixed;inset:0;z-index:2501;pointer-events:none;border-radius:22px;box-shadow:0 0 0 60px #050505,inset 0 0 0 1px rgba(255,255,255,.04)}
