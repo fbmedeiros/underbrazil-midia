@@ -180,13 +180,44 @@ if ('IntersectionObserver' in window && !semMovimento) {
   setTimeout(sai, 4000);
 })();
 
-// Rodapé revelado no scroll: só quando o rodapé cabe inteiro na tela (senão o fim dele ficaria inacessível)
+// Rodapé revelado no scroll (parallax): o rodapé fica "parado" por trás e a página rola por cima até revelar
+// a primeira tela dele; se ele for mais alto que a tela, depois continua rolando normal.
 (function () {
   const d = document.documentElement, r = document.querySelector('.rodape');
   if (!r || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const ajusta = () => d.classList.toggle('rodape-fixo', r.offsetHeight <= window.innerHeight - 20);
-  ajusta(); window.addEventListener('resize', ajusta);
-  if ('ResizeObserver' in window) new ResizeObserver(ajusta).observe(r);
+  d.classList.add('rodape-parallax');
+  let pend = false;
+  const upd = () => {
+    pend = false;
+    const vh = window.innerHeight, h = r.offsetHeight;
+    let topo = 0, el = r; while (el) { topo += el.offsetTop; el = el.offsetParent; }
+    const visivel = vh - (topo - window.scrollY), faixa = Math.min(h, vh);
+    const desloc = visivel <= 0 ? faixa : Math.max(0, faixa - visivel);
+    r.style.transform = desloc ? `translate3d(0,${-desloc}px,0)` : '';
+  };
+  const pede = () => { if (!pend) { pend = true; requestAnimationFrame(upd); } };
+  upd(); window.addEventListener('scroll', pede, { passive: true }); window.addEventListener('resize', pede);
+  if ('ResizeObserver' in window) new ResizeObserver(pede).observe(r);
+})();
+
+// Lazy load da home: itens de cada grade entram um a um (fade + subida), em cascata conforme aparecem
+(function () {
+  const GRUPOS = '.tiles, .posts, .duas, .secao .cab, .chamada';
+  const grupos = document.querySelectorAll(GRUPOS);
+  if (!grupos.length || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const itens = [];
+  grupos.forEach((g) => { g.classList.add('esc'); [...g.children].forEach((c) => { c.classList.add('esc-item'); itens.push(c); }); });
+  const io = new IntersectionObserver((es) => {
+    const novos = es.filter((e) => e.isIntersecting).map((e) => e.target)
+      .sort((a, b) => { const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(); return (ra.top - rb.top) || (ra.left - rb.left); });
+    novos.forEach((el, k) => {
+      io.unobserve(el);
+      el.style.setProperty('--esc-d', `${k * 110}ms`);
+      el.classList.add('esc-in');
+      setTimeout(() => { el.classList.remove('esc-item', 'esc-in'); el.style.removeProperty('--esc-d'); }, 1500 + k * 110);
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  itens.forEach((el) => io.observe(el));
 })();
 
 // Selo da marca: some na rolagem e, no desktop, entra "sendo colado" (peel) uma vez depois do loading

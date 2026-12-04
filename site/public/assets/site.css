@@ -443,3 +443,13 @@ html.selo-espera .selo-in > img{opacity:0}
 .rodape .base-centro{display:flex;justify-content:center}
 .rodape .base-txt .credito{justify-self:end}
 @media (max-width:900px){.rodape .base-txt{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.rodape .base-centro{order:-1}.rodape .base-txt .credito{justify-self:auto}}
+
+/* Rodapé parallax (substitui o sticky): o JS segura o rodapé por trás enquanto a página rola por cima */
+html.rodape-fixo .rodape{position:static}
+html.rodape-parallax .rodape{position:relative;z-index:0;will-change:transform}
+html.rodape-parallax .conteudo{box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+
+/* Reveal em cascata dos itens da home */
+.js .revela.esc{opacity:1;transform:none}
+.esc-item{opacity:0;transform:translateY(44px)}
+.esc-item.esc-in{opacity:1;transform:none;transition:opacity 1s var(--suave) var(--esc-d,0ms),transform 1.3s var(--suave) var(--esc-d,0ms)}
