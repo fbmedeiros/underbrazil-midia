@@ -596,3 +596,4 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 @media (max-width:560px){.materias.lista-materias{grid-template-columns:minmax(0,1fr)}}
 .lista-pag{padding-top:170px}
 @media (max-width:820px){.lista-pag{padding-top:110px}}
+.lista-pag{padding-bottom:80px;background:var(--branco)}
