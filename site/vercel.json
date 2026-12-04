@@ -23,6 +23,11 @@
       "source": "/versus",
       "destination": "/p/sugar-kane-vs-zander",
       "permanent": false
+    },
+    {
+      "source": "/chiclete",
+      "destination": "/p/bubblegum-punk-brasil",
+      "permanent": false
     }
   ]
 }

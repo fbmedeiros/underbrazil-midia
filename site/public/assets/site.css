@@ -524,3 +524,17 @@ html.shader-on body{text-shadow:-.5px 0 rgba(255,0,40,.14),.5px 0 rgba(0,140,255
 .crt-tela::after{mix-blend-mode:normal}
 .crt-grao{mix-blend-mode:normal}
 .crt-moldura{position:fixed;inset:0;z-index:2501;pointer-events:none;border-radius:22px;box-shadow:0 0 0 60px #050505,inset 0 0 0 1px rgba(255,255,255,.04)}
+/* Página mapa (/chiclete): lista de bandas por região */
+.bandas{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--linha)}
+.bandas li{padding:16px 0;border-bottom:1px solid var(--linha)}
+.bandas h3{font:700 18px/1.25 Inter;margin:0 0 4px}
+.bandas .onde{font:500 13px/1.6 Inter;color:var(--cinza);display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.bandas .onde a{color:var(--preto)}
+.bandas p{margin:6px 0 0;font-size:15px}
+.st{display:inline-block;font:600 11px/1 Inter;letter-spacing:.02em;padding:5px 8px 4px;border-radius:99px;border:1px solid var(--preto);white-space:nowrap}
+.st.ativa{background:var(--preto);color:var(--branco)}
+.st.fim{background:var(--branco);color:var(--preto)}
+.st.mulheres{background:var(--amarelo);border-color:var(--amarelo);color:var(--preto)}
+.obs .st{margin:0 4px}
+.regiao .foto-larga{margin-top:18px}
+.corpo > .obs{margin-top:22px}
