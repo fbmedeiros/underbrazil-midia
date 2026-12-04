@@ -411,3 +411,5 @@ html.carregando .hero > img{animation:none;transform:scale(1.06)}
   .tile:hover h3::before,.posts a:hover span::before{max-width:1.2em;margin-right:.32em;opacity:1;transform:none}
 }
 @media (prefers-reduced-motion:reduce){.tile h3::before,.posts span::before{transition:none}}
+/* 04/12: marquee com 80px no topo e 50% mais lento */
+.marquee{padding-top:80px}.mq-trilho,.marquee:hover .mq-trilho{animation-duration:52s}
