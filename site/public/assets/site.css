@@ -453,3 +453,18 @@ html.rodape-parallax .conteudo{box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
 .js .revela.esc{opacity:1;transform:none}
 .esc-item{opacity:0;transform:translateY(44px)}
 .esc-item.esc-in{opacity:1;transform:none;transition:opacity 1s var(--suave) var(--esc-d,0ms),transform 1.3s var(--suave) var(--esc-d,0ms)}
+
+/* Cursor próprio (desktop com mouse) */
+html.cursor-ub, html.cursor-ub *{cursor:none!important}
+html.cursor-ub input:not([type=checkbox]):not([type=submit]), html.cursor-ub textarea, html.cursor-ub select{cursor:text!important}
+.cur{position:fixed;left:0;top:0;z-index:3000;pointer-events:none;opacity:0;transition:opacity .2s ease;will-change:transform}
+.cur.on{opacity:1}
+.cur.campo{opacity:0}
+.cur svg{display:block;margin:-4px 0 0 -4px;overflow:visible;transform-origin:4px 4px;transition:transform .35s var(--suave)}
+.cur path{fill:#fff;stroke:var(--preto);stroke-width:2.6;transition:fill .2s ease}
+.cur.alvo path{fill:var(--amarelo)}
+.cur.alvo svg{transform:rotate(-6deg) scale(1.08)}
+.cur.click svg{transform:scale(.88)}
+.cur-tag{position:absolute;left:30px;top:38px;background:var(--amarelo);color:var(--preto);border:2px solid var(--preto);font:800 11px/1 Inter;letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;white-space:nowrap;opacity:0;transform:translate(-6px,-4px) scale(.7);transform-origin:0 0;transition:opacity .2s ease,transform .35s var(--suave)}
+.cur.alvo:not(.sem-tag) .cur-tag{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.cur svg,.cur-tag{transition:none}}

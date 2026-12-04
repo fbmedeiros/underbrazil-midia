@@ -262,3 +262,37 @@ if ('IntersectionObserver' in window && !semMovimento) {
     mo.observe(d, { attributes: true, attributeFilter: ['class'] });
   } else vai();
 })();
+
+// Cursor próprio: seta chapada branca com contorno preto; em links/botões fica amarela com etiqueta (só desktop com mouse)
+(function () {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const d = document.documentElement;
+  const c = document.createElement('div'); c.className = 'cur'; c.setAttribute('aria-hidden', 'true');
+  c.innerHTML = '<svg viewBox="0 0 30 38" width="36" height="46"><path d="M3 3 L3 31 L10.5 24.5 L15.5 35 L21.5 32.2 L16.6 21.8 L26.5 21.8 Z" stroke-linejoin="round"/></svg><span class="cur-tag">Ver</span>';
+  document.body.appendChild(c); d.classList.add('cursor-ub');
+  const tag = c.querySelector('.cur-tag');
+  let x = -100, y = -100, pend = false;
+  const pinta = () => { pend = false; c.style.transform = `translate3d(${x}px,${y}px,0)`; };
+  const rotulo = (a) => {
+    if (a.dataset.cursor) return a.dataset.cursor;
+    const k = a.dataset.link || '';
+    if (k === 'instagram') return 'Seguir';
+    if (k.startsWith('playlist')) return 'Ouvir';
+    if (a.matches('button[type=submit], .marquee')) return 'Assinar';
+    return 'Ver';
+  };
+  document.addEventListener('mousemove', (e) => {
+    x = e.clientX; y = e.clientY; c.classList.add('on');
+    if (!pend) { pend = true; requestAnimationFrame(pinta); }
+    const t = e.target.closest ? e.target : null; if (!t) return;
+    const campo = t.closest('input:not([type=checkbox]):not([type=submit]), textarea, select');
+    const alvo = !campo && t.closest('a, button, label, [role=button], .marquee, input[type=checkbox]');
+    c.classList.toggle('campo', !!campo);
+    c.classList.toggle('alvo', !!alvo);
+    c.classList.toggle('sem-tag', !alvo || !!t.closest('.marquee') || !!t.closest('label, input[type=checkbox]'));
+    if (alvo) tag.textContent = rotulo(alvo);
+  }, { passive: true });
+  document.addEventListener('mouseleave', () => c.classList.remove('on'));
+  document.addEventListener('mousedown', () => c.classList.add('click'));
+  document.addEventListener('mouseup', () => c.classList.remove('click'));
+})();
