@@ -241,3 +241,5 @@ a{color:inherit}
 .capa-disco{margin:22px 0 4px;max-width:340px}
 .capa-disco img{width:100%;height:auto;display:block;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
 .capa-disco figcaption{font-size:12px;color:var(--cinza);margin-top:10px;line-height:1.45}
+/* abertura de matéria no celular: largura inteira da foto, sem corte lateral */
+@media (max-width:820px){.mat-hero{height:auto;min-height:0;aspect-ratio:4/3}}
