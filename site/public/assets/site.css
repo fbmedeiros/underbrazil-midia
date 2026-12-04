@@ -652,3 +652,10 @@ html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shado
 .t-titulo span{display:inline-block;font:900 clamp(30px,3vw,46px)/1 Hubot,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;background:#F2C94C;color:#0c0c0c;padding:.08em .18em .02em;transform:rotate(-1.2deg);transform-origin:0 50%}
 .t-radar .t-titulo span{background:#0c0c0c;color:#FFFBF4}
 @media (max-width:860px){.t-titulo span{font-size:clamp(28px,9vw,38px)}}
+/* ingressos v3: sem mural preto, cards retos lado a lado */
+.mural{background:none;padding:0;gap:16px;overflow:visible}
+.t-under,.t-radar{transform:none}
+.ticket{filter:drop-shadow(0 6px 10px rgba(0,0,0,.14))}
+.ticket:not([aria-disabled="true"]):hover{transform:translateY(-4px)}
+.t-x{display:none}
+@media (max-width:860px){.mural{padding:0;gap:16px}.t-under,.t-radar{transform:none}}
