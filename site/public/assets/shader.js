@@ -34,14 +34,15 @@ void main(){
   uv.y+=sin(uv.x*7.-time*1.5)*vel*.01;
   // lente no mouse + zoom suave no hover
   vec2 d=uv-mouse;float r=length(d*vec2(box.x/box.y,1.));
-  float lente=smoothstep(.42,0.,r)*hover;
-  uv-=d*lente*.10;
-  uv=(uv-.5)*(1.-.05*hover)+.5;
+  float he=hover*hover*(3.-2.*hover);
+  float lente=smoothstep(.62,0.,r);lente=lente*lente*he;
+  uv-=d*lente*.09;
+  uv=(uv-.5)*(1.-.045*he)+.5;
   // cover
   float ra=box.x/box.y,ri=img.x/img.y;vec2 s=ra>ri?vec2(1.,ri/ra):vec2(ra/ri,1.);
   vec2 cu=(uv-.5)*s+.5;
   // separação RGB no hover e no scroll
-  float k=.004*hover+.006*lente+abs(vel)*.01;
+  float k=.0035*he+.005*lente+abs(vel)*.01;
   vec2 dir=normalize(d+1e-4)*k;
   vec3 c=vec3(texture2D(t,cu+dir).r,texture2D(t,cu).g,texture2D(t,cu-dir).b);
   // grão
@@ -72,7 +73,7 @@ void main(){
   document.querySelectorAll(SEL).forEach((im) => {
     const box = im.closest('figure') || im.parentElement;
     const card = im.closest('.tile, .posts > a') || box;
-    const it = { im, box, card, tex: null, hover: 0, alvo: 0, mx: .5, my: .5, rev: 0, visto: false, t0: 0 };
+    const it = { im, box, card, tex: null, hover: 0, alvo: 0, mx: .5, my: .5, tx: .5, ty: .5, rev: 0, visto: false, t0: 0 };
     const carrega = () => {
       const tx = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tx);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
@@ -84,7 +85,9 @@ void main(){
     if (im.complete && im.naturalWidth) carrega(); else im.addEventListener('load', carrega, { once: true });
     card.addEventListener('mouseenter', () => { it.alvo = 1; });
     card.addEventListener('mouseleave', () => { it.alvo = 0; });
-    box.addEventListener('mousemove', (e) => { const r = box.getBoundingClientRect(); it.mx = (e.clientX - r.left) / r.width; it.my = (e.clientY - r.top) / r.height; });
+    const pos = (e) => { const r = box.getBoundingClientRect(); it.tx = (e.clientX - r.left) / r.width; it.ty = (e.clientY - r.top) / r.height; };
+    box.addEventListener('mousemove', pos);
+    box.addEventListener('mouseenter', (e) => { pos(e); if (it.hover < 0.05) { it.mx = it.tx; it.my = it.ty; } });
     itens.push(it);
   });
   if (!itens.length) { cv.remove(); return; }
@@ -98,7 +101,9 @@ void main(){
   const ajusta = () => { dpr = Math.min(window.devicePixelRatio || 1, 1.5); W = Math.round(innerWidth * dpr); H = Math.round(innerHeight * dpr); cv.width = W; cv.height = H; };
   ajusta(); window.addEventListener('resize', ajusta);
   const ini = performance.now();
+  let ultT = performance.now();
   const quadro = (agora) => {
+    const dt = Math.min(0.05, Math.max(0.001, (agora - ultT) / 1000)); ultT = agora;
     const y = window.scrollY; vel += (Math.max(-60, Math.min(60, y - ultY)) / 60 - vel) * 0.12; ultY = y;
     gl.disable(gl.SCISSOR_TEST); gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.enable(gl.SCISSOR_TEST);
     gl.uniform1f(U.time, (agora - ini) / 1000); gl.uniform1f(U.vel, vel);
@@ -106,7 +111,9 @@ void main(){
       if (!it.tex) continue;
       const r = it.box.getBoundingClientRect();
       if (r.bottom < 0 || r.top > innerHeight || r.width < 2) continue;
-      it.hover += (it.alvo - it.hover) * 0.08;
+      const kH = 1 - Math.exp(-dt / (it.alvo ? 0.32 : 0.45)), kM = 1 - Math.exp(-dt / 0.14);
+      it.hover += (it.alvo - it.hover) * kH;
+      it.mx += (it.tx - it.mx) * kM; it.my += (it.ty - it.my) * kM;
       if (it.visto) it.rev = Math.min(1, (agora - it.t0) / 900);
       const op = parseFloat(getComputedStyle(it.card).opacity) || 0;
       const x = Math.round(r.left * dpr), yb = Math.round(H - r.bottom * dpr), w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
