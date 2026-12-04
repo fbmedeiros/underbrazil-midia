@@ -304,3 +304,19 @@ if ('IntersectionObserver' in window && !semMovimento) {
   document.addEventListener('mousedown', () => c.classList.add('click'));
   document.addEventListener('mouseup', () => c.classList.remove('click'));
 })();
+
+// Entrada do topo: selo com fade (junto do "colar") e itens do menu em cascata, depois do loading
+(function () {
+  const d = document.documentElement;
+  if (!d.classList.contains('intro')) return;
+  [...document.querySelectorAll('.topo nav a, .topo .dir a')].forEach((a, i) => a.style.setProperty('--n', i));
+  const entra = () => {
+    d.classList.add('intro-on');
+    setTimeout(() => { d.classList.remove('intro', 'intro-on'); }, 2600);
+  };
+  if (d.classList.contains('carregando')) {
+    const mo = new MutationObserver(() => { if (!d.classList.contains('carregando')) { mo.disconnect(); setTimeout(entra, 250); } });
+    mo.observe(d, { attributes: true, attributeFilter: ['class'] });
+  } else requestAnimationFrame(() => setTimeout(entra, 60));
+  setTimeout(() => d.classList.remove('intro', 'intro-on'), 8000);
+})();

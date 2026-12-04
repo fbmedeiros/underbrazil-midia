@@ -480,3 +480,16 @@ html{overflow-x:hidden;overflow-x:clip}
 /* Linha final do rodapé 80px mais perto (Felipe, 04/12) */
 .rodape .base-linha{margin-top:136px}
 @media (max-width:900px){.rodape .base-linha{margin-top:40px}}
+
+/* Entrada do topo: selo em fade, menu e ícones um por vez */
+html.intro .selo-in{opacity:0}
+html.intro .topo nav a,html.intro .topo .dir a{opacity:0;transform:translateY(-8px)}
+html.intro.intro-on .selo-in{opacity:1;transition:opacity .7s var(--suave)}
+html.intro.intro-on .topo nav a,html.intro.intro-on .topo .dir a{opacity:1;transform:none;transition:opacity .7s var(--suave) calc(250ms + var(--n,0) * 90ms),transform .9s var(--suave) calc(250ms + var(--n,0) * 90ms)}
+
+/* Menu centralizado no topo (selo à esquerda, ícones à direita) */
+.topo .wrap{grid-template-columns:1fr auto 1fr}
+.topo nav,html.selo-fora .topo nav{grid-column:2;margin-left:0;justify-self:center}
+.topo .dir{grid-column:3}
+@media (max-width:820px){.topo .wrap{grid-template-columns:1fr auto}.topo .dir{grid-column:2}}
+.mq-gato{height:1.12em}
