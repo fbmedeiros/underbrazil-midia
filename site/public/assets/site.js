@@ -369,6 +369,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
   let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0;
   addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
   function quadro() {
+    if (faixa.dataset.gl) { for (const el of itens) { el.style.translate = ''; el.style.rotate = ''; } raf = 0; return; }
     vel += (alvo - vel) * 0.12; alvo *= 0.88;
     const W = innerWidth, A = (BASE + Math.abs(vel) * (MAX - BASE)) * Math.min(1, W / 1200), s = vel < -0.02 ? -1 : 1;
     for (const el of itens) {
@@ -411,4 +412,111 @@ if ('IntersectionObserver' in window && !semMovimento) {
     });
     alvo.addEventListener('mouseleave', () => { a.classList.remove('rabiscando'); a.classList.add('sai'); });
   });
+})();
+
+
+// Marquee do rodapé em WebGL (Felipe, 05/12): texto e gato viram uma textura única que se curva
+// como uma faixa contínua. Sem WebGL, fica a versão em blocos acima.
+(function () {
+  const faixa = document.querySelector('.rodape .mq-faixa');
+  if (!faixa || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const trilho = faixa.querySelector('.mq-trilho'), grupo = faixa.querySelector('.mq-grupo');
+  if (!trilho || !grupo) return;
+  const cv = document.createElement('canvas');
+  const gl = cv.getContext('webgl', { premultipliedAlpha: true, alpha: true, antialias: true });
+  if (!gl) return;
+
+  const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const FS = `precision highp float;
+uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,bend,dpr;
+void main(){
+  vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y)/dpr;
+  float W=res.x/dpr,H=res.y/dpr;
+  float u=f.x/W*2.-1.;
+  float y=f.y-bend*(u*u-.35)-(H-th)*.5;
+  if(y<0.||y>th){gl_FragColor=vec4(0.);return;}
+  float x=mod(f.x+off,tw);
+  gl_FragColor=texture2D(t,vec2(x/tw,y/th));
+}`;
+  function sh(tipo, src) { const o = gl.createShader(tipo); gl.shaderSource(o, src); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null; }
+  const vs = sh(gl.VERTEX_SHADER, VS), fs = sh(gl.FRAGMENT_SHADER, FS);
+  if (!vs || !fs) return;
+  const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
+  gl.useProgram(pr);
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  const aP = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(aP); gl.vertexAttribPointer(aP, 2, gl.FLOAT, false, 0, 0);
+  const U = {}; ['res', 'off', 'tw', 'th', 'bend', 'dpr'].forEach((k) => { U[k] = gl.getUniformLocation(pr, k); });
+  const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+  [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(([a, b]) => gl.texParameteri(gl.TEXTURE_2D, a, b));
+  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  const MAXT = gl.getParameter(gl.MAX_TEXTURE_SIZE);
+
+  let tw = 1, th = 1, dpr = 1, pronto = false;
+  function rasteriza() {
+    const gr = grupo.getBoundingClientRect(), tr = trilho.getBoundingClientRect();
+    const pad = tr.height * 0.3; tw = gr.width; th = tr.height + pad * 2;
+    const esc = Math.min(Math.min(devicePixelRatio || 1, 2), (MAXT - 2) / tw, 4096 / tw);
+    const oc = document.createElement('canvas'); oc.width = Math.ceil(tw * esc); oc.height = Math.ceil(th * esc);
+    const c = oc.getContext('2d'); c.scale(esc, esc); c.translate(0, pad);
+    for (const el of grupo.children) {
+      const cs = getComputedStyle(el);
+      if (el.tagName === 'IMG') {
+        if (!el.complete || !el.naturalWidth) continue;
+        const r = el.getBoundingClientRect(), w = el.offsetWidth, h = el.offsetHeight;
+        const cx = r.left + r.width / 2 - gr.left, cy = r.top + r.height / 2 - tr.top;
+        const m = cs.transform && cs.transform !== 'none' ? new DOMMatrix(cs.transform) : null;
+        c.save(); c.translate(cx, cy); if (m) c.rotate(Math.atan2(m.b, m.a));
+        c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = h * 0.08; c.shadowOffsetY = h * 0.04;
+        c.drawImage(el, -w / 2, -h / 2, w, h); c.restore();
+      } else {
+        const r = el.getBoundingClientRect(), fs = parseFloat(cs.fontSize);
+        c.font = `${cs.fontWeight} ${fs}px ${cs.fontFamily}`;
+        try { c.letterSpacing = cs.letterSpacing; } catch (e) {}
+        c.fillStyle = cs.color; c.textBaseline = 'alphabetic';
+        let txt = el.textContent; if (cs.textTransform === 'uppercase') txt = txt.toUpperCase();
+        const mt = c.measureText(txt), asc = mt.fontBoundingBoxAscent || fs * 0.8, desc = mt.fontBoundingBoxDescent || fs * 0.2;
+        const lh = r.height, base = r.top - tr.top + (lh - (asc + desc)) / 2 + asc;
+        c.fillText(txt, r.left - gr.left + parseFloat(cs.paddingLeft), base);
+      }
+    }
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, oc);
+  }
+  function mede() {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    const W = faixa.clientWidth, H = faixa.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    gl.viewport(0, 0, cv.width, cv.height);
+  }
+
+  const BASE = 18, MAX = 90;
+  let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0, off = 0, t0 = 0, hover = false;
+  addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
+  function quadro(t) {
+    const dt = t0 ? Math.min(t - t0, 50) : 16; t0 = t;
+    vel += (alvo - vel) * 0.12; alvo *= 0.88;
+    const W = cv.width / dpr, k = Math.min(1, W / 1200);
+    const s = vel < -0.02 ? -1 : 1, A = s * (BASE + Math.abs(vel) * (MAX - BASE)) * k;
+    off = (off + dt * (tw / 26000) * (1 + Math.abs(vel) * 1.5)) % tw;
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(U.res, cv.width, cv.height); gl.uniform1f(U.off, off); gl.uniform1f(U.tw, tw);
+    gl.uniform1f(U.th, th); gl.uniform1f(U.bend, A); gl.uniform1f(U.dpr, dpr);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    raf = ativo ? requestAnimationFrame(quadro) : 0; if (!raf) t0 = 0;
+  }
+  async function liga() {
+    try { await document.fonts.ready; await document.fonts.load('900 100px Hubot'); } catch (e) {}
+    await Promise.all([...grupo.querySelectorAll('img')].map((im) => im.decode ? im.decode().catch(() => {}) : null));
+    mede(); rasteriza();
+    cv.className = 'mq-gl'; cv.setAttribute('aria-hidden', 'true');
+    faixa.appendChild(cv); faixa.dataset.gl = '1'; faixa.classList.add('com-gl');
+    pronto = true;
+    new IntersectionObserver(([e]) => { ativo = e.isIntersecting; if (ativo && !raf) raf = requestAnimationFrame(quadro); }, { rootMargin: '100px' }).observe(faixa);
+  }
+  let rt; addEventListener('resize', () => { if (!pronto) return; clearTimeout(rt); rt = setTimeout(() => { mede(); rasteriza(); }, 200); });
+  liga();
 })();

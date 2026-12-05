@@ -696,3 +696,7 @@ html.saindo-px .loader > *{opacity:0;transition:opacity .2s ease}
 html.saindo-px .m-titulo .m-pal > span{transition-delay:calc(var(--i) * 70ms + .55s)}
 html.saindo-px .hero h1.m-titulo.em-cena .faixa-am::before{transition-delay:.95s}
 html.saindo-px .hero h1 .faixa-am .m-pal > span{transition-delay:calc(var(--i) * 70ms + 1.35s)}
+/* marquee em WebGL (05/12): o canvas cobre a faixa; o texto em HTML segue para leitores e como reserva */
+.rodape .mq-faixa{position:relative}
+.rodape .mq-faixa .mq-gl{position:absolute;left:0;top:0;pointer-events:none;display:block}
+.rodape .mq-faixa.com-gl .mq-trilho{visibility:hidden}
