@@ -174,8 +174,25 @@ if ('IntersectionObserver' in window && !semMovimento) {
   window.addEventListener('load', () => { pronto = true; });
   const sai = () => {
     if (fim) return; fim = true;
-    d.classList.add('saindo'); d.classList.remove('carregando');
-    setTimeout(() => d.classList.remove('saindo'), 1100);
+    // Saída em quadrados (Felipe, 05/12, ref. Codrops PixelTransition): a tela preta se desfaz em grade
+    const cv = document.createElement('canvas');
+    const W = innerWidth, H = innerHeight, ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) { d.classList.add('saindo'); d.classList.remove('carregando'); setTimeout(() => d.classList.remove('saindo'), 1100); return; }
+    cv.width = W; cv.height = H; cv.className = 'px-saida'; cv.setAttribute('aria-hidden', 'true');
+    ctx.fillStyle = '#0C0C0C'; ctx.fillRect(0, 0, W, H);
+    document.body.appendChild(cv);
+    d.classList.add('saindo-px'); d.classList.remove('carregando');
+    const L = Math.ceil(W / (W < 820 ? 8 : 14)), cols = Math.ceil(W / L), rows = Math.ceil(H / L), cels = [];
+    for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) cels.push([x * L, y * L, 160 + (1 - y / rows) * 380 + Math.random() * 360]);
+    cels.sort((a, b) => a[2] - b[2]);
+    let i = 0; const t0 = performance.now();
+    const q = (t) => {
+      const dt = t - t0;
+      while (i < cels.length && cels[i][2] <= dt) { ctx.clearRect(cels[i][0], cels[i][1], L, L); i++; }
+      if (i < cels.length) requestAnimationFrame(q);
+      else { cv.remove(); setTimeout(() => d.classList.remove('saindo-px'), 900); }
+    };
+    requestAnimationFrame(q);
   };
   const passo = (t) => {
     const dt = t - ini;

@@ -689,3 +689,10 @@ html:not(.carregando) .hero h1.m-titulo.em-cena .faixa-am::before{clip-path:inse
 .sub-rand::after{transform-origin:0 50%;transition:transform .4s cubic-bezier(.65,0,.35,1) .3s}
 .sub-rand.rabiscando::after{transform-origin:100% 50%;transform:scaleX(0);transition:transform .35s cubic-bezier(.65,0,.35,1) 0s}
 .sub-rand.rabiscando .rabisco path{transition:stroke-dashoffset .55s cubic-bezier(.65,0,.35,1) .32s}
+/* saída do loading em quadrados (05/12) */
+.px-saida{position:fixed;inset:0;width:100vw;height:100vh;z-index:999;pointer-events:none;display:block}
+html.saindo-px .loader{display:flex;position:fixed;inset:0;z-index:1000;background:none;align-items:center;justify-content:center;pointer-events:none}
+html.saindo-px .loader > *{opacity:0;transition:opacity .2s ease}
+html.saindo-px .m-titulo .m-pal > span{transition-delay:calc(var(--i) * 70ms + .55s)}
+html.saindo-px .hero h1.m-titulo.em-cena .faixa-am::before{transition-delay:.95s}
+html.saindo-px .hero h1 .faixa-am .m-pal > span{transition-delay:calc(var(--i) * 70ms + 1.35s)}
