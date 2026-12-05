@@ -703,3 +703,13 @@ html.saindo-px .hero h1 .faixa-am .m-pal > span{transition-delay:calc(var(--i) *
 /* curva dobrada (05/12): mais espaço em cima e embaixo */
 .rodape .mq-faixa{padding:72px 0 84px}
 @media (max-width:820px){.rodape .mq-faixa{padding:30px 0 36px}}
+/* Hover líquido em WebGL nas fotos (assets/warp.js; Felipe, 05/12) */
+.warp-tela{position:fixed;inset:0;width:100vw;height:100vh;z-index:11;pointer-events:none}
+html.warp-on .warp-pronto img{opacity:0!important}
+/* Cards de playlists com stickers (Felipe, 05/12): raio no UnderBrazil, estrela no Radar */
+.t-sticker{display:flex;align-items:center;justify-content:center;min-height:0}
+.t-sticker img{display:block;max-width:100%;max-height:240px;width:auto;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.22));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.t-under .t-sticker img{transform:rotate(-4deg)}
+.t-radar .t-sticker img{transform:rotate(6deg)}
+.ticket:not([aria-disabled="true"]):hover .t-sticker img{transform:rotate(0deg) scale(1.04)}
+@media (max-width:860px){.t-sticker{height:150px;justify-content:flex-start;margin:0 0 4px}.t-sticker img{max-height:100%}}
