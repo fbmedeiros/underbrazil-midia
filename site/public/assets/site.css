@@ -719,3 +719,5 @@ html.warp-on .warp-pronto img{opacity:0!important}
 /* marquee WebGL: o arco passa das bordas da faixa (Felipe, 05/12) */
 .rodape .mq-faixa.com-gl{overflow:visible}
 .rodape .mq-faixa .mq-gl{z-index:1}
+/* player do disco nas matérias (Sheik Tosado, 05/12) */
+.player-disco iframe{display:block;border:0;border-radius:12px;margin:18px 0 10px}

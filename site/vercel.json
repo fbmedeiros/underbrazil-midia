@@ -43,6 +43,11 @@
       "source": "/novageracao",
       "destination": "/p/nova-geracao-5-bandas",
       "permanent": false
+    },
+    {
+      "source": "/sheik",
+      "destination": "/p/china-devotos-sheik-tosado",
+      "permanent": false
     }
   ]
 }
