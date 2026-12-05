@@ -38,6 +38,11 @@
       "source": "/mandrake",
       "destination": "/p/mc-taya-metal-mandrake",
       "permanent": false
+    },
+    {
+      "source": "/novageracao",
+      "destination": "/p/nova-geracao-5-bandas",
+      "permanent": false
     }
   ]
 }
