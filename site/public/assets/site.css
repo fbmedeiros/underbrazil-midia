@@ -684,3 +684,8 @@ canvas.pixels{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer
 html:not(.carregando) .hero h1.m-titulo.em-cena .faixa-am::before{clip-path:inset(0 0 0 0);transition:clip-path .9s cubic-bezier(.77,0,.18,1) .35s}
 .hero h1 .faixa-am .m-pal > span{transition-delay:calc(var(--i) * 70ms + .75s)}
 @media (prefers-reduced-motion:reduce){.hero h1 .faixa-am::before{clip-path:none!important}}
+/* 05/12: a linha reta some com máscara da esquerda para a direita antes do rabisco entrar */
+.sub-rand,.sub-rand:hover,.pl:hover .sub-rand{background:none!important;animation:none!important}
+.sub-rand::after{transform-origin:0 50%;transition:transform .4s cubic-bezier(.65,0,.35,1) .3s}
+.sub-rand.rabiscando::after{transform-origin:100% 50%;transform:scaleX(0);transition:transform .35s cubic-bezier(.65,0,.35,1) 0s}
+.sub-rand.rabiscando .rabisco path{transition:stroke-dashoffset .55s cubic-bezier(.65,0,.35,1) .32s}

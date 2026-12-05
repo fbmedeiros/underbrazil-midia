@@ -378,7 +378,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
     'M4 26 C 80 18, 160 16, 306 14 M 30 32 C 110 26, 200 24, 290 22'
   ];
   const NS = 'http://www.w3.org/2000/svg';
-  document.querySelectorAll('a.link, a.mais-link, .pl .acao').forEach((a) => {
+  document.querySelectorAll('a.link, a.mais-link').forEach((a) => {
     a.classList.add('sub-rand');
     const svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('viewBox', '0 0 310 40'); svg.setAttribute('preserveAspectRatio', 'none');
