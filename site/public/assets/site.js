@@ -509,7 +509,7 @@ void main(){
   function mede() {
     dpr = Math.min(devicePixelRatio || 1, 2);
     tam = parseFloat(getComputedStyle(trilho).fontSize) || 100;
-    EXT = Math.round(tam * 0.9);           // a curva passa das bordas da faixa: o canvas cresce para cima e para baixo
+    EXT = Math.round(Math.max(tam * 0.9, faixa.clientWidth * 0.16));   // a curva passa das bordas da faixa: o canvas cresce para cima e para baixo
     const W = faixa.clientWidth, H = faixa.clientHeight + EXT * 2;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     cv.style.width = W + 'px'; cv.style.height = H + 'px'; cv.style.top = -EXT + 'px';
@@ -524,10 +524,11 @@ void main(){
     const dt = t0 ? Math.min(t - t0, 50) : 16; t0 = t;
     vel += (alvo - vel) * 0.08; alvo *= 0.9;
     const W = cv.width / dpr, H = cv.height / dpr, av = Math.abs(vel), seg = t / 1000;
-    const amp = tam * (0.62 + av * 0.55);
-    const k = 1.2;
+    // o arco é medido pela largura da tela (só o que está visível), como na referência: ~9% da largura de flecha
+    const amp = W * 0.135 * (1 + av * 0.6);
+    const k = 1.25;
     const fase = 0.32 * Math.sin(seg * 0.55) + vel * 0.5;
-    const incl = tam * (0.12 * Math.sin(seg * 0.37 + 1) + vel * 0.35);
+    const incl = W * (0.012 * Math.sin(seg * 0.37 + 1) + vel * 0.04);
     const cy = H / 2 - amp * (Math.sin(k) / k) - vel * tam * 0.15;   // centra o arco na faixa
     off = (off + dt * (tw / 26000) * (1 + av * 2.2)) % tw;
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
