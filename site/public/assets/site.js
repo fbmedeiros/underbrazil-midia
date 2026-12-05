@@ -6,6 +6,8 @@ const UB = {
   playlistRadar: 'https://open.spotify.com/playlist/6ovwJzFbCJMwEgfrf5AXxH', // Radar Under · Nova Geração do Punk BR
   // Endpoint do serviço de newsletter (ex.: Buttondown: https://buttondown.com/api/emails/embed-subscribe/USUARIO)
   newsletterAction: '',
+  // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
+  ga: '',
 };
 
 document.querySelectorAll('[data-link]').forEach((el) => {
@@ -531,4 +533,50 @@ void main(){
   }
   let rt; addEventListener('resize', () => { if (!pronto) return; clearTimeout(rt); rt = setTimeout(() => { mede(); rasteriza(); }, 200); });
   liga();
+})();
+
+
+/* Google Analytics 4 só com consentimento (LGPD). Escolha guardada em localStorage 'ub-cookies' (sim/nao).
+   Prévia do aviso sem ID: ?cookies=1 */
+(() => {
+  const ID = UB.ga, demo = /[?&]cookies=1/.test(location.search);
+  const ler = () => { try { return localStorage.getItem('ub-cookies'); } catch (e) { return null; } };
+  const gravar = (v) => { try { localStorage.setItem('ub-cookies', v); } catch (e) {} };
+  let carregado = false;
+  const carregaGA = () => {
+    if (!ID || carregado) return; carregado = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', ID);
+    const sc = document.createElement('script'); sc.async = true;
+    sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ID);
+    document.head.appendChild(sc);
+  };
+  const apagaCookiesGA = () => {
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => /^_ga/.test(n)).forEach((n) => {
+      const dom = location.hostname.replace(/^www\./, '');
+      ['', '; domain=' + dom, '; domain=.' + dom].forEach((d) => { document.cookie = n + '=; Max-Age=0; path=/' + d; });
+    });
+  };
+  let aviso;
+  const abre = () => {
+    if (aviso) { aviso.classList.add('aberto'); return; }
+    aviso = document.createElement('div');
+    aviso.className = 'cookies'; aviso.setAttribute('role', 'dialog'); aviso.setAttribute('aria-label', 'Aviso de cookies');
+    aviso.innerHTML = '<p><b>Cookies?</b> Usamos o Google Analytics para contar as visitas e saber o que vocês mais leem. Sem publicidade. Só ativamos se você aceitar. <a href="/privacidade">Saiba mais</a></p>'
+      + '<div class="cookies-acoes"><button type="button" class="ck-sim" data-cursor="ACEITAR">Aceitar</button><button type="button" class="ck-nao" data-cursor="RECUSAR">Recusar</button></div>';
+    document.body.appendChild(aviso);
+    requestAnimationFrame(() => requestAnimationFrame(() => aviso.classList.add('aberto')));
+    const fecha = (v) => { gravar(v); aviso.classList.remove('aberto'); if (v === 'sim') carregaGA(); else apagaCookiesGA(); };
+    aviso.querySelector('.ck-sim').addEventListener('click', () => fecha('sim'));
+    aviso.querySelector('.ck-nao').addEventListener('click', () => fecha('nao'));
+  };
+  document.querySelectorAll('[data-cookies]').forEach((el) => {
+    if (!ID && !demo) { el.closest('li')?.remove(); return; }
+    el.addEventListener('click', (e) => { e.preventDefault(); abre(); });
+  });
+  const escolha = ler();
+  if (ID && escolha === 'sim') carregaGA();
+  else if ((ID && !escolha) || demo) setTimeout(abre, document.documentElement.classList.contains('carregando') ? 4200 : 1200);
 })();

@@ -721,3 +721,15 @@ html.warp-on .warp-pronto img{opacity:0!important}
 .rodape .mq-faixa .mq-gl{z-index:1}
 /* player do disco nas matérias (Sheik Tosado, 05/12) */
 .player-disco iframe{display:block;border:0;border-radius:12px;margin:18px 0 10px}
+
+/* Aviso de cookies (LGPD) */
+.cookies{position:fixed;left:16px;bottom:16px;z-index:2600;max-width:380px;width:calc(100% - 32px);background:var(--preto);color:var(--branco);border-radius:16px;padding:18px 18px 16px;font:400 14px/1.45 Inter,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.25);transform:translateY(calc(100% + 32px));opacity:0;transition:transform .6s var(--ease),opacity .4s ease}
+.cookies.aberto{transform:none;opacity:1}
+.cookies b{font-weight:700}
+.cookies a{color:var(--amarelo)}
+.cookies-acoes{display:flex;gap:8px;margin-top:14px}
+.cookies button{font:600 14px Inter,sans-serif;padding:10px 20px;border-radius:999px;cursor:pointer;border:1px solid var(--branco)}
+.cookies .ck-sim{background:var(--amarelo);border-color:var(--amarelo);color:var(--preto)}
+.cookies .ck-nao{background:transparent;color:var(--branco)}
+.cookies button:hover{filter:brightness(1.08)}
+@media (prefers-reduced-motion:reduce){.cookies{transition:none}}
