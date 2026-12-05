@@ -427,15 +427,35 @@ if ('IntersectionObserver' in window && !semMovimento) {
   if (!gl) return;
 
   const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  // Texto que corre ao longo de uma curva (como o textPath do InfiniteScrollParallax do Codrops, ref. do Felipe 05/12):
+  // cada pixel acha o ponto mais próximo da curva (Newton), o comprimento do arco até ali vira o x do texto
+  // e a distância à curva vira o y. Assim as letras giram com a curva em vez de só esticar na vertical.
   const FS = `precision highp float;
-uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,bend,dpr;
+uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,dpr,amp,k,fase,cy,incl;
+float W;
+float fy(float x){float u=x/W*2.-1.;return cy+amp*cos(k*u+fase)+incl*u;}
+float fd(float x){float u=x/W*2.-1.;return (-amp*k*sin(k*u+fase)+incl)*2./W;}
+float fdd(float x){float u=x/W*2.-1.;float q=2./W;return -amp*k*k*cos(k*u+fase)*q*q;}
 void main(){
+  W=res.x/dpr;
   vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y)/dpr;
-  float W=res.x/dpr,H=res.y/dpr;
-  float u=f.x/W*2.-1.;
-  float y=f.y-bend*(u*u-.5)-(H-th)*.5;
+  float x0=f.x;
+  for(int i=0;i<5;i++){
+    float y0=fy(x0),d1=fd(x0),d2=fdd(x0);
+    float g=(f.x-x0)+(f.y-y0)*d1;
+    float gp=-1.-d1*d1+(f.y-y0)*d2;
+    x0-=g/gp;
+  }
+  float d1=fd(x0);
+  vec2 n=vec2(-d1,1.)/sqrt(1.+d1*d1);
+  float d=dot(f-vec2(x0,fy(x0)),n);
+  float y=d+th*.5;
   if(y<0.||y>th){gl_FragColor=vec4(0.);return;}
-  float x=mod(f.x+off,tw);
+  // comprimento do arco de 0 até x0 (Simpson, 16 passos)
+  float h=x0/16.,s=0.;
+  for(int i=0;i<=16;i++){float xi=float(i)*h;float dd=fd(xi);float w=(i==0||i==16)?1.:(mod(float(i),2.)==1.?4.:2.);s+=w*sqrt(1.+dd*dd);}
+  s*=h/3.;
+  float x=mod(s+off,tw);
   gl_FragColor=texture2D(t,vec2(x/tw,y/th));
 }`;
   function sh(tipo, src) { const o = gl.createShader(tipo); gl.shaderSource(o, src); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null; }
@@ -447,7 +467,7 @@ void main(){
   const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
   const aP = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(aP); gl.vertexAttribPointer(aP, 2, gl.FLOAT, false, 0, 0);
-  const U = {}; ['res', 'off', 'tw', 'th', 'bend', 'dpr'].forEach((k) => { U[k] = gl.getUniformLocation(pr, k); });
+  const U = {}; ['res', 'off', 'tw', 'th', 'dpr', 'amp', 'k', 'fase', 'cy', 'incl'].forEach((k) => { U[k] = gl.getUniformLocation(pr, k); });
   const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
   [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(([a, b]) => gl.texParameteri(gl.TEXTURE_2D, a, b));
   gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
@@ -485,26 +505,35 @@ void main(){
     gl.bindTexture(gl.TEXTURE_2D, tex);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, oc);
   }
+  let EXT = 0, tam = 100;
   function mede() {
     dpr = Math.min(devicePixelRatio || 1, 2);
-    const W = faixa.clientWidth, H = faixa.clientHeight;
+    tam = parseFloat(getComputedStyle(trilho).fontSize) || 100;
+    EXT = Math.round(tam * 0.9);           // a curva passa das bordas da faixa: o canvas cresce para cima e para baixo
+    const W = faixa.clientWidth, H = faixa.clientHeight + EXT * 2;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
-    cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    cv.style.width = W + 'px'; cv.style.height = H + 'px'; cv.style.top = -EXT + 'px';
     gl.viewport(0, 0, cv.width, cv.height);
   }
 
-  const BASE = 36, MAX = 180;   // curva dobrada (Felipe, 05/12)
-  let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0, off = 0, t0 = 0, hover = false;
+  // Curva em repouso: um arco largo que desce no meio e sobe nas pontas, com leve balanço no tempo.
+  // Rolar a página aprofunda o arco, inclina a faixa e acelera o texto (o sentido da rolagem inverte a inclinação).
+  let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0, off = 0, t0 = 0;
   addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
   function quadro(t) {
     const dt = t0 ? Math.min(t - t0, 50) : 16; t0 = t;
-    vel += (alvo - vel) * 0.12; alvo *= 0.88;
-    const W = cv.width / dpr, k = Math.min(1, W / 1200);
-    const s = vel < -0.02 ? -1 : 1, A = s * (BASE + Math.abs(vel) * (MAX - BASE)) * k;
-    off = (off + dt * (tw / 26000) * (1 + Math.abs(vel) * 1.5)) % tw;
+    vel += (alvo - vel) * 0.08; alvo *= 0.9;
+    const W = cv.width / dpr, H = cv.height / dpr, av = Math.abs(vel), seg = t / 1000;
+    const amp = tam * (0.62 + av * 0.55);
+    const k = 1.2;
+    const fase = 0.32 * Math.sin(seg * 0.55) + vel * 0.5;
+    const incl = tam * (0.12 * Math.sin(seg * 0.37 + 1) + vel * 0.35);
+    const cy = H / 2 - amp * (Math.sin(k) / k) - vel * tam * 0.15;   // centra o arco na faixa
+    off = (off + dt * (tw / 26000) * (1 + av * 2.2)) % tw;
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform2f(U.res, cv.width, cv.height); gl.uniform1f(U.off, off); gl.uniform1f(U.tw, tw);
-    gl.uniform1f(U.th, th); gl.uniform1f(U.bend, A); gl.uniform1f(U.dpr, dpr);
+    gl.uniform1f(U.th, th); gl.uniform1f(U.dpr, dpr);
+    gl.uniform1f(U.amp, amp); gl.uniform1f(U.k, k); gl.uniform1f(U.fase, fase); gl.uniform1f(U.cy, cy); gl.uniform1f(U.incl, incl);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     raf = ativo ? requestAnimationFrame(quadro) : 0; if (!raf) t0 = 0;
   }

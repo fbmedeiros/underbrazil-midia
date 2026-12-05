@@ -716,3 +716,6 @@ html.warp-on .warp-pronto img{opacity:0!important}
 /* Subtítulo da hero em 2 linhas equilibradas no celular (Felipe, 05/12) */
 .hero .so-mob{display:none}
 @media (max-width:820px){.hero p{text-wrap:balance}.hero .so-mob{display:inline}}
+/* marquee WebGL: o arco passa das bordas da faixa (Felipe, 05/12) */
+.rodape .mq-faixa.com-gl{overflow:visible}
+.rodape .mq-faixa .mq-gl{z-index:1}
