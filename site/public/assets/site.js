@@ -307,7 +307,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
     if (a.classList.contains('selo')) return 'Início';
     const href = a.getAttribute('href') || a.href || '', txt = (a.textContent || '').toLowerCase(), k = a.dataset.link || '';
     if (k.startsWith('playlist') || /spotify\.com|lnk\.to|deezer|bandcamp/.test(href)) return 'Ouvir';
-    if (/indique|conte uma|mande|manda o seu|direct/.test(txt)) return 'Enviar';
+    if (/indique|conte uma|mande|manda o seu|direct|pauta/.test(txt)) return 'Enviar';
     if (/instagram\.com\/reel\//.test(href)) return 'Assistir';
     if (/instagram\.com\/p\//.test(href)) return /comentar/.test(txt) ? 'Comentar' : 'Ver';
     if (k === 'instagram') return a.classList.contains('tile') ? 'Ver' : 'Seguir';
