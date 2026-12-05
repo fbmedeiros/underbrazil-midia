@@ -433,7 +433,7 @@ void main(){
   vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y)/dpr;
   float W=res.x/dpr,H=res.y/dpr;
   float u=f.x/W*2.-1.;
-  float y=f.y-bend*(u*u-.35)-(H-th)*.5;
+  float y=f.y-bend*(u*u-.5)-(H-th)*.5;
   if(y<0.||y>th){gl_FragColor=vec4(0.);return;}
   float x=mod(f.x+off,tw);
   gl_FragColor=texture2D(t,vec2(x/tw,y/th));
@@ -493,7 +493,7 @@ void main(){
     gl.viewport(0, 0, cv.width, cv.height);
   }
 
-  const BASE = 18, MAX = 90;
+  const BASE = 36, MAX = 180;   // curva dobrada (Felipe, 05/12)
   let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0, off = 0, t0 = 0, hover = false;
   addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
   function quadro(t) {
