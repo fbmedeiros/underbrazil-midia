@@ -365,3 +365,33 @@ if ('IntersectionObserver' in window && !semMovimento) {
   }
   new IntersectionObserver(([e]) => { ativo = e.isIntersecting; if (ativo && !raf) raf = requestAnimationFrame(quadro); }, { rootMargin: '100px' }).observe(faixa);
 })();
+
+// Sublinhado aleatório nos links de texto (ref. Osmo "random underline", Felipe 05/12):
+// em repouso, linha reta; no hover a linha sai e um rabisco feito à mão, sorteado entre 6, se desenha.
+(function () {
+  const RABISCOS = [
+    'M2 22 C 60 12, 120 30, 180 20 S 280 14, 308 22',
+    'M2 26 Q 40 8, 80 24 T 160 22 T 240 20 T 308 18',
+    'M2 18 C 90 30, 200 6, 308 24',
+    'M2 24 L 40 16 L 80 26 L 120 15 L 160 26 L 200 16 L 240 25 L 280 17 L 308 22',
+    'M2 20 C 50 30, 70 8, 120 20 S 190 32, 230 18 S 290 10, 308 22',
+    'M4 26 C 80 18, 160 16, 306 14 M 30 32 C 110 26, 200 24, 290 22'
+  ];
+  const NS = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll('a.link, a.mais-link, .pl .acao').forEach((a) => {
+    a.classList.add('sub-rand');
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 310 40'); svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('aria-hidden', 'true'); svg.classList.add('rabisco');
+    const p = document.createElementNS(NS, 'path'); p.setAttribute('pathLength', '1'); p.setAttribute('vector-effect', 'non-scaling-stroke');
+    svg.appendChild(p); a.appendChild(svg);
+    const alvo = a.closest('.pl') || a;
+    let ultimo = -1;
+    alvo.addEventListener('mouseenter', () => {
+      let i; do { i = Math.floor(Math.random() * RABISCOS.length); } while (i === ultimo); ultimo = i;
+      p.setAttribute('d', RABISCOS[i]);
+      a.classList.remove('sai'); void p.getBoundingClientRect(); a.classList.add('rabiscando');
+    });
+    alvo.addEventListener('mouseleave', () => { a.classList.remove('rabiscando'); a.classList.add('sai'); });
+  });
+})();
