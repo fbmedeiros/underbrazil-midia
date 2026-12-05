@@ -33,6 +33,11 @@
       "source": "/mapa",
       "destination": "/p/mapa-punk-nordeste",
       "permanent": false
+    },
+    {
+      "source": "/mandrake",
+      "destination": "/p/mc-taya-metal-mandrake",
+      "permanent": false
     }
   ]
 }
