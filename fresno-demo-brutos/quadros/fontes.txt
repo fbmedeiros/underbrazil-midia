@@ -1,0 +1,50 @@
+Fresno, fotos de época (2001-2005): fontes dos quadros
+Quadros extraídos em 2026-12-05 com ffmpeg -vf fps=0.5 (1 quadro a cada 2 s). Vídeos não guardados.
+Data = data de upload no YouTube, não a data da gravação (a data do evento vem do título/descrição e está [confirmar]).
+Resolução = a máxima oferecida pelo YouTube (todos os originais são de baixa resolução).
+
+======================================================================
+pasta: jornal-hoje-2005/ (96 quadros)
+url: https://www.youtube.com/watch?v=SVGTT4a9ntM
+título: Fresno - Entrevista (Jornal Hoje 09 08 2005) Fioretti @LBVIDZ
+canal: LBVIDZ VINTAGE
+data de upload: 2019-07-17
+duração: 3:11
+resolução: 262p
+
+======================================================================
+pasta: croco-poa-2003/ (1719 quadros)
+url: https://www.youtube.com/watch?v=MheR4VoGcAU
+título: Fresno - 2003 - Ao Vivo em Porto Alegre na Croco! Show Completo
+canal: Canal do Lapão
+data de upload: 2022-05-19
+duração: 57:18
+resolução: 288p
+
+======================================================================
+pasta: poa-2004-onde-esta/ (97 quadros)
+url: https://www.youtube.com/watch?v=mcfD7Drmh3Y
+título: Fresno Onde Esta Ao Vivo POA, 24 09 2004
+canal: Noitesemfim
+data de upload: 2018-01-28
+duração: 3:15
+resolução: 262p
+
+======================================================================
+pasta: hangar110-2004-stonehenge/ (109 quadros)
+url: https://www.youtube.com/watch?v=CQtmTBrZyE0
+título: Stonehenge - Fresno @ Hangar 110 10/12/2004
+canal: Alexandre Kitamura
+data de upload: 2009-01-03
+duração: 3:38
+resolução: 262p
+descrição (trecho): créditos LBVIDZ; lançamento do CD O Rio A Cidade A Árvore, Hangar 110, 10/12/2004
+
+======================================================================
+NÃO BAIXADO: Fresno - Stonehenge (QUARTO DOS LIVROS 20 ANOS), canal Fresno
+url: https://www.youtube.com/watch?v=oV_xy7OHfyM (4:09)
+Motivo: o YouTube pediu login (verificação anti-bot) e o uso dos cookies do Chrome foi bloqueado pela permissão desta sessão.
+
+Não usados: Jornal Hoje também tem cópias em 6Hawyi_V61E, qhVF3A-tarQ, iWRKhRMGgDA (mesma duração, 3:12).
+Outros candidatos de época: WHYRqq5vcm0 (Mais Um Soldado, ao vivo 2003), ERqkT5Sqjx4 (Hangar 110, 12/02/2005, show completo),
+AWiaV3QiT_Y (Teu semblante - Recife, pediu login). Garagem Hermética: vídeos encontrados são de 2012, fora do período.

@@ -51,9 +51,16 @@ www.fresnorock.com.br
 04-frases-engasgadas
 id: PEsfSLz2Zu4
 url: https://www.youtube.com/watch?v=PEsfSLz2Zu4
-título (da playlist): Fresno - Frases Engasgadas
-duração (da playlist): 229 s (3:49)
-NÃO BAIXADO: o YouTube pediu login (verificação anti-bot). Data de upload e descrição pendentes.
+título: Fresno - Frases Engasgadas
+duração: 228 s (3:48)
+data de upload: 2010-08-21
+descrição:
+Banda: Fresno
+Album: O Acaso Do Erro (DEMO)
+Ano De Lançamento: 2001
+Integrantes: Lucas Silveira,Gustavo Mantovani,Bruno Teixeira e Pedro Cupertino.
+
+www.fresnorock.com.br
 
 ======================================================================
 05-a-sete-palmos-do-chao
