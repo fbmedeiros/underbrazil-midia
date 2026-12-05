@@ -427,19 +427,18 @@ if ('IntersectionObserver' in window && !semMovimento) {
   if (!gl) return;
 
   const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
-  // Texto em volta de um círculo enorme (ideia do Felipe, 05/12): o centro fica acima da faixa e a tela
-  // mostra só a parte de baixo do círculo passando, o que dá o arco simétrico na largura da viewport.
+  // Texto em volta de um círculo enorme (ideia do Felipe, 05/12): o centro fica abaixo da faixa e a tela
+  // mostra só o topo do círculo passando (arco para cima, Felipe 05/12), o que dá o arco simétrico na largura da viewport.
   // Cada pixel vira coordenada polar: o ângulo × raio é a posição no texto e a distância ao raio é a altura.
   const FS = `precision highp float;
 uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,dpr,R,cy;
 void main(){
   vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y)/dpr;
-  vec2 c=vec2(res.x/dpr*.5,cy-R);
+  vec2 c=vec2(res.x/dpr*.5,cy+R);
   vec2 v=f-c;
-  float d=length(v)-R;
-  float y=d+th*.5;
+  float y=R-length(v)+th*.5;
   if(y<0.||y>th){gl_FragColor=vec4(0.);return;}
-  float s=atan(v.x,v.y)*R;
+  float s=atan(v.x,-v.y)*R;
   float x=mod(s+off,tw);
   gl_FragColor=texture2D(t,vec2(x/tw,y/th));
 }`;
@@ -512,7 +511,7 @@ void main(){
     // flecha do arco: ~9% da largura visível em repouso, até ~14% rolando (raio do círculo sai da flecha)
     const flecha = W * (0.09 + av * 0.05);
     const R = ((W / 2) * (W / 2) + flecha * flecha) / (2 * flecha);
-    const cy = H / 2 + flecha * 0.45;   // ponto mais baixo do arco; as pontas sobem a flecha inteira
+    const cy = H / 2 - flecha * 0.45;   // ponto mais alto do arco; as pontas descem a flecha inteira
     off = (off + dt * (tw / 26000) * (1 + av * 2.2)) % tw;
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform2f(U.res, cv.width, cv.height); gl.uniform1f(U.off, off); gl.uniform1f(U.tw, tw);
