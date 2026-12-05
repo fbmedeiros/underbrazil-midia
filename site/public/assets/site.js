@@ -126,16 +126,32 @@ if ('IntersectionObserver' in window && !semMovimento) {
     el.classList.add('m-titulo');
   });
 
+  // Pixels pequenos (Felipe, 04/12, ref. pixelimageeffect.pages.dev): um canvas por foto, quadrados de ~14 px
+  // que somem numa onda de baixo para cima com ruído. Leve: nenhum elemento extra por quadrado.
   const FOTOS = '.tile figure:not(.cor), .posts figure, .foto-larga, .capa-disco, .mat-hero';
+  const CEL = innerWidth < 820 ? 12 : 14;
   document.querySelectorAll(FOTOS).forEach((f) => {
-    const r = f.getBoundingClientRect();
-    const cols = 8, rows = Math.max(3, Math.round(cols * (r.height || 1) / (r.width || 1)));
-    const px = document.createElement('div');
-    px.className = 'pixels'; px.setAttribute('aria-hidden', 'true');
-    px.style.gridTemplateColumns = `repeat(${cols},1fr)`; px.style.gridTemplateRows = `repeat(${rows},1fr)`;
-    for (let k = 0; k < cols * rows; k++) { const c = document.createElement('i'); c.style.animationDelay = Math.round(Math.random() * 650) + 'ms'; px.appendChild(c); }
+    const cv = document.createElement('canvas');
+    cv.className = 'pixels'; cv.setAttribute('aria-hidden', 'true');
     if (getComputedStyle(f).position === 'static') f.style.position = 'relative';
-    f.appendChild(px); f.classList.add('m-foto');
+    f.appendChild(cv); f.classList.add('m-foto');
+    cv._revela = () => {
+      const r = f.getBoundingClientRect(), w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+      cv.width = w; cv.height = h;
+      const ctx = cv.getContext('2d'); ctx.fillStyle = '#0c0c0c'; ctx.fillRect(0, 0, w, h);
+      cv.style.background = 'none';
+      const cols = Math.ceil(w / CEL), rows = Math.ceil(h / CEL), cels = [];
+      for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++)
+        cels.push([x * CEL, y * CEL, (1 - y / rows) * 520 + Math.random() * 420]);
+      cels.sort((a, b) => a[2] - b[2]);
+      let i = 0; const t0 = performance.now();
+      const passo = (t) => {
+        const dt = t - t0;
+        while (i < cels.length && cels[i][2] <= dt) { ctx.clearRect(cels[i][0], cels[i][1], CEL, CEL); i++; }
+        if (i < cels.length) requestAnimationFrame(passo); else cv.remove();
+      };
+      requestAnimationFrame(passo);
+    };
   });
 
   document.querySelectorAll('.rodape .base .marcas').forEach((m) => m.classList.add('m-marca'));
@@ -144,7 +160,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
     if (!e.isIntersecting) return;
     e.target.classList.add('em-cena'); io2.unobserve(e.target);
     const px = e.target.querySelector(':scope > .pixels');
-    if (px) setTimeout(() => px.remove(), 1400);
+    if (px && px._revela) px._revela();
   }), { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('.m-titulo, .m-foto, .m-marca').forEach((el) => io2.observe(el));
 }
@@ -332,18 +348,18 @@ if ('IntersectionObserver' in window && !semMovimento) {
   const faixa = document.querySelector('.rodape .mq-faixa');
   if (!faixa || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const itens = [...faixa.querySelectorAll('.mq-grupo > *')];
-  const BASE = 7, MAX = 34;                // px: curva em repouso e curva máxima
+  const BASE = 18, MAX = 90;                // px: curva em repouso e curva máxima (mais forte, Felipe 05/12)
   let vel = 0, alvo = 0, ultimoY = scrollY, ativo = false, raf = 0;
   addEventListener('scroll', () => { const y = scrollY; alvo = Math.max(-1, Math.min(1, (y - ultimoY) / 40)); ultimoY = y; }, { passive: true });
   function quadro() {
     vel += (alvo - vel) * 0.12; alvo *= 0.88;
-    const W = innerWidth, A = BASE + Math.abs(vel) * (MAX - BASE), s = vel < -0.02 ? -1 : 1;
+    const W = innerWidth, A = (BASE + Math.abs(vel) * (MAX - BASE)) * Math.min(1, W / 1200), s = vel < -0.02 ? -1 : 1;
     for (const el of itens) {
       const r = el.getBoundingClientRect();
       if (r.right < -200 || r.left > W + 200) continue;
       const u = ((r.left + r.width / 2) / W) * 2 - 1;     // -1 (esquerda) a 1 (direita)
       el.style.translate = `0 ${(s * A * (u * u - 0.35)).toFixed(2)}px`;
-      el.style.rotate = `${(s * A * u * 0.09).toFixed(2)}deg`;
+      el.style.rotate = `${(s * A * u * 0.07).toFixed(2)}deg`;
     }
     raf = ativo ? requestAnimationFrame(quadro) : 0;
   }
