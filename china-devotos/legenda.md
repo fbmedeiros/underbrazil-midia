@@ -1,6 +1,6 @@
 Comenta SHEIK que a gente te manda o único disco do Sheik Tosado.
 
-No show "Devotos com vida", no Sesc Pompeia (27/11), a @devotosoficial chamou convidados. Um deles foi o China (@chinaina), que subiu ao palco para cantar uma do Sheik Tosado, a banda que ele montou em 1996. A música foi composta em 1998, com o irmão.
+No show "Devotos com vida", no Sesc Pompeia (27/11), a @devotosoficial (com Cannibal, @canni1000) chamou convidados. Um deles foi o China (@chinaina), que subiu ao palco para cantar uma do Sheik Tosado, a banda que ele montou em 1996. A música foi composta em 1998, com o irmão.
 
 Nas palavras do China: "Das maiores honras que poderia ter na minha carreira."
 
