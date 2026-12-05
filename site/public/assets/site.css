@@ -713,3 +713,6 @@ html.warp-on .warp-pronto img{opacity:0!important}
 .t-radar .t-sticker img{transform:rotate(6deg)}
 .ticket:not([aria-disabled="true"]):hover .t-sticker img{transform:rotate(0deg) scale(1.04)}
 @media (max-width:860px){.t-sticker{height:150px;justify-content:flex-start;margin:0 0 4px}.t-sticker img{max-height:100%}}
+/* Subtítulo da hero em 2 linhas equilibradas no celular (Felipe, 05/12) */
+.hero .so-mob{display:none}
+@media (max-width:820px){.hero p{text-wrap:balance}.hero .so-mob{display:inline}}
