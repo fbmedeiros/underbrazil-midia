@@ -427,34 +427,19 @@ if ('IntersectionObserver' in window && !semMovimento) {
   if (!gl) return;
 
   const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
-  // Texto que corre ao longo de uma curva (como o textPath do InfiniteScrollParallax do Codrops, ref. do Felipe 05/12):
-  // cada pixel acha o ponto mais próximo da curva (Newton), o comprimento do arco até ali vira o x do texto
-  // e a distância à curva vira o y. Assim as letras giram com a curva em vez de só esticar na vertical.
+  // Texto em volta de um círculo enorme (ideia do Felipe, 05/12): o centro fica acima da faixa e a tela
+  // mostra só a parte de baixo do círculo passando, o que dá o arco simétrico na largura da viewport.
+  // Cada pixel vira coordenada polar: o ângulo × raio é a posição no texto e a distância ao raio é a altura.
   const FS = `precision highp float;
-uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,dpr,amp,k,fase,cy,incl;
-float W;
-float fy(float x){float u=x/W*2.-1.;return cy+amp*cos(k*u+fase)+incl*u;}
-float fd(float x){float u=x/W*2.-1.;return (-amp*k*sin(k*u+fase)+incl)*2./W;}
-float fdd(float x){float u=x/W*2.-1.;float q=2./W;return -amp*k*k*cos(k*u+fase)*q*q;}
+uniform sampler2D t;uniform vec2 res;uniform float off,tw,th,dpr,R,cy;
 void main(){
-  W=res.x/dpr;
   vec2 f=vec2(gl_FragCoord.x,res.y-gl_FragCoord.y)/dpr;
-  float x0=f.x;
-  for(int i=0;i<5;i++){
-    float y0=fy(x0),d1=fd(x0),d2=fdd(x0);
-    float g=(f.x-x0)+(f.y-y0)*d1;
-    float gp=-1.-d1*d1+(f.y-y0)*d2;
-    x0-=g/gp;
-  }
-  float d1=fd(x0);
-  vec2 n=vec2(-d1,1.)/sqrt(1.+d1*d1);
-  float d=dot(f-vec2(x0,fy(x0)),n);
+  vec2 c=vec2(res.x/dpr*.5,cy-R);
+  vec2 v=f-c;
+  float d=length(v)-R;
   float y=d+th*.5;
   if(y<0.||y>th){gl_FragColor=vec4(0.);return;}
-  // comprimento do arco de 0 até x0 (Simpson, 16 passos)
-  float h=x0/16.,s=0.;
-  for(int i=0;i<=16;i++){float xi=float(i)*h;float dd=fd(xi);float w=(i==0||i==16)?1.:(mod(float(i),2.)==1.?4.:2.);s+=w*sqrt(1.+dd*dd);}
-  s*=h/3.;
+  float s=atan(v.x,v.y)*R;
   float x=mod(s+off,tw);
   gl_FragColor=texture2D(t,vec2(x/tw,y/th));
 }`;
@@ -467,7 +452,7 @@ void main(){
   const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
   const aP = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(aP); gl.vertexAttribPointer(aP, 2, gl.FLOAT, false, 0, 0);
-  const U = {}; ['res', 'off', 'tw', 'th', 'dpr', 'amp', 'k', 'fase', 'cy', 'incl'].forEach((k) => { U[k] = gl.getUniformLocation(pr, k); });
+  const U = {}; ['res', 'off', 'tw', 'th', 'dpr', 'R', 'cy'].forEach((k) => { U[k] = gl.getUniformLocation(pr, k); });
   const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
   [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(([a, b]) => gl.texParameteri(gl.TEXTURE_2D, a, b));
   gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
@@ -523,18 +508,16 @@ void main(){
   function quadro(t) {
     const dt = t0 ? Math.min(t - t0, 50) : 16; t0 = t;
     vel += (alvo - vel) * 0.08; alvo *= 0.9;
-    const W = cv.width / dpr, H = cv.height / dpr, av = Math.abs(vel), seg = t / 1000;
-    // o arco é medido pela largura da tela (só o que está visível), como na referência: ~9% da largura de flecha
-    const amp = W * 0.135 * (1 + av * 0.6);
-    const k = 1.25;
-    const fase = 0.32 * Math.sin(seg * 0.55) + vel * 0.5;
-    const incl = W * (0.012 * Math.sin(seg * 0.37 + 1) + vel * 0.04);
-    const cy = H / 2 - amp * (Math.sin(k) / k) - vel * tam * 0.15;   // centra o arco na faixa
+    const W = cv.width / dpr, H = cv.height / dpr, av = Math.abs(vel);
+    // flecha do arco: ~9% da largura visível em repouso, até ~14% rolando (raio do círculo sai da flecha)
+    const flecha = W * (0.09 + av * 0.05);
+    const R = ((W / 2) * (W / 2) + flecha * flecha) / (2 * flecha);
+    const cy = H / 2 + flecha * 0.45;   // ponto mais baixo do arco; as pontas sobem a flecha inteira
     off = (off + dt * (tw / 26000) * (1 + av * 2.2)) % tw;
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform2f(U.res, cv.width, cv.height); gl.uniform1f(U.off, off); gl.uniform1f(U.tw, tw);
     gl.uniform1f(U.th, th); gl.uniform1f(U.dpr, dpr);
-    gl.uniform1f(U.amp, amp); gl.uniform1f(U.k, k); gl.uniform1f(U.fase, fase); gl.uniform1f(U.cy, cy); gl.uniform1f(U.incl, incl);
+    gl.uniform1f(U.R, R); gl.uniform1f(U.cy, cy);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     raf = ativo ? requestAnimationFrame(quadro) : 0; if (!raf) t0 = 0;
   }
