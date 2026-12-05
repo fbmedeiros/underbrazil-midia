@@ -37,6 +37,11 @@
       "source": "/sheik",
       "destination": "/p/china-devotos-sheik-tosado",
       "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/p/fresno-o-acaso-do-erro",
+      "permanent": false
     }
   ]
 }
