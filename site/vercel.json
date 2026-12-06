@@ -42,6 +42,11 @@
       "source": "/demo",
       "destination": "/p/fresno-o-acaso-do-erro",
       "permanent": false
+    },
+    {
+      "source": "/hateen",
+      "destination": "/p/hateen",
+      "permanent": false
     }
   ]
 }
