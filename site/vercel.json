@@ -57,6 +57,11 @@
       "source": "/ggg",
       "destination": "/p/giovanna-moraes",
       "permanent": false
+    },
+    {
+      "source": "/mtv",
+      "destination": "/p/time-de-ouro-mtv",
+      "permanent": false
     }
   ]
 }
