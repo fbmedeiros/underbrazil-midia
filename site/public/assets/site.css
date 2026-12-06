@@ -733,3 +733,5 @@ html.warp-on .warp-pronto img{opacity:0!important}
 .cookies .ck-nao{background:transparent;color:var(--branco)}
 .cookies button:hover{filter:brightness(1.08)}
 @media (prefers-reduced-motion:reduce){.cookies{transition:none}}
+
+.player-video iframe{aspect-ratio:16/9;height:auto}

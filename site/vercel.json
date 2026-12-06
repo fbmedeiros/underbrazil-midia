@@ -47,6 +47,11 @@
       "source": "/hateen",
       "destination": "/p/hateen",
       "permanent": false
+    },
+    {
+      "source": "/clemente",
+      "destination": "/p/clemente-inocentes",
+      "permanent": false
     }
   ]
 }
