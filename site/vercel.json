@@ -52,6 +52,11 @@
       "source": "/clemente",
       "destination": "/p/clemente-inocentes",
       "permanent": false
+    },
+    {
+      "source": "/ggg",
+      "destination": "/p/giovanna-moraes",
+      "permanent": false
     }
   ]
 }
