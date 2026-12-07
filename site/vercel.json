@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/gritando",
+      "destination": "/p/gritando-hc",
+      "permanent": false
+    },
+    {
       "source": "/europa",
       "destination": "/p/punk-rock-holiday-2027",
       "permanent": false
