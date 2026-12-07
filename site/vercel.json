@@ -59,6 +59,11 @@
       "permanent": false
     },
     {
+      "source": "/vj",
+      "destination": "/p/time-de-ouro-mtv-parte-2",
+      "permanent": false
+    },
+    {
       "source": "/mtv",
       "destination": "/p/time-de-ouro-mtv",
       "permanent": false
