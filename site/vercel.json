@@ -62,6 +62,11 @@
       "source": "/mtv",
       "destination": "/p/time-de-ouro-mtv",
       "permanent": false
+    },
+    {
+      "source": "/europa",
+      "destination": "/p/punk-rock-holiday-2027",
+      "permanent": false
     }
   ]
 }
