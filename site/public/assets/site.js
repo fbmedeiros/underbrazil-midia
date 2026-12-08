@@ -6,6 +6,8 @@ const UB = {
   playlistRadar: 'https://open.spotify.com/playlist/6ovwJzFbCJMwEgfrf5AXxH', // Radar Under · Nova Geração do Punk BR
   // Endpoint do serviço de newsletter (ex.: Buttondown: https://buttondown.com/api/emails/embed-subscribe/USUARIO)
   newsletterAction: '',
+  // Planilha do Google (Apps Script publicado como app da web; Felipe, 08/12): URL que termina em /exec
+  newsletterPlanilha: '',
   // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
   ga: '',
 };
@@ -27,7 +29,19 @@ document.querySelectorAll('[data-link]').forEach((el) => {
 
 document.querySelectorAll('form[data-newsletter]').forEach((form) => {
   const msg = form.parentElement.querySelector('.form-msg');
-  if (UB.newsletterAction) {
+  if (UB.newsletterPlanilha) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = new URLSearchParams();
+      d.set('email', (form.email && form.email.value) || '');
+      d.set('consentimento', form.consentimento && form.consentimento.checked ? 'sim' : '');
+      d.set('pagina', location.pathname);
+      d.set('site_url', (form.site_url && form.site_url.value) || '');
+      fetch(UB.newsletterPlanilha, { method: 'POST', mode: 'no-cors', body: d }).catch(() => {});
+      if (msg) msg.textContent = 'Valeu! Teu e-mail está na lista do Radar Semanal. Te avisamos quando a primeira edição sair.';
+      form.reset();
+    });
+  } else if (UB.newsletterAction) {
     form.action = UB.newsletterAction;
     form.method = 'post';
     form.target = '_blank';
