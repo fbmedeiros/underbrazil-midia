@@ -74,6 +74,11 @@
       "permanent": false
     },
     {
+      "source": "/mangue",
+      "destination": "/p/manguebeat",
+      "permanent": false
+    },
+    {
       "source": "/europa",
       "destination": "/p/punk-rock-holiday-2027",
       "permanent": false
