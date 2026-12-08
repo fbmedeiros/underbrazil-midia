@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/skatalites",
+      "destination": "/p/skatalites",
+      "permanent": false
+    },
+    {
       "source": "/gritando",
       "destination": "/p/gritando-hc",
       "permanent": false
