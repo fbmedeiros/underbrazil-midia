@@ -580,3 +580,7 @@ void main(){
   if (ID && escolha === 'sim') carregaGA();
   else if ((ID && !escolha) || demo) setTimeout(abre, document.documentElement.classList.contains('carregando') ? 4200 : 1200);
 })();
+
+// Playlists: troca o player ao clicar na lista (08/12)
+(function(){var fr=document.getElementById('pl-frame');if(!fr)return;var bs=document.querySelectorAll('.pl-lista button');var ab=document.querySelector('#playlists .cab .link');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var id=b.getAttribute('data-pl');fr.src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';fr.title=b.getAttribute('data-nome')+' no Spotify';if(ab){ab.href='https://open.spotify.com/playlist/'+id;ab.removeAttribute('data-link')}})})})();
