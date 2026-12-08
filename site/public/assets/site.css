@@ -752,3 +752,7 @@ html.warp-on .warp-pronto img{opacity:0!important}
 .pl-lista small{display:block;color:var(--cinza);font-size:14px;margin-top:4px}
 .pl-lista button[aria-selected="true"] small{color:var(--preto)}
 @media (max-width:820px){.pl-box{grid-template-columns:1fr;gap:16px}.pl-embed iframe{height:352px}.pl-lista{order:-1}}
+
+/* 08/12: marquee reto de novo (Felipe tirou o arco) */
+.rodape .mq-faixa{padding:.32em 0 .26em}
+@media (max-width:820px){.rodape .mq-faixa{padding:.32em 0 .26em}}

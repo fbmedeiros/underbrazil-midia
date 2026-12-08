@@ -364,6 +364,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
 
 // Marquee do rodapé com curvatura leve que reage à rolagem (inspirado no InfiniteScrollParallax do Codrops; Felipe, 04/12)
 (function () {
+  return; // 08/12: Felipe tirou o arco do marquee, que volta a ser reto
   const faixa = document.querySelector('.rodape .mq-faixa');
   if (!faixa || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const itens = [...faixa.querySelectorAll('.mq-grupo > *')];
@@ -420,6 +421,7 @@ if ('IntersectionObserver' in window && !semMovimento) {
 // Marquee do rodapé em WebGL (Felipe, 05/12): texto e gato viram uma textura única que se curva
 // como uma faixa contínua. Sem WebGL, fica a versão em blocos acima.
 (function () {
+  return; // 08/12: Felipe tirou o arco do marquee, que volta a ser reto
   const faixa = document.querySelector('.rodape .mq-faixa');
   if (!faixa || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const trilho = faixa.querySelector('.mq-trilho'), grupo = faixa.querySelector('.mq-grupo');
