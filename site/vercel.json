@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/psica",
+      "destination": "/p/festival-psica-2026",
+      "permanent": false
+    },
+    {
       "source": "/regina",
       "destination": "/p/cpm22-a-alguns-quilometros",
       "permanent": false
