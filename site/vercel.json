@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/skeep",
+      "destination": "/p/the-skeep",
+      "permanent": false
+    },
+    {
       "source": "/armas",
       "destination": "/p/mercenarias",
       "permanent": false
