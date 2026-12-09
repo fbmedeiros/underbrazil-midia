@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/megazord",
+      "destination": "/p/megazord",
+      "permanent": false
+    },
+    {
       "source": "/armas",
       "destination": "/p/mercenarias",
       "permanent": false
