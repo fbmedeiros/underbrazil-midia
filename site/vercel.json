@@ -20,7 +20,7 @@
     },
     {
       "source": "/mapa",
-      "destination": "/p/mapa-punk-nordeste",
+      "destination": "/p/mapa-do-rock",
       "permanent": false
     },
     {
@@ -87,6 +87,11 @@
       "source": "/europa",
       "destination": "/p/punk-rock-holiday-2027",
       "permanent": false
+    },
+    {
+      "source": "/p/mapa-punk-nordeste",
+      "destination": "/mapa",
+      "permanent": true
     }
   ]
 }

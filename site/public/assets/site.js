@@ -600,3 +600,31 @@ void main(){
 // Playlists: troca o player ao clicar na lista (08/12)
 (function(){var fr=document.getElementById('pl-frame');if(!fr)return;var bs=document.querySelectorAll('.pl-lista button');var ab=document.querySelector('#playlists .cab .link');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var id=b.getAttribute('data-pl');fr.src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';fr.title=b.getAttribute('data-nome')+' no Spotify';if(ab){ab.href='https://open.spotify.com/playlist/'+id;ab.removeAttribute('data-link')}})})})();
+
+// Mapa do Rock: filtro por estado (09/12)
+(() => {
+  const sel = document.getElementById('mapa-uf'); if (!sel) return;
+  const secoes = [...document.querySelectorAll('section.regiao')];
+  const regioes = [...document.querySelectorAll('.mapa-regiao')];
+  const vazio = document.querySelector('.mapa-vazio');
+  const nome = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o ? o.textContent.split(' · ')[0] : uf; };
+  const regDe = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o && o.parentElement.label; };
+  function aplica(uf, rolar) {
+    let achou = 0;
+    secoes.forEach((s) => {
+      if (s.dataset.uf) { const v = !uf || s.dataset.uf === uf; s.hidden = !v; if (v) achou++; return; }
+      let n = 0; s.querySelectorAll('li[data-uf]').forEach((li) => { const v = !uf || li.dataset.uf === uf; li.hidden = !v; if (v) n++; });
+      s.hidden = n === 0;
+    });
+    regioes.forEach((r) => { r.hidden = !!uf && r.dataset.reg !== regDe(uf); });
+    if (vazio) { vazio.hidden = !uf || achou > 0; const e = vazio.querySelector('.mapa-vazio-uf'); if (e) e.textContent = nome(uf); }
+    try { const u = new URL(location.href); if (uf) u.searchParams.set('uf', uf); else u.searchParams.delete('uf'); u.hash = ''; history.replaceState(null, '', u); } catch (e) {}
+    if (rolar) document.getElementById('estados').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  sel.addEventListener('change', () => aplica(sel.value, true));
+  document.querySelectorAll('.dest[data-ir]').forEach((a) => a.addEventListener('click', () => {
+    if (sel.value && sel.value !== a.dataset.ir) { sel.value = a.dataset.ir; aplica(a.dataset.ir, false); }
+  }));
+  let ini = ''; try { ini = (new URL(location.href).searchParams.get('uf') || '').toUpperCase(); } catch (e) {}
+  if (ini && sel.querySelector(`option[value="${ini}"]`)) { sel.value = ini; aplica(ini, false); }
+})();
