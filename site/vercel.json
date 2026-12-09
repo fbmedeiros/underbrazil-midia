@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/armas",
+      "destination": "/p/mercenarias",
+      "permanent": false
+    },
+    {
       "source": "/psica",
       "destination": "/p/festival-psica-2026",
       "permanent": false
