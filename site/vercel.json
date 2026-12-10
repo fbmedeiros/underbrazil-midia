@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/eskrota",
+      "destination": "/p/eskrota",
+      "permanent": false
+    },
+    {
       "source": "/insulto",
       "destination": "/p/matanza-arte-do-insulto",
       "permanent": false
