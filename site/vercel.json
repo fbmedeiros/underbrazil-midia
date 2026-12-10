@@ -122,6 +122,11 @@
       "source": "/veto",
       "destination": "/p/garotos-podres-censura",
       "permanent": false
+    },
+    {
+      "source": "/crypta",
+      "destination": "/p/crypta",
+      "permanent": false
     }
   ]
 }
