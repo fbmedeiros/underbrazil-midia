@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/pantera",
+      "destination": "/p/black-pantera",
+      "permanent": false
+    },
+    {
       "source": "/megazord",
       "destination": "/p/megazord",
       "permanent": false
