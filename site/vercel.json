@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/egoeris",
+      "destination": "/p/ego-eris",
+      "permanent": false
+    },
+    {
       "source": "/pantera",
       "destination": "/p/black-pantera",
       "permanent": false
