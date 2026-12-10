@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/insulto",
+      "destination": "/p/matanza-arte-do-insulto",
+      "permanent": false
+    },
+    {
       "source": "/pantera",
       "destination": "/p/black-pantera",
       "permanent": false
