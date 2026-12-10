@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/charlie",
+      "destination": "/p/charlie-brown-jr-demo",
+      "permanent": false
+    },
+    {
       "source": "/eskrota",
       "destination": "/p/eskrota",
       "permanent": false
