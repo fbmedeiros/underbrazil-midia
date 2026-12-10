@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/colera",
+      "destination": "/p/colera-europa-1987",
+      "permanent": false
+    },
+    {
       "source": "/egoeris",
       "destination": "/p/ego-eris",
       "permanent": false
