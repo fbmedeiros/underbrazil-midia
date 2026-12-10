@@ -9,6 +9,16 @@
       "permanent": false
     },
     {
+      "source": "/colera",
+      "destination": "/p/colera-europa-1987",
+      "permanent": false
+    },
+    {
+      "source": "/egoeris",
+      "destination": "/p/ego-eris",
+      "permanent": false
+    },
+    {
       "source": "/pantera",
       "destination": "/p/black-pantera",
       "permanent": false
