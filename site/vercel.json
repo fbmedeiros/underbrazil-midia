@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/credito",
+      "destination": "/p/thiago-calvino-credito",
+      "permanent": false
+    },
+    {
       "source": "/setlist",
       "destination": "/p/nxzero-setlist",
       "permanent": false
