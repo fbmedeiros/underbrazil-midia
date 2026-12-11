@@ -4,6 +4,21 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/charlie",
+      "destination": "/p/charlie-brown-jr-demo",
+      "permanent": false
+    },
+    {
+      "source": "/eskrota",
+      "destination": "/p/eskrota",
+      "permanent": false
+    },
+    {
+      "source": "/insulto",
+      "destination": "/p/matanza-arte-do-insulto",
+      "permanent": false
+    },
+    {
       "source": "/colera",
       "destination": "/p/colera-europa-1987",
       "permanent": false
