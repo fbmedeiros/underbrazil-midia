@@ -1,0 +1,192 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/fandom",
+      "destination": "/p/fandom-army-taticas",
+      "permanent": false
+    },
+    {
+      "source": "/ocupar",
+      "destination": "/p/pitty-ativista",
+      "permanent": false
+    },
+    {
+      "source": "/pense",
+      "destination": "/p/pense-casa-natura",
+      "permanent": false
+    },
+    {
+      "source": "/santos",
+      "destination": "/p/santos-california",
+      "permanent": false
+    },
+    {
+      "source": "/rancore",
+      "destination": "/p/rancore-brio",
+      "permanent": false
+    },
+    {
+      "source": "/credito",
+      "destination": "/p/thiago-calvino-credito",
+      "permanent": false
+    },
+    {
+      "source": "/setlist",
+      "destination": "/p/nxzero-setlist",
+      "permanent": false
+    },
+    {
+      "source": "/charlie",
+      "destination": "/p/charlie-brown-jr-demo",
+      "permanent": false
+    },
+    {
+      "source": "/eskrota",
+      "destination": "/p/eskrota",
+      "permanent": false
+    },
+    {
+      "source": "/insulto",
+      "destination": "/p/matanza-arte-do-insulto",
+      "permanent": false
+    },
+    {
+      "source": "/colera",
+      "destination": "/p/colera-europa-1987",
+      "permanent": false
+    },
+    {
+      "source": "/egoeris",
+      "destination": "/p/ego-eris",
+      "permanent": false
+    },
+    {
+      "source": "/pantera",
+      "destination": "/p/black-pantera",
+      "permanent": false
+    },
+    {
+      "source": "/megazord",
+      "destination": "/p/megazord",
+      "permanent": false
+    },
+    {
+      "source": "/skeep",
+      "destination": "/p/the-skeep",
+      "permanent": false
+    },
+    {
+      "source": "/armas",
+      "destination": "/p/mercenarias",
+      "permanent": false
+    },
+    {
+      "source": "/psica",
+      "destination": "/p/festival-psica-2026",
+      "permanent": false
+    },
+    {
+      "source": "/regina",
+      "destination": "/p/cpm22-a-alguns-quilometros",
+      "permanent": false
+    },
+    {
+      "source": "/versus",
+      "destination": "/p/sugar-kane-vs-zander",
+      "permanent": false
+    },
+    {
+      "source": "/chiclete",
+      "destination": "/p/bubblegum-punk-brasil",
+      "permanent": false
+    },
+    {
+      "source": "/mapa",
+      "destination": "/p/mapa-do-rock",
+      "permanent": false
+    },
+    {
+      "source": "/mandrake",
+      "destination": "/p/mc-taya-metal-mandrake",
+      "permanent": false
+    },
+    {
+      "source": "/novageracao",
+      "destination": "/p/nova-geracao-5-bandas",
+      "permanent": false
+    },
+    {
+      "source": "/sheik",
+      "destination": "/p/china-devotos-sheik-tosado",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/p/fresno-o-acaso-do-erro",
+      "permanent": false
+    },
+    {
+      "source": "/hateen",
+      "destination": "/p/hateen",
+      "permanent": false
+    },
+    {
+      "source": "/clemente",
+      "destination": "/p/clemente-inocentes",
+      "permanent": false
+    },
+    {
+      "source": "/ggg",
+      "destination": "/p/giovanna-moraes",
+      "permanent": false
+    },
+    {
+      "source": "/vj",
+      "destination": "/p/time-de-ouro-mtv-parte-2",
+      "permanent": false
+    },
+    {
+      "source": "/mtv",
+      "destination": "/p/time-de-ouro-mtv",
+      "permanent": false
+    },
+    {
+      "source": "/skatalites",
+      "destination": "/p/skatalites",
+      "permanent": false
+    },
+    {
+      "source": "/gritando",
+      "destination": "/p/gritando-hc",
+      "permanent": false
+    },
+    {
+      "source": "/mangue",
+      "destination": "/p/manguebeat",
+      "permanent": false
+    },
+    {
+      "source": "/europa",
+      "destination": "/p/punk-rock-holiday-2027",
+      "permanent": false
+    },
+    {
+      "source": "/p/mapa-punk-nordeste",
+      "destination": "/mapa",
+      "permanent": true
+    },
+    {
+      "source": "/veto",
+      "destination": "/p/garotos-podres-censura",
+      "permanent": false
+    },
+    {
+      "source": "/crypta",
+      "destination": "/p/crypta",
+      "permanent": false
+    }
+  ]
+}
