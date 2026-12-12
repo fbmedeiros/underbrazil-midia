@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/fandom",
+      "destination": "/p/fandom-army-taticas",
+      "permanent": false
+    },
+    {
       "source": "/ocupar",
       "destination": "/p/pitty-ativista",
       "permanent": false
