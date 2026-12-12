@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/rancore",
+      "destination": "/p/rancore-brio",
+      "permanent": false
+    },
+    {
       "source": "/credito",
       "destination": "/p/thiago-calvino-credito",
       "permanent": false
