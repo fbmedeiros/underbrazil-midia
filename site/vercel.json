@@ -4,6 +4,21 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/destrava",
+      "destination": "/p/paralisia-musical-30-bandas",
+      "permanent": false
+    },
+    {
+      "source": "/fandom",
+      "destination": "/p/fandom-army-taticas",
+      "permanent": false
+    },
+    {
+      "source": "/ocupar",
+      "destination": "/p/pitty-ativista",
+      "permanent": false
+    },
+    {
       "source": "/pense",
       "destination": "/p/pense-casa-natura",
       "permanent": false
