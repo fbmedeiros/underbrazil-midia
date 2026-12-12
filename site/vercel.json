@@ -39,6 +39,11 @@
       "permanent": false
     },
     {
+      "source": "/badluv",
+      "destination": "/p/bad-luv-mosh",
+      "permanent": false
+    },
+    {
       "source": "/gloria",
       "destination": "/p/gloria-rock-in-rio-2011",
       "permanent": false
