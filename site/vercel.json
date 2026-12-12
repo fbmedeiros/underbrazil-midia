@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/bolso",
+      "destination": "/p/quanto-custa-ser-fa",
+      "permanent": false
+    },
+    {
       "source": "/santos",
       "destination": "/p/santos-california",
       "permanent": false
