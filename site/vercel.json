@@ -29,6 +29,11 @@
       "permanent": false
     },
     {
+      "source": "/gloria",
+      "destination": "/p/gloria-rock-in-rio-2011",
+      "permanent": false
+    },
+    {
       "source": "/colera",
       "destination": "/p/colera-europa-1987",
       "permanent": false
