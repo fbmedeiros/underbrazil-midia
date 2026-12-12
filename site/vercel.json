@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/ocupar",
+      "destination": "/p/pitty-ativista",
+      "permanent": false
+    },
+    {
       "source": "/pense",
       "destination": "/p/pense-casa-natura",
       "permanent": false
