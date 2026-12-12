@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/santos",
+      "destination": "/p/santos-california",
+      "permanent": false
+    },
+    {
+      "source": "/rancore",
+      "destination": "/p/rancore-brio",
+      "permanent": false
+    },
+    {
       "source": "/credito",
       "destination": "/p/thiago-calvino-credito",
       "permanent": false
