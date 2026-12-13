@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/horadorock",
+      "destination": "/p/hora-do-rock-salvador",
+      "permanent": false
+    },
+    {
       "source": "/1997",
       "destination": "/p/discos-1997-30-anos",
       "permanent": false
