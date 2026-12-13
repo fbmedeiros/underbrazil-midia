@@ -33,17 +33,18 @@ def agenda_html():
         local = ', '.join(x for x in [s.get('casa') or 'Local a confirmar', s.get('endereco')] if x)
         bandas = ', '.join(e(b) for b in s['bandas'])
         tags = []
+        if s.get('gratis'): tags.append('<span class="ag-tag ag-tag-gratis">Grátis</span>')
         if s.get('mulheres'): tags.append('<span class="ag-tag">Com mulheres</span>')
         btns = []
         if s.get('ingresso'): btns.append('<a class="btn escuro" href="%s" target="_blank" rel="noopener">Ingressos</a>' % e(s['ingresso']))
         btns.append('<a class="ag-fonte" href="%s" target="_blank" rel="noopener">Fonte: %s</a>' % (e(s['fonte']), e(s['fonte_nome'])))
         out.append('<li class="ag-show" data-data="%s" data-fim="%s" data-uf="%s" data-cidade="%s"%s>'
                    '<div class="ag-data"><b>%s</b><span>%s</span><small>%s</small></div>'
-                   '<div class="ag-info"><h3>%s</h3><p class="ag-bandas">%s</p><p class="ag-onde"><strong>%s (%s)</strong> · %s%s</p>%s<div class="ag-acoes">%s</div></div></li>'
+                   '<div class="ag-info"><h3>%s</h3><p class="ag-bandas">%s</p><p class="ag-onde"><strong>%s (%s)</strong> · %s%s</p>%s%s<div class="ag-acoes">%s</div></div></li>'
                    % (s['data'], fim or s['data'], s['uf'], e(s['cidade']), ' data-mulheres="1"' if s.get('mulheres') else '',
                       dt.strftime('%d'), MESES[dt.month-1][:3], quando,
                       e(s['titulo']), bandas, e(s['cidade']), s['uf'], e(local), (' · ' + e(s['hora'])) if s.get('hora') else '',
-                      ('<p class="ag-tags">' + ''.join(tags) + '</p>') if tags else '', ''.join(btns)))
+                      ('<p class="ag-nota">' + e(s['nota']) + '</p>') if s.get('nota') else '', ('<p class="ag-tags">' + ''.join(tags) + '</p>') if tags else '', ''.join(btns)))
         ev = {'@type':'MusicEvent','name':s['titulo'],'startDate':s['data'] + ('' if not fim else ''),'eventStatus':'https://schema.org/EventScheduled',
               'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',
               'location':{'@type':'Place','name':s.get('casa') or s['cidade'],'address':{'@type':'PostalAddress','streetAddress':s.get('endereco',''),'addressLocality':s['cidade'],'addressRegion':s['uf'],'addressCountry':'BR'}},
