@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/1997",
+      "destination": "/p/discos-1997-30-anos",
+      "permanent": false
+    },
+    {
       "source": "/fistt",
       "destination": "/p/fistt-jundiai",
       "permanent": false
