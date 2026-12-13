@@ -8,6 +8,55 @@ rodape = (R/'src/partials/rodape.html').read_text()
 # Versão dos arquivos (hash do conteúdo) para o navegador não usar CSS/JS velho do cache.
 def v(nome): return hashlib.md5((R/'public/assets'/nome).read_bytes()).hexdigest()[:8]
 VER = {'/assets/site.css"': f'/assets/site.css?v={v("site.css")}"', '/assets/site.js"': f'/assets/site.js?v={v("site.js")}"', '/assets/shader.js"': f'/assets/shader.js?v={v("shader.js")}"', '/assets/warp.js"': f'/assets/warp.js?v={v("warp.js")}"'}
+
+# ---------- Agenda: agenda/shows.json vira a lista de /agenda (filtros e limpeza por data no site.js) ----------
+import json as _j, html as _h, datetime as _dt
+UFS = {'AC':'Acre','AL':'Alagoas','AP':'Amapá','AM':'Amazonas','BA':'Bahia','CE':'Ceará','DF':'Distrito Federal','ES':'Espírito Santo','GO':'Goiás','MA':'Maranhão','MT':'Mato Grosso','MS':'Mato Grosso do Sul','MG':'Minas Gerais','PA':'Pará','PB':'Paraíba','PR':'Paraná','PE':'Pernambuco','PI':'Piauí','RJ':'Rio de Janeiro','RN':'Rio Grande do Norte','RS':'Rio Grande do Sul','RO':'Rondônia','RR':'Roraima','SC':'Santa Catarina','SP':'São Paulo','SE':'Sergipe','TO':'Tocantins'}
+MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
+DIAS = ['seg','ter','qua','qui','sex','sáb','dom']
+def agenda_html():
+    d = _j.loads((R/'agenda/shows.json').read_text())
+    hoje = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=-3))).date().isoformat()
+    shows = sorted([s for s in d['shows'] if (s.get('fim') or s['data']) >= hoje], key=lambda s: (s['data'], s['cidade']))
+    e = lambda x: _h.escape(x or '', quote=True)
+    out, mes, evs = [], None, []
+    for s in shows:
+        dt = _dt.date.fromisoformat(s['data'])
+        m = (dt.year, dt.month)
+        if m != mes:
+            if mes: out.append('</ol>')
+            out.append('<h2 class="ag-mes" data-mes="%d-%02d">%s de %d</h2><ol class="ag-lista">' % (m[0], m[1], MESES[dt.month-1].capitalize(), dt.year))
+            mes = m
+        fim = s.get('fim')
+        quando = DIAS[dt.weekday()]
+        if fim: quando = 'até %s/%s' % (fim[8:10], fim[5:7])
+        local = ', '.join(x for x in [s.get('casa') or 'Local a confirmar', s.get('endereco')] if x)
+        bandas = ', '.join(e(b) for b in s['bandas'])
+        tags = []
+        if s.get('mulheres'): tags.append('<span class="ag-tag">Com mulheres</span>')
+        btns = []
+        if s.get('ingresso'): btns.append('<a class="btn escuro" href="%s" target="_blank" rel="noopener">Ingressos</a>' % e(s['ingresso']))
+        btns.append('<a class="ag-fonte" href="%s" target="_blank" rel="noopener">Fonte: %s</a>' % (e(s['fonte']), e(s['fonte_nome'])))
+        out.append('<li class="ag-show" data-data="%s" data-fim="%s" data-uf="%s" data-cidade="%s"%s>'
+                   '<div class="ag-data"><b>%s</b><span>%s</span><small>%s</small></div>'
+                   '<div class="ag-info"><h3>%s</h3><p class="ag-bandas">%s</p><p class="ag-onde"><strong>%s (%s)</strong> · %s%s</p>%s<div class="ag-acoes">%s</div></div></li>'
+                   % (s['data'], fim or s['data'], s['uf'], e(s['cidade']), ' data-mulheres="1"' if s.get('mulheres') else '',
+                      dt.strftime('%d'), MESES[dt.month-1][:3], quando,
+                      e(s['titulo']), bandas, e(s['cidade']), s['uf'], e(local), (' · ' + e(s['hora'])) if s.get('hora') else '',
+                      ('<p class="ag-tags">' + ''.join(tags) + '</p>') if tags else '', ''.join(btns)))
+        ev = {'@type':'MusicEvent','name':s['titulo'],'startDate':s['data'] + ('' if not fim else ''),'eventStatus':'https://schema.org/EventScheduled',
+              'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',
+              'location':{'@type':'Place','name':s.get('casa') or s['cidade'],'address':{'@type':'PostalAddress','streetAddress':s.get('endereco',''),'addressLocality':s['cidade'],'addressRegion':s['uf'],'addressCountry':'BR'}},
+              'performer':[{'@type':'MusicGroup','name':b} for b in s['bandas'] if 'divulgar' not in b]}
+        if fim: ev['endDate'] = fim
+        if s.get('ingresso'): ev['offers'] = {'@type':'Offer','url':s['ingresso']}
+        evs.append(ev)
+    if mes: out.append('</ol>')
+    ufs = sorted({s['uf'] for s in shows}, key=lambda u: UFS[u])
+    opts = '<option value="">Todos os estados</option>' + ''.join('<option value="%s">%s</option>' % (u, UFS[u]) for u in ufs)
+    at = _dt.date.fromisoformat(d['atualizado'])
+    return '\n'.join(out), opts, '%d de %s de %d' % (at.day, MESES[at.month-1], at.year), len(shows), evs
+AG = agenda_html() if (R/'agenda/shows.json').exists() else None
 for f in (R/'src').rglob('*.html'):
     if 'partials' in f.parts: continue
     rel = f.relative_to(R/'src')
@@ -15,6 +64,9 @@ for f in (R/'src').rglob('*.html'):
     out.parent.mkdir(parents=True, exist_ok=True)
     html = f.read_text().replace('<!--TOPO-->', topo + '<div class="conteudo">').replace('<!--RODAPE-->', '</div>\n' + rodape)
     for a, b in VER.items(): html = html.replace(a, b)
+    if AG and '<!--AGENDA-->' in html:
+        html = (html.replace('<!--AGENDA-->', AG[0]).replace('<!--AGENDA-UF-->', AG[1]).replace('<!--AGENDA-DATA-->', AG[2]).replace('<!--AGENDA-N-->', str(AG[3]))
+                .replace('</head>', '<script type="application/ld+json">' + _j.dumps({'@context':'https://schema.org','@graph':AG[4]}, ensure_ascii=False, separators=(',', ':')) + '</script>\n</head>', 1))
     out.write_text(html)
     print('ok', out.relative_to(R))
 
@@ -120,7 +172,8 @@ for c, t, d, pub, mod, tipo, a in mats:
 lt += ['', '## Páginas', '',
        '- [Início](%s/): destaques, posts recentes do Instagram, matérias e playlists' % SITE,
        '- [Matérias](%s/materias): todas as matérias publicadas' % SITE,
-       '- [Posts](%s/posts): todos os posts publicados no Instagram' % SITE, '',
+       '- [Posts](%s/posts): todos os posts publicados no Instagram' % SITE,
+       '- [Agenda](%s/agenda): próximos shows de punk, hardcore e rock underground no Brasil, por estado e cidade' % SITE, '',
        '## Links', '',
        '- [Instagram @underbrazil.com.br](https://www.instagram.com/underbrazil.com.br/)',
        '- [Playlist UnderBrazil · Punk Rock Brazuca (Spotify)](https://open.spotify.com/playlist/4h7IZQ8RJIZIpSqDhNmvs2)',

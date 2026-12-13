@@ -50,6 +50,7 @@ A UnderBrazil é um veículo independente brasileiro sobre a cena underground: p
 - [Início](https://underbrazil.com.br/): destaques, posts recentes do Instagram, matérias e playlists
 - [Matérias](https://underbrazil.com.br/materias): todas as matérias publicadas
 - [Posts](https://underbrazil.com.br/posts): todos os posts publicados no Instagram
+- [Agenda](https://underbrazil.com.br/agenda): próximos shows de punk, hardcore e rock underground no Brasil, por estado e cidade
 
 ## Links
 

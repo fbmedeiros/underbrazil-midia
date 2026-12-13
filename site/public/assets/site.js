@@ -628,3 +628,37 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
   let ini = ''; try { ini = (new URL(location.href).searchParams.get('uf') || '').toUpperCase(); } catch (e) {}
   if (ini && sel.querySelector(`option[value="${ini}"]`)) { sel.value = ini; aplica(ini, false); }
 })();
+
+// ---------- Agenda (/agenda): some com o que já passou e filtra por estado, cidade, mulheres e fora do eixo ----------
+(function () {
+  const uf = document.getElementById('ag-uf'); if (!uf) return;
+  const cid = document.getElementById('ag-cidade'), bm = document.getElementById('ag-mulheres'), be = document.getElementById('ag-eixo');
+  const n = document.getElementById('ag-n'), vazio = document.querySelector('.ag-vazio');
+  const shows = [...document.querySelectorAll('.ag-show')];
+  const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+  shows.forEach((s) => { if (s.dataset.fim < hoje) { s.remove(); s.dataset.passou = '1'; } });
+  const vivos = shows.filter((s) => !s.dataset.passou);
+  const q = new URLSearchParams(location.search);
+  function cidades() {
+    const atual = cid.value, lista = [...new Set(vivos.filter((s) => !uf.value || s.dataset.uf === uf.value).map((s) => s.dataset.cidade))].sort((a, b) => a.localeCompare(b, 'pt'));
+    cid.innerHTML = '<option value="">Todas as cidades</option>' + lista.map((c) => '<option>' + c.replace(/</g, '&lt;') + '</option>').join('');
+    if (lista.includes(atual)) cid.value = atual;
+  }
+  function aplica(grava) {
+    let k = 0;
+    vivos.forEach((s) => {
+      const ok = (!uf.value || s.dataset.uf === uf.value) && (!cid.value || s.dataset.cidade === cid.value)
+        && (bm.getAttribute('aria-pressed') !== 'true' || s.dataset.mulheres) && (be.getAttribute('aria-pressed') !== 'true' || !/^(SP|RJ)$/.test(s.dataset.uf));
+      s.hidden = !ok; if (ok) k++;
+    });
+    document.querySelectorAll('.ag-lista').forEach((l) => { const t = l.previousElementSibling; const tem = [...l.children].some((s) => !s.hidden); l.hidden = !tem; if (t) t.hidden = !tem; });
+    n.textContent = k; vazio.hidden = k > 0;
+    if (grava) { const p = new URLSearchParams(); if (uf.value) p.set('uf', uf.value); if (cid.value) p.set('cidade', cid.value); history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '')); }
+  }
+  if (q.get('uf')) uf.value = q.get('uf');
+  cidades(); if (q.get('cidade')) cid.value = q.get('cidade');
+  uf.addEventListener('change', () => { cid.value = ''; cidades(); aplica(true); });
+  cid.addEventListener('change', () => aplica(true));
+  [bm, be].forEach((b) => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); aplica(); }));
+  aplica();
+})();
