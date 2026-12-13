@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/posse",
+      "destination": "/p/rock-na-posse",
+      "permanent": false
+    },
+    {
       "source": "/horadorock",
       "destination": "/p/hora-do-rock-salvador",
       "permanent": false
