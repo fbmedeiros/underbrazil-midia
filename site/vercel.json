@@ -4,6 +4,61 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/mulamba",
+      "destination": "/p/mulamba-puta",
+      "permanent": false
+    },
+    {
+      "source": "/cachorro",
+      "destination": "/p/cachorro-grande-volta",
+      "permanent": false
+    },
+    {
+      "source": "/posse",
+      "destination": "/p/rock-na-posse",
+      "permanent": false
+    },
+    {
+      "source": "/horadorock",
+      "destination": "/p/hora-do-rock-salvador",
+      "permanent": false
+    },
+    {
+      "source": "/1997",
+      "destination": "/p/discos-1997-30-anos",
+      "permanent": false
+    },
+    {
+      "source": "/fistt",
+      "destination": "/p/fistt-jundiai",
+      "permanent": false
+    },
+    {
+      "source": "/abertura",
+      "destination": "/p/alanis-quem-abre",
+      "permanent": false
+    },
+    {
+      "source": "/destrava",
+      "destination": "/p/paralisia-musical-30-bandas",
+      "permanent": false
+    },
+    {
+      "source": "/fandom",
+      "destination": "/p/fandom-army-taticas",
+      "permanent": false
+    },
+    {
+      "source": "/vange",
+      "destination": "/p/vange-leonel",
+      "permanent": false
+    },
+    {
+      "source": "/ocupar",
+      "destination": "/p/pitty-ativista",
+      "permanent": false
+    },
+    {
       "source": "/pense",
       "destination": "/p/pense-casa-natura",
       "permanent": false
