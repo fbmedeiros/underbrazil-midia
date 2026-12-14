@@ -34,6 +34,11 @@
       "permanent": false
     },
     {
+      "source": "/abertura",
+      "destination": "/p/alanis-quem-abre",
+      "permanent": false
+    },
+    {
       "source": "/destrava",
       "destination": "/p/paralisia-musical-30-bandas",
       "permanent": false
