@@ -34,6 +34,11 @@
       "permanent": false
     },
     {
+      "source": "/vange",
+      "destination": "/p/vange-leonel",
+      "permanent": false
+    },
+    {
       "source": "/ocupar",
       "destination": "/p/pitty-ativista",
       "permanent": false
