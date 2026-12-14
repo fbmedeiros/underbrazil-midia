@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/mulamba",
+      "destination": "/p/mulamba-puta",
+      "permanent": false
+    },
+    {
       "source": "/posse",
       "destination": "/p/rock-na-posse",
       "permanent": false
