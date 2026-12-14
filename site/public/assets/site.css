@@ -823,3 +823,6 @@ html.warp-on .warp-pronto img{opacity:0!important}
 .atalho strong{font:700 18px/1.2 Inter;margin-top:4px;text-wrap:balance}
 .atalho small{font-size:13px;line-height:1.4;margin-top:4px;text-wrap:balance}
 @media (max-width:820px){.atalhos-grid{grid-template-columns:1fr;gap:10px}.atalho{padding:16px 18px}.atalho .ic{width:68px;height:68px}}
+/* Embargo: matéria só aparece nas listas na hora do post no Instagram (build.py + site.js) */
+[data-libera]{display:none!important}
+.materias>a.reserva{display:none!important}

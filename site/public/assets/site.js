@@ -662,3 +662,17 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
   [bm, be].forEach((b) => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); aplica(); }));
   aplica();
 })();
+
+// Embargo: libera na hora marcada os cards de matéria com data-libera (hora do post no Instagram)
+// e mantém 4 matérias visíveis na home, puxando as reservas.
+(() => {
+  const agora = Date.now();
+  document.querySelectorAll('[data-libera]').forEach((a) => { if (Date.parse(a.dataset.libera) <= agora) a.removeAttribute('data-libera'); });
+  document.querySelectorAll('#materias .materias').forEach((b) => {
+    let n = 0;
+    b.querySelectorAll(':scope > a').forEach((a) => {
+      if (a.hasAttribute('data-libera')) return;
+      if (n < 4) { a.classList.remove('reserva'); n++; } else a.classList.add('reserva');
+    });
+  });
+})();

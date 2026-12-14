@@ -71,6 +71,40 @@ for f in (R/'src').rglob('*.html'):
     out.write_text(html)
     print('ok', out.relative_to(R))
 
+# ---------- Embargo: matéria com <meta name="ub-libera" content="UTC"> (hora do post no Instagram) ----------
+# Até essa hora: some das listas (home, /materias, relacionados), fica fora do sitemap/llms e com noindex.
+# A URL direta continua funcionando (ManyChat). O site.js libera os cards sozinho na hora marcada.
+import re as _re
+AGORA = _dt.datetime.now(_dt.timezone.utc)
+_atal = {r['destination']: r['source'] for r in _j.loads((R/'vercel.json').read_text()).get('redirects', [])}
+EMB = {}
+for f in (R/'src/p').glob('*.html'):
+    m = _re.search(r'<meta name="ub-libera" content="([^"]+)"', f.read_text())
+    if not m or _dt.datetime.fromisoformat(m.group(1).replace('Z', '+00:00')) <= AGORA: continue
+    EMB['/p/' + f.stem] = m.group(1)
+    if '/p/' + f.stem in _atal: EMB[_atal['/p/' + f.stem]] = m.group(1)
+CARD = _re.compile(r'<a href="(/[^"]+)"(?: data-libera="[^"]*")?><figure>.*?</a>', _re.S)
+def _marca(h):
+    for c, iso in EMB.items(): h = h.replace('<a href="%s"><figure>' % c, '<a href="%s" data-libera="%s"><figure>' % (c, iso))
+    return h
+for f in sorted((R/'public').rglob('*.html'), key=lambda p: p.name == 'index.html' and p.parent == R/'public'):
+    h0 = h = f.read_text()
+    c = '/' + str(f.relative_to(R/'public').with_suffix(''))
+    if c in EMB and 'name="robots"' not in h: h = h.replace('<head>', '<head>\n<meta name="robots" content="noindex">', 1)
+    h = _marca(h)
+    if f == R/'public/index.html' and EMB:
+        i = h.find('<div class="materias revela">', h.find('id="materias"')); j = h.find('</div>', i)
+        bloco = h[i:j]
+        if 'data-libera' in bloco:
+            tem = set(_re.findall(r'<a href="(/[^"]+)"', bloco))
+            res, livres = [], 0
+            for m in CARD.finditer((R/'public/materias.html').read_text()):
+                if m.group(1) in tem or livres >= 4: continue
+                res.append(m.group(0).replace('<a href=', '<a class="reserva" href=', 1)); livres += 'data-libera' not in m.group(0)
+            h = h[:j] + '\n'.join(res) + '\n    ' + h[j:]
+    if h != h0: f.write_text(h)
+print('embargo:', sorted(k for k in EMB if k.startswith('/p/')))
+
 # ---------- Busca e IA: canonical, JSON-LD, sitemap.xml, robots.txt, llms.txt ----------
 import json, re, subprocess, datetime, html as H
 SITE = 'https://underbrazil.com.br'
@@ -138,7 +172,7 @@ for f in sorted((R/'src').rglob('*.html')):
         if sec: art['articleSection'] = H.unescape(sec.group(1))
         extra.append(ld(art))
         extra.append('<meta property="og:type" content="article">')
-        paginas.append((caminho, H.unescape(manchete), desc, pub, mod, tipo, atalho.get(caminho)))
+        if caminho not in EMB: paginas.append((caminho, H.unescape(manchete), desc, pub, mod, tipo, atalho.get(caminho)))
     else:
         extra.append(ld({'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': url, 'name': H.unescape(titulo),
                          'description': desc, 'inLanguage': 'pt-BR', 'isPartOf': {'@type': 'WebSite', 'url': SITE + '/', 'name': 'UnderBrazil'}}))
