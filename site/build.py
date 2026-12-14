@@ -7,7 +7,7 @@ topo = (R/'src/partials/topo.html').read_text()
 rodape = (R/'src/partials/rodape.html').read_text()
 # Versão dos arquivos (hash do conteúdo) para o navegador não usar CSS/JS velho do cache.
 def v(nome): return hashlib.md5((R/'public/assets'/nome).read_bytes()).hexdigest()[:8]
-VER = {'/assets/site.css"': f'/assets/site.css?v={v("site.css")}"', '/assets/site.js"': f'/assets/site.js?v={v("site.js")}"', '/assets/shader.js"': f'/assets/shader.js?v={v("shader.js")}"', '/assets/warp.js"': f'/assets/warp.js?v={v("warp.js")}"'}
+VER = {'/assets/site.css"': f'/assets/site.css?v={v("site.css")}"', '/assets/site.js"': f'/assets/site.js?v={v("site.js")}"', '/assets/shader.js"': f'/assets/shader.js?v={v("shader.js")}"', '/assets/warp.js"': f'/assets/warp.js?v={v("warp.js")}"', '/assets/sticker-peel.js"': f'/assets/sticker-peel.js?v={v("sticker-peel.js")}"'}
 
 # ---------- Agenda: agenda/shows.json vira a lista de /agenda (filtros e limpeza por data no site.js) ----------
 import json as _j, html as _h, datetime as _dt

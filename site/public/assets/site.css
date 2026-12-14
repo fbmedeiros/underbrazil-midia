@@ -826,3 +826,9 @@ html.warp-on .warp-pronto img{opacity:0!important}
 /* Embargo: matéria só aparece nas listas na hora do post no Instagram (build.py + site.js) */
 [data-libera]{display:none!important}
 .materias>a.reserva{display:none!important}
+/* Selo do topo com "sticker peel" (WebGL, só desktop): o canvas substitui a imagem quando fica pronto */
+.selo-in .sticker-peel{position:absolute;left:0;top:0;pointer-events:none;will-change:transform;z-index:2}
+.selo-in .sticker-peel-canvas{display:block;width:100%;height:100%;pointer-events:none}
+.selo-in .sticker-peel-hit{position:absolute;left:50%;top:50%;pointer-events:auto;user-select:none;-webkit-user-select:none}
+html.selo-peel .selo-in > img{opacity:0}
+html.selo-peel .selo:hover{transform:rotate(-4deg)}

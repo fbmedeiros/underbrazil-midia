@@ -676,3 +676,29 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
     });
   });
 })();
+
+// Selo do topo: efeito "sticker peel" no hover (só desktop com mouse). Porte do React Bits em sticker-peel.js.
+(() => {
+  if (!window.UBStickerPeel || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const d = document.documentElement, selo = document.querySelector('.selo');
+  const box = selo && selo.querySelector('.selo-in'), img = box && box.querySelector('img');
+  if (!img) return;
+  let sp = null, larg = 0;
+  const monta = () => {
+    const w = box.offsetWidth;
+    if (!w || w === larg) return;
+    if (sp) sp.destroy(), sp.root.remove();
+    larg = w;
+    sp = window.UBStickerPeel(box, {
+      imageSrc: img.currentSrc || img.src, width: w, draggable: false, intro: false,
+      peelBackHoverPct: 28, peelBackActivePct: 42, peelDirection: 210, curlRadius: 14,
+      finish: 'matte', backColor: '#ece4d6', lightingIntensity: 0.4, shadowIntensity: 0.55,
+      onReady: () => d.classList.add('selo-peel')
+    });
+    if (!sp) d.classList.remove('selo-peel');
+  };
+  const espera = () => d.classList.contains('selo-espera') || d.classList.contains('carregando');
+  const vai = () => { monta(); window.addEventListener('resize', () => { clearTimeout(vai.t); vai.t = setTimeout(monta, 200); }); };
+  if (!espera()) vai();
+  else { const mo = new MutationObserver(() => { if (!espera()) { mo.disconnect(); setTimeout(vai, 120); } }); mo.observe(d, { attributes: true, attributeFilter: ['class'] }); }
+})();
