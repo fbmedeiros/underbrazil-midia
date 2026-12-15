@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/censor",
+      "destination": "/p/ratos-de-porao-censura",
+      "permanent": false
+    },
+    {
       "source": "/grrrl",
       "destination": "/p/bulimia-riot-grrrl",
       "permanent": false
