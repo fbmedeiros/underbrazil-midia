@@ -39,6 +39,11 @@
       "permanent": false
     },
     {
+      "source": "/larissa",
+      "destination": "/p/larissa-luz",
+      "permanent": false
+    },
+    {
       "source": "/abertura",
       "destination": "/p/alanis-quem-abre",
       "permanent": false
