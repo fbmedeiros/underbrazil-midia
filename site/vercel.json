@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/deadfish",
+      "destination": "/p/dead-fish-natal-hangar-110",
+      "permanent": false
+    },
+    {
       "source": "/mulamba",
       "destination": "/p/mulamba-puta",
       "permanent": false
@@ -31,6 +36,11 @@
     {
       "source": "/fistt",
       "destination": "/p/fistt-jundiai",
+      "permanent": false
+    },
+    {
+      "source": "/larissa",
+      "destination": "/p/larissa-luz",
       "permanent": false
     },
     {
