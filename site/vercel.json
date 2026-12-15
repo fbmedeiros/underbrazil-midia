@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/grrrl",
+      "destination": "/p/bulimia-riot-grrrl",
+      "permanent": false
+    },
+    {
       "source": "/deadfish",
       "destination": "/p/dead-fish-natal-hangar-110",
       "permanent": false
