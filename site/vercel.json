@@ -34,6 +34,11 @@
       "permanent": false
     },
     {
+      "source": "/thrice",
+      "destination": "/p/thrice-quem-abre",
+      "permanent": false
+    },
+    {
       "source": "/abertura",
       "destination": "/p/alanis-quem-abre",
       "permanent": false
