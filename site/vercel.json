@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/caramelas",
+      "destination": "/p/as-caramelas",
+      "permanent": false
+    },
+    {
       "source": "/abril",
       "destination": "/p/abril-pro-rock",
       "permanent": false
