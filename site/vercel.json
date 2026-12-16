@@ -24,6 +24,11 @@
       "permanent": false
     },
     {
+      "source": "/karen",
+      "destination": "/p/karen-dio-hopeless",
+      "permanent": false
+    },
+    {
       "source": "/mulamba",
       "destination": "/p/mulamba-puta",
       "permanent": false
