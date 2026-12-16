@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/abril",
+      "destination": "/p/abril-pro-rock",
+      "permanent": false
+    },
+    {
       "source": "/censor",
       "destination": "/p/ratos-de-porao-censura",
       "permanent": false
