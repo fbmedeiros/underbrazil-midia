@@ -29,6 +29,11 @@
       "permanent": false
     },
     {
+      "source": "/parou",
+      "destination": "/p/parou-no-tempo-bandas-novas",
+      "permanent": false
+    },
+    {
       "source": "/acustico",
       "destination": "/p/titas-acustico-30",
       "permanent": false
