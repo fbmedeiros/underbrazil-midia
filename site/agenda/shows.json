@@ -662,6 +662,26 @@
    "fonte_nome": "Undershows"
   },
   {
+   "data": "2027-03-14",
+   "hora": "16h",
+   "titulo": "Point of No Return: último show",
+   "bandas": [
+    "Point of No Return",
+    "Nueva Ética",
+    "Catharsis",
+    "Agravo",
+    "BIG"
+   ],
+   "casa": "Espaço Usine",
+   "endereco": "Rua Barra Funda, 973",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "https://www.fastix.com.br/events/point-of-no-return-nueva-etica-catharsis-em-sao-paulo",
+   "fonte": "https://www.instagram.com/ndp.live/",
+   "fonte_nome": "NDP / Sonoridade Underground",
+   "mulheres": true
+  },
+  {
    "data": "2027-03-20",
    "hora": "",
    "titulo": "Inocentes e Invasores de Cérebros no Rio",

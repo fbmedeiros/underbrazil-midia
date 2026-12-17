@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/recusa",
+      "destination": "/p/point-of-no-return",
+      "permanent": false
+    },
+    {
       "source": "/monstro",
       "destination": "/p/monstro-discos",
       "permanent": false
