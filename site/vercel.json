@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/monstro",
+      "destination": "/p/monstro-discos",
+      "permanent": false
+    },
+    {
+      "source": "/juntatribo",
+      "destination": "/p/juntatribo",
+      "permanent": false
+    },
+    {
       "source": "/3d",
       "destination": "/p/3d-pioneiras",
       "permanent": false
