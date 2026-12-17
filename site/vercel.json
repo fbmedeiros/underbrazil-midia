@@ -9,6 +9,11 @@
       "permanent": false
     },
     {
+      "source": "/lona",
+      "destination": "/p/circo-voador-lona",
+      "permanent": false
+    },
+    {
       "source": "/caramelas",
       "destination": "/p/as-caramelas",
       "permanent": false
