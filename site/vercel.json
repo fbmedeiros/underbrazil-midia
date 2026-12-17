@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/acustico",
+      "destination": "/p/titas-acustico-30",
+      "permanent": false
+    },
+    {
       "source": "/caramelas",
       "destination": "/p/as-caramelas",
       "permanent": false
