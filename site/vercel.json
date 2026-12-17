@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/3d",
+      "destination": "/p/3d-pioneiras",
+      "permanent": false
+    },
+    {
       "source": "/restos",
       "destination": "/p/restos-de-nada",
       "permanent": false
