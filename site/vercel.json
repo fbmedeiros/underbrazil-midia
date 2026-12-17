@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/juntatribo",
+      "destination": "/p/juntatribo",
+      "permanent": false
+    },
+    {
       "source": "/3d",
       "destination": "/p/3d-pioneiras",
       "permanent": false
