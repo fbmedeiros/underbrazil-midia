@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/baratos",
+      "destination": "/p/baratos-afins",
+      "permanent": false
+    },
+    {
       "source": "/recusa",
       "destination": "/p/point-of-no-return",
       "permanent": false
