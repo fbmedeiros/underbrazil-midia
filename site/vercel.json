@@ -59,6 +59,11 @@
       "permanent": false
     },
     {
+      "source": "/pinups",
+      "destination": "/p/pin-ups-ale-briganti",
+      "permanent": false
+    },
+    {
       "source": "/grrrl",
       "destination": "/p/bulimia-riot-grrrl",
       "permanent": false
