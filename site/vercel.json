@@ -59,6 +59,11 @@
       "permanent": false
     },
     {
+      "source": "/drenna",
+      "destination": "/p/drenna",
+      "permanent": false
+    },
+    {
       "source": "/pinups",
       "destination": "/p/pin-ups-ale-briganti",
       "permanent": false
