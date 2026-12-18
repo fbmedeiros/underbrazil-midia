@@ -757,3 +757,21 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
   if (!espera()) vai();
   else { const mo = new MutationObserver(() => { if (!espera()) { mo.disconnect(); setTimeout(vai, 120); } }); mo.observe(d, { attributes: true, attributeFilter: ['class'] }); }
 })();
+
+// Menu no celular (18/12)
+document.querySelectorAll('.menu-btn').forEach((b) => {
+  const d = document.documentElement;
+  const fecha = () => { d.classList.remove('menu-aberto'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Abrir menu'); };
+  b.addEventListener('click', () => {
+    const t = document.querySelector('.topo');
+    if (t) d.style.setProperty('--menu-top', Math.max(0, t.getBoundingClientRect().bottom) + 'px');
+    const aberto = d.classList.toggle('menu-aberto');
+    b.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    b.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+  });
+  document.querySelectorAll('.topo nav a').forEach((a) => a.addEventListener('click', fecha));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecha(); });
+  let y0 = 0;
+  b.addEventListener('click', () => { y0 = window.scrollY; });
+  window.addEventListener('scroll', () => { if (d.classList.contains('menu-aberto') && Math.abs(window.scrollY - y0) > 60) fecha(); }, { passive: true });
+});
