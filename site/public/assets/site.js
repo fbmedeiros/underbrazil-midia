@@ -9,7 +9,7 @@ const UB = {
   // Planilha do Google (Apps Script publicado como app da web; Felipe, 08/12): URL que termina em /exec
   newsletterPlanilha: '',
   // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
-  ga: '',
+  ga: 'G-TJF2SXKZJ5', // GA4 da conta underbraziloficial (18/12)
 };
 
 document.querySelectorAll('[data-link]').forEach((el) => {
