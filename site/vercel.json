@@ -9,6 +9,11 @@
       "permanent": false
     },
     {
+      "source": "/hardcore",
+      "destination": "/p/o-hardcore-esta-vivo",
+      "permanent": false
+    },
+    {
       "source": "/recusa",
       "destination": "/p/point-of-no-return",
       "permanent": false
