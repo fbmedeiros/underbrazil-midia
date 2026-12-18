@@ -601,32 +601,60 @@ void main(){
 (function(){var fr=document.getElementById('pl-frame');if(!fr)return;var bs=document.querySelectorAll('.pl-lista button');var ab=document.querySelector('#playlists .cab .link');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var id=b.getAttribute('data-pl');fr.src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';fr.title=b.getAttribute('data-nome')+' no Spotify';if(ab){ab.href='https://open.spotify.com/playlist/'+id;ab.removeAttribute('data-link')}})})})();
 
-// Mapa do Rock: filtro por estado (09/12)
+// Mapa do Rock: filtros encadeados região > estado > cidade (09/12; região e cidade 18/12)
 (() => {
   const sel = document.getElementById('mapa-uf'); if (!sel) return;
+  const rsel = document.getElementById('mapa-reg');
+  const cid = document.getElementById('mapa-cidade');
   const secoes = [...document.querySelectorAll('section.regiao')];
   const regioes = [...document.querySelectorAll('.mapa-regiao')];
   const vazio = document.querySelector('.mapa-vazio');
-  const nome = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o ? o.textContent.split(' · ')[0] : uf; };
-  const regDe = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o && o.parentElement.label; };
-  function aplica(uf, rolar) {
+  const grupos = [...sel.querySelectorAll('optgroup')].map((g) => ({ label: g.label, html: g.outerHTML }));
+  const ufReg = {}, ufNome = {};
+  sel.querySelectorAll('optgroup option').forEach((o) => { ufReg[o.value] = o.parentElement.label; ufNome[o.value] = o.textContent.split(' · ')[0]; });
+  if (rsel) rsel.innerHTML = '<option value="">Todas as regiões</option>' + grupos.map((g) => '<option>' + g.label + '</option>').join('');
+  const casas = [];
+  secoes.forEach((s) => s.querySelectorAll('li').forEach((li) => {
+    const o = li.querySelector('.onde'); const c = o ? o.textContent.split(' · ')[0].replace(/\s*\(.*?\)\s*$/, '').split(', ').pop().trim() : '';
+    const uf = li.dataset.uf || s.dataset.uf || '';
+    casas.push({ li, uf, reg: ufReg[uf] || s.dataset.reg || '', c });
+  }));
+  const R = () => (rsel ? rsel.value : ''), C = () => (cid ? cid.value : '');
+  function estados() {
+    const r = R(), atual = sel.value;
+    sel.innerHTML = '<option value="">Todos os estados</option>' + grupos.filter((g) => !r || g.label === r).map((g) => g.html).join('');
+    sel.value = sel.querySelector(`option[value="${atual}"]`) ? atual : '';
+  }
+  function cidades() {
+    if (!cid) return;
+    const atual = cid.value, r = R(), uf = sel.value;
+    const lista = [...new Set(casas.filter((k) => k.c && (!r || k.reg === r) && (!uf || k.uf === uf)).map((k) => k.c))].sort((x, y) => x.localeCompare(y, 'pt'));
+    cid.innerHTML = '<option value="">Todas as cidades</option>' + lista.map((c) => '<option>' + c.replace(/</g, '&lt;') + '</option>').join('');
+    cid.value = lista.includes(atual) ? atual : '';
+  }
+  function aplica(rolar) {
+    const r = R(), uf = sel.value, c = C();
     let achou = 0;
-    secoes.forEach((s) => {
-      if (s.dataset.uf) { const v = !uf || s.dataset.uf === uf; s.hidden = !v; if (v) achou++; return; }
-      let n = 0; s.querySelectorAll('li[data-uf]').forEach((li) => { const v = !uf || li.dataset.uf === uf; li.hidden = !v; if (v) n++; });
-      s.hidden = n === 0;
-    });
-    regioes.forEach((r) => { r.hidden = !!uf && r.dataset.reg !== regDe(uf); });
-    if (vazio) { vazio.hidden = !uf || achou > 0; const e = vazio.querySelector('.mapa-vazio-uf'); if (e) e.textContent = nome(uf); }
-    try { const u = new URL(location.href); if (uf) u.searchParams.set('uf', uf); else u.searchParams.delete('uf'); u.hash = ''; history.replaceState(null, '', u); } catch (e) {}
+    casas.forEach((k) => { k.li.hidden = !((!r || k.reg === r) && (!uf || k.uf === uf) && (!c || k.c === c)); });
+    secoes.forEach((s) => { const n = [...s.querySelectorAll('li')].some((li) => !li.hidden); s.hidden = !n; if (n && s.dataset.uf) achou++; });
+    const rr = uf ? ufReg[uf] : r;
+    regioes.forEach((x) => { x.hidden = !!rr && x.dataset.reg !== rr; });
+    if (vazio) { const alvo = uf ? ufNome[uf] : r; vazio.hidden = !alvo || achou > 0; const e = vazio.querySelector('.mapa-vazio-uf'); if (e) e.textContent = alvo || ''; }
+    try { const u = new URL(location.href); [['reg', r], ['uf', uf], ['cidade', c]].forEach(([k, v]) => (v ? u.searchParams.set(k, v) : u.searchParams.delete(k))); u.hash = ''; history.replaceState(null, '', u); } catch (e) {}
     if (rolar) document.getElementById('estados').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  sel.addEventListener('change', () => aplica(sel.value, true));
+  if (rsel) rsel.addEventListener('change', () => { sel.value = ''; if (cid) cid.value = ''; estados(); cidades(); aplica(true); });
+  sel.addEventListener('change', () => { if (rsel && sel.value) rsel.value = ufReg[sel.value]; if (cid) cid.value = ''; estados(); cidades(); aplica(true); });
+  if (cid) cid.addEventListener('change', () => aplica(true));
   document.querySelectorAll('.dest[data-ir]').forEach((a) => a.addEventListener('click', () => {
-    if (sel.value && sel.value !== a.dataset.ir) { sel.value = a.dataset.ir; aplica(a.dataset.ir, false); }
+    if (R() || sel.value || C()) { if (rsel) rsel.value = ufReg[a.dataset.ir] || ''; estados(); sel.value = a.dataset.ir; if (cid) cid.value = ''; cidades(); aplica(false); }
   }));
-  let ini = ''; try { ini = (new URL(location.href).searchParams.get('uf') || '').toUpperCase(); } catch (e) {}
-  if (ini && sel.querySelector(`option[value="${ini}"]`)) { sel.value = ini; aplica(ini, false); }
+  let q; try { q = new URL(location.href).searchParams; } catch (e) { q = new URLSearchParams(); }
+  const iu = (q.get('uf') || '').toUpperCase(), ir = q.get('reg') || '', ic = q.get('cidade') || '';
+  if (rsel) rsel.value = ufReg[iu] || (grupos.some((g) => g.label === ir) ? ir : '');
+  estados(); if (ufReg[iu]) sel.value = iu;
+  cidades(); if (ic && cid && [...cid.options].some((o) => o.value === ic)) cid.value = ic;
+  if (R() || sel.value || C()) aplica(false);
 })();
 
 // ---------- Agenda (/agenda): some com o que já passou e filtra por estado, cidade, mulheres e fora do eixo ----------
