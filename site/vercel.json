@@ -29,11 +29,6 @@
       "permanent": false
     },
     {
-      "source": "/pinups",
-      "destination": "/p/pin-ups-ale-briganti",
-      "permanent": false
-    },
-    {
       "source": "/parou",
       "destination": "/p/parou-no-tempo-bandas-novas",
       "permanent": false
