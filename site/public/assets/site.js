@@ -9,7 +9,7 @@ const UB = {
   // Planilha do Google (Apps Script publicado como app da web; Felipe, 08/12): URL que termina em /exec
   newsletterPlanilha: '',
   // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
-  ga: '',
+  ga: 'G-TJF2SXKZJ5', // GA4 da conta underbraziloficial (18/12)
 };
 
 document.querySelectorAll('[data-link]').forEach((el) => {
@@ -661,4 +661,44 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
   cid.addEventListener('change', () => aplica(true));
   [bm, be].forEach((b) => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); aplica(); }));
   aplica();
+})();
+
+// Embargo: libera na hora marcada os cards de matéria com data-libera (hora do post no Instagram)
+// e mantém 4 matérias visíveis na home, puxando as reservas.
+(() => {
+  const agora = Date.now();
+  document.querySelectorAll('[data-libera]').forEach((a) => { if (Date.parse(a.dataset.libera) <= agora) a.removeAttribute('data-libera'); });
+  document.querySelectorAll('#materias .materias').forEach((b) => {
+    let n = 0;
+    b.querySelectorAll(':scope > a').forEach((a) => {
+      if (a.hasAttribute('data-libera')) return;
+      if (n < 4) { a.classList.remove('reserva'); n++; } else a.classList.add('reserva');
+    });
+  });
+})();
+
+// Selo do topo: efeito "sticker peel" no hover (só desktop com mouse). Porte do React Bits em sticker-peel.js.
+(() => {
+  if (!window.UBStickerPeel || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const d = document.documentElement, selo = document.querySelector('.selo');
+  const box = selo && selo.querySelector('.selo-in'), img = box && box.querySelector('img');
+  if (!img) return;
+  let sp = null, larg = 0;
+  const monta = () => {
+    const w = box.offsetWidth;
+    if (!w || w === larg) return;
+    if (sp) sp.destroy(), sp.root.remove();
+    larg = w;
+    sp = window.UBStickerPeel(box, {
+      imageSrc: img.currentSrc || img.src, width: w, draggable: false, intro: false,
+      peelBackHoverPct: 28, peelBackActivePct: 42, peelDirection: 210, curlRadius: 14,
+      finish: 'matte', backColor: '#ece4d6', lightingIntensity: 0.4, shadowIntensity: 0.55,
+      onReady: () => d.classList.add('selo-peel')
+    });
+    if (!sp) d.classList.remove('selo-peel');
+  };
+  const espera = () => d.classList.contains('selo-espera') || d.classList.contains('carregando');
+  const vai = () => { monta(); window.addEventListener('resize', () => { clearTimeout(vai.t); vai.t = setTimeout(monta, 200); }); };
+  if (!espera()) vai();
+  else { const mo = new MutationObserver(() => { if (!espera()) { mo.disconnect(); setTimeout(vai, 120); } }); mo.observe(d, { attributes: true, attributeFilter: ['class'] }); }
 })();

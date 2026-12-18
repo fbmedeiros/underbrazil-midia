@@ -1,135 +1,7 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "regras": "Só shows de bandas de rock (punk, hardcore, metal, rock underground), priorizando o não mainstream. Cada show precisa de fonte. 'mulheres': true quando há banda com mulheres no line-up. 'fim' = último dia de festival. Shows que já passaram somem sozinhos da página (pela data) e saem deste arquivo na rotina.",
  "shows": [
-  {
-   "data": "2026-12-13",
-   "hora": "17h",
-   "titulo": "Caverna Rock Pub apresenta",
-   "bandas": [
-    "Gangrena Vodu",
-    "Pesta",
-    "Garagem Dinossauro"
-   ],
-   "casa": "Caverna Rock Pub",
-   "endereco": "R. dos Tupis, 1448, Barro Preto",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "ingresso": "https://www.sympla.com.br/evento/13-12-gangrena-vodu-pesta-e-garagem-dinossauro-no-caverna-rock-pub/3620683",
-   "fonte": "https://www.sympla.com.br/evento/13-12-gangrena-vodu-pesta-e-garagem-dinossauro-no-caverna-rock-pub/3620683",
-   "fonte_nome": "Sympla"
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "",
-   "titulo": "Festival Psica, último dia",
-   "bandas": [
-    "Black Pantera convida MC Taya",
-    "Ratos de Porão"
-   ],
-   "casa": "Estádio Mangueirão",
-   "endereco": "",
-   "cidade": "Belém",
-   "uf": "PA",
-   "ingresso": "https://shotgun.live/pt-br/festivals/festival-psica-2026",
-   "fonte": "https://underbrazil.com.br/psica",
-   "fonte_nome": "UnderBrazil (/psica)",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "",
-   "titulo": "Farofa com Marafo 3",
-   "bandas": [
-    "Questions",
-    "Bad Taste",
-    "Killah",
-    "Indecents",
-    "One True Reason"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Campinas",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "17h",
-   "titulo": "Tarde Zona",
-   "bandas": [
-    "Línguas Envenenadas",
-    "Bagui",
-    "Sick Civilization"
-   ],
-   "casa": "Zona Pub",
-   "endereco": "R. 83, 471, Setor Sul",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "ingresso": "https://shotgun.live/pt-br/events/zona-apresenta-pelo-marcao-c-l-e-bagui-s-c",
-   "fonte": "https://shotgun.live/pt-br/events/zona-apresenta-pelo-marcao-c-l-e-bagui-s-c",
-   "fonte_nome": "Shotgun"
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "19h",
-   "titulo": "Mandinga Fest, dia 4",
-   "bandas": [
-    "Mercenárias",
-    "Vermes do Limbo",
-    "Stigmata",
-    "One Chica Gypsy Band (ARG)"
-   ],
-   "casa": "Red Star",
-   "endereco": "R. Teodoro Sampaio, 512, Pinheiros",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://shotgun.live/es/festivals/mandinga-fest-2026-passaporte",
-   "fonte": "https://shotgun.live/es/festivals/mandinga-fest-2026-passaporte",
-   "fonte_nome": "Shotgun",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "",
-   "titulo": "La Migra Fest",
-   "bandas": [
-    "Sem Restrição",
-    "Fim da Humanidade Capitalista",
-    "Crexpo",
-    "Ala Kumarra",
-    "Mortuus Vivus"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-13",
-   "hora": "",
-   "titulo": "Confra do Ildão Records",
-   "bandas": [
-    "Os Bucho Quebrado",
-    "Vândalos",
-    "Infecção",
-    "RC2",
-    "Vasto Infinuto",
-    "O.J.T.B."
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Taguatinga",
-   "uf": "DF",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=DF",
-   "fonte_nome": "Undershows"
-  },
   {
    "data": "2026-12-18",
    "hora": "",
@@ -398,6 +270,22 @@
   },
   {
    "data": "2026-12-20",
+   "hora": "19h",
+   "titulo": "Prot(o): 20 anos do segundo disco",
+   "bandas": [
+    "Prot(o)"
+   ],
+   "casa": "Infinu Comunidade Criativa",
+   "endereco": "CRS 506 Bloco A, Loja 67, Asa Sul",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "ingresso": "https://shotgun.live/pt-br/events/proto-2",
+   "fonte": "https://shotgun.live/pt-br/events/proto-2",
+   "fonte_nome": "Shotgun",
+   "nota": "Meia com 1 kg de alimento"
+  },
+  {
+   "data": "2026-12-20",
    "hora": "",
    "titulo": "Ocupem as Ruas",
    "bandas": [
@@ -648,6 +536,25 @@
   },
   {
    "data": "2027-01-30",
+   "hora": "19h",
+   "titulo": "Nômades Beer Garden apresenta",
+   "bandas": [
+    "Stress Concentrado",
+    "Joker",
+    "Arize",
+    "Infortuno",
+    "Em Chamas"
+   ],
+   "casa": "Nômades Beer Garden",
+   "endereco": "Av. Dr. João Conceição, 429, Paulista",
+   "cidade": "Piracicaba",
+   "uf": "SP",
+   "ingresso": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
+   "fonte": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
+   "fonte_nome": "Fastix"
+  },
+  {
+   "data": "2027-01-30",
    "hora": "",
    "titulo": "Gaz Burning apresenta",
    "bandas": [
@@ -755,6 +662,26 @@
    "fonte_nome": "Undershows"
   },
   {
+   "data": "2027-03-14",
+   "hora": "16h",
+   "titulo": "Point of No Return: último show",
+   "bandas": [
+    "Point of No Return",
+    "Nueva Ética",
+    "Catharsis",
+    "Agravo",
+    "BIG"
+   ],
+   "casa": "Espaço Usine",
+   "endereco": "Rua Barra Funda, 973",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "https://www.fastix.com.br/events/point-of-no-return-nueva-etica-catharsis-em-sao-paulo",
+   "fonte": "https://www.instagram.com/ndp.live/",
+   "fonte_nome": "NDP / Sonoridade Underground",
+   "mulheres": true
+  },
+  {
    "data": "2027-03-20",
    "hora": "",
    "titulo": "Inocentes e Invasores de Cérebros no Rio",
@@ -837,6 +764,22 @@
    "fonte": "https://caospoa.com.br/event/habak-mexico-em-porto-alegre-%f0%9f%94%a5/",
    "fonte_nome": "Caos",
    "mulheres": true
+  },
+  {
+   "data": "2027-04-23",
+   "hora": "20h",
+   "titulo": "Habak (México) em São Paulo",
+   "bandas": [
+    "Habak (MEX)"
+   ],
+   "casa": "Burning House",
+   "endereco": "Av. Santa Marina, 247, Água Branca",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
+   "fonte": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
+   "fonte_nome": "Ticket.com.vc",
+   "nota": "Neocrust e screamo de Tijuana"
   },
   {
    "data": "2027-05-01",

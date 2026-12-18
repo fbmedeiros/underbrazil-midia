@@ -810,3 +810,25 @@ html.warp-on .warp-pronto img{opacity:0!important}
 @media (max-width:820px){.ag-filtros label{flex:1 1 45%}.ag-filtros select{min-width:0;width:100%}.ag-show{grid-template-columns:72px minmax(0,1fr);gap:14px}.ag-data b{font-size:28px}.ag-info h3{font-size:18px}.ag-manda{padding:24px}.ag-mes{font-size:22px}}
 .ag-show[hidden],.ag-lista[hidden],.ag-mes[hidden],.ag-vazio[hidden]{display:none}
 .ag-nota{font-size:13px;color:var(--cinza);margin-top:6px;font-style:italic}.ag-tag-gratis{background:var(--preto);color:var(--creme)}
+
+/* Atalhos "Comece aqui / Agenda / Playlists" logo abaixo da capa (prévia 14/12/2026) */
+.atalhos{padding:24px 0 0}
+.atalhos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.atalho{display:flex;gap:18px;align-items:center;background:var(--amarelo);color:var(--preto);text-decoration:none;padding:20px 22px;transition:transform .2s ease}
+.atalho:hover{transform:translateY(-2px)}
+.atalho .ic{flex:none;width:84px;height:84px;display:flex;align-items:center;justify-content:center}
+.atalho .ic svg,.atalho .ic img{width:100%;height:100%;object-fit:contain}
+.atalho .tx{display:flex;flex-direction:column;min-width:0}
+.atalho .et{font:700 11px Inter;letter-spacing:.12em;text-transform:uppercase}
+.atalho strong{font:700 18px/1.2 Inter;margin-top:4px;text-wrap:balance}
+.atalho small{font-size:13px;line-height:1.4;margin-top:4px;text-wrap:balance}
+@media (max-width:820px){.atalhos-grid{grid-template-columns:1fr;gap:10px}.atalho{padding:16px 18px}.atalho .ic{width:68px;height:68px}}
+/* Embargo: matéria só aparece nas listas na hora do post no Instagram (build.py + site.js) */
+[data-libera]{display:none!important}
+.materias>a.reserva{display:none!important}
+/* Selo do topo com "sticker peel" (WebGL, só desktop): o canvas substitui a imagem quando fica pronto */
+.selo-in .sticker-peel{position:absolute;left:0;top:0;pointer-events:none;will-change:transform;z-index:2}
+.selo-in .sticker-peel-canvas{display:block;width:100%;height:100%;pointer-events:none}
+.selo-in .sticker-peel-hit{position:absolute;left:50%;top:50%;pointer-events:auto;user-select:none;-webkit-user-select:none}
+html.selo-peel .selo-in > img{opacity:0}
+html.selo-peel .selo:hover{transform:rotate(-4deg)}

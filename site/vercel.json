@@ -4,6 +4,91 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/recusa",
+      "destination": "/p/point-of-no-return",
+      "permanent": false
+    },
+    {
+      "source": "/monstro",
+      "destination": "/p/monstro-discos",
+      "permanent": false
+    },
+    {
+      "source": "/juntatribo",
+      "destination": "/p/juntatribo",
+      "permanent": false
+    },
+    {
+      "source": "/3d",
+      "destination": "/p/3d-pioneiras",
+      "permanent": false
+    },
+    {
+      "source": "/restos",
+      "destination": "/p/restos-de-nada",
+      "permanent": false
+    },
+    {
+      "source": "/parou",
+      "destination": "/p/parou-no-tempo-bandas-novas",
+      "permanent": false
+    },
+    {
+      "source": "/acustico",
+      "destination": "/p/titas-acustico-30",
+      "permanent": false
+    },
+    {
+      "source": "/lona",
+      "destination": "/p/circo-voador-lona",
+      "permanent": false
+    },
+    {
+      "source": "/caramelas",
+      "destination": "/p/as-caramelas",
+      "permanent": false
+    },
+    {
+      "source": "/abril",
+      "destination": "/p/abril-pro-rock",
+      "permanent": false
+    },
+    {
+      "source": "/censor",
+      "destination": "/p/ratos-de-porao-censura",
+      "permanent": false
+    },
+    {
+      "source": "/pinups",
+      "destination": "/p/pin-ups-ale-briganti",
+      "permanent": false
+    },
+    {
+      "source": "/grrrl",
+      "destination": "/p/bulimia-riot-grrrl",
+      "permanent": false
+    },
+    {
+      "source": "/deadfish",
+      "destination": "/p/dead-fish-natal-hangar-110",
+      "permanent": false
+    },
+    {
+      "source": "/karen",
+      "destination": "/p/karen-dio-hopeless",
+      "permanent": false
+    },
+    {
+      "source": "/mulamba",
+      "destination": "/p/mulamba-puta",
+      "permanent": false
+    },
+    {
+      "source": "/cachorro",
+      "destination": "/p/cachorro-grande-volta",
+      "permanent": false
+    },
+    {
       "source": "/posse",
       "destination": "/p/rock-na-posse",
       "permanent": false
@@ -24,6 +109,21 @@
       "permanent": false
     },
     {
+      "source": "/larissa",
+      "destination": "/p/larissa-luz",
+      "permanent": false
+    },
+    {
+      "source": "/thrice",
+      "destination": "/p/thrice-quem-abre",
+      "permanent": false
+    },
+    {
+      "source": "/abertura",
+      "destination": "/p/alanis-quem-abre",
+      "permanent": false
+    },
+    {
       "source": "/destrava",
       "destination": "/p/paralisia-musical-30-bandas",
       "permanent": false
@@ -31,6 +131,11 @@
     {
       "source": "/fandom",
       "destination": "/p/fandom-army-taticas",
+      "permanent": false
+    },
+    {
+      "source": "/vange",
+      "destination": "/p/vange-leonel",
       "permanent": false
     },
     {
@@ -76,6 +181,11 @@
     {
       "source": "/insulto",
       "destination": "/p/matanza-arte-do-insulto",
+      "permanent": false
+    },
+    {
+      "source": "/gloria",
+      "destination": "/p/gloria-rock-in-rio-2011",
       "permanent": false
     },
     {
