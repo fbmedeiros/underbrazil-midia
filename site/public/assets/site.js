@@ -8,6 +8,9 @@ const UB = {
   newsletterAction: '',
   // Planilha do Google (Apps Script publicado como app da web; Felipe, 08/12): URL que termina em /exec
   newsletterPlanilha: '',
+  // Formulário de /contato: URL /exec de um Apps Script (vazio = abre o e-mail da pessoa já preenchido)
+  contatoEndpoint: '',
+  contatoEmail: 'underbraziloficial@gmail.com',
   // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
   ga: 'G-TJF2SXKZJ5', // GA4 da conta underbraziloficial (18/12)
 };
@@ -52,6 +55,30 @@ document.querySelectorAll('form[data-newsletter]').forEach((form) => {
       if (msg) msg.textContent = 'O Radar Semanal abre em breve. Enquanto isso, segue a gente no Instagram.';
     });
   }
+});
+
+// Formulário de contato (/contato, 18/12)
+document.querySelectorAll('form[data-contato]').forEach((form) => {
+  const msg = form.querySelector('.contato-msg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); if (msg) msg.textContent = 'Falta preencher algum campo (e marcar o assunto).'; return; }
+    if (form.site_url && form.site_url.value) return;
+    const v = (n) => ((form[n] && form[n].value) || '').trim();
+    const assunto = (form.querySelector('input[name=assunto]:checked') || {}).value || 'Outros';
+    if (UB.contatoEndpoint) {
+      const d = new URLSearchParams();
+      ['nome', 'email', 'link', 'mensagem'].forEach((n) => d.set(n, v(n)));
+      d.set('assunto', assunto); d.set('pagina', location.pathname);
+      fetch(UB.contatoEndpoint, { method: 'POST', mode: 'no-cors', body: d }).catch(() => {});
+      if (msg) msg.textContent = 'Valeu! Sua mensagem chegou. A gente responde no seu e-mail.';
+      form.reset();
+    } else {
+      const corpo = 'Nome: ' + v('nome') + '\nE-mail: ' + v('email') + '\nInstagram/link: ' + v('link') + '\n\n' + v('mensagem');
+      location.href = 'mailto:' + UB.contatoEmail + '?subject=' + encodeURIComponent('[' + assunto + '] ' + v('nome')) + '&body=' + encodeURIComponent(corpo);
+      if (msg) msg.textContent = 'Abrimos o seu app de e-mail com a mensagem pronta. É só enviar.';
+    }
+  });
 });
 
 document.querySelectorAll('[data-ano]').forEach((el) => { el.textContent = new Date().getFullYear(); });
