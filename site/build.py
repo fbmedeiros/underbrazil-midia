@@ -38,10 +38,11 @@ def agenda_html():
         btns = []
         if s.get('ingresso'): btns.append('<a class="btn escuro" href="%s" target="_blank" rel="noopener">Ingressos</a>' % e(s['ingresso']))
         btns.append('<a class="ag-fonte" href="%s" target="_blank" rel="noopener">Fonte: %s</a>' % (e(s['fonte']), e(s['fonte_nome'])))
-        out.append('<li class="ag-show" data-data="%s" data-fim="%s" data-uf="%s" data-cidade="%s"%s>'
+        foto = ('<figure class="ag-foto"><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>' % (e(s['foto']), e(s.get('foto_alt')), e(s.get('foto_credito')))) if s.get('foto') else ''
+        out.append('<li class="ag-show%s" data-data="%s" data-fim="%s" data-uf="%s" data-cidade="%s"%s>%s'
                    '<div class="ag-data"><b>%s</b><span>%s</span><small>%s</small></div>'
                    '<div class="ag-info"><h3>%s</h3><p class="ag-bandas">%s</p><p class="ag-onde"><strong>%s (%s)</strong> · %s%s</p>%s%s<div class="ag-acoes">%s</div></div></li>'
-                   % (s['data'], fim or s['data'], s['uf'], e(s['cidade']), ' data-mulheres="1"' if s.get('mulheres') else '',
+                   % (' com-foto' if foto else '', s['data'], fim or s['data'], s['uf'], e(s['cidade']), ' data-mulheres="1"' if s.get('mulheres') else '', foto,
                       dt.strftime('%d'), MESES[dt.month-1][:3], quando,
                       e(s['titulo']), bandas, e(s['cidade']), s['uf'], e(local), (' · ' + e(s['hora'])) if s.get('hora') else '',
                       ('<p class="ag-nota">' + e(s['nota']) + '</p>') if s.get('nota') else '', ('<p class="ag-tags">' + ''.join(tags) + '</p>') if tags else '', ''.join(btns)))
@@ -58,13 +59,17 @@ def agenda_html():
     at = _dt.date.fromisoformat(d['atualizado'])
     return '\n'.join(out), opts, '%d de %s de %d' % (at.day, MESES[at.month-1], at.year), len(shows), evs
 AG = agenda_html() if (R/'agenda/shows.json').exists() else None
+# Matérias: a fonte segue em src/p/<slug>.html, mas a página sai em /materias/<slug> (19/12). /p/<slug> redireciona (vercel.json).
+def saida(rel): return (R/'public/materias'/rel.name) if rel.parts[0] == 'p' else (R/'public'/rel)
+import shutil as _sh
+if (R/'public/p').exists(): _sh.rmtree(R/'public/p')
 # Mapa do Rock: mapa/casas.json vira as páginas de src/mapa (diretório por região, estado e cidade)
 import importlib.util as _iu
 _sp = _iu.spec_from_file_location('mapa_gerar', R/'mapa/gerar.py'); _mg = _iu.module_from_spec(_sp); _sp.loader.exec_module(_mg); print('mapa: %d páginas' % _mg.gerar())
 for f in (R/'src').rglob('*.html'):
     if 'partials' in f.parts: continue
     rel = f.relative_to(R/'src')
-    out = R/'public'/rel
+    out = saida(rel)
     out.parent.mkdir(parents=True, exist_ok=True)
     html = f.read_text().replace('<!--TOPO-->', topo + '<div class="conteudo">').replace('<!--RODAPE-->', '</div>\n' + rodape)
     for a, b in VER.items(): html = html.replace(a, b)
@@ -79,13 +84,13 @@ for f in (R/'src').rglob('*.html'):
 # A URL direta continua funcionando (ManyChat). O site.js libera os cards sozinho na hora marcada.
 import re as _re
 AGORA = _dt.datetime.now(_dt.timezone.utc)
-_atal = {r['destination']: r['source'] for r in _j.loads((R/'vercel.json').read_text()).get('redirects', [])}
+_atal = {r['destination'].replace('/p/', '/materias/', 1): r['source'] for r in _j.loads((R/'vercel.json').read_text()).get('redirects', [])}
 EMB = {}
 for f in (R/'src/p').glob('*.html'):
     m = _re.search(r'<meta name="ub-libera" content="([^"]+)"', f.read_text())
     if not m or _dt.datetime.fromisoformat(m.group(1).replace('Z', '+00:00')) <= AGORA: continue
-    EMB['/p/' + f.stem] = m.group(1)
-    if '/p/' + f.stem in _atal: EMB[_atal['/p/' + f.stem]] = m.group(1)
+    EMB['/materias/' + f.stem] = m.group(1)
+    if '/materias/' + f.stem in _atal: EMB[_atal['/materias/' + f.stem]] = m.group(1)
 CARD = _re.compile(r'<a href="(/[^"]+)"(?: data-libera="[^"]*")?><figure>.*?</a>', _re.S)
 def _marca(h):
     for c, iso in EMB.items(): h = h.replace('<a href="%s"><figure>' % c, '<a href="%s" data-libera="%s"><figure>' % (c, iso))
@@ -106,7 +111,7 @@ for f in sorted((R/'public').rglob('*.html'), key=lambda p: p.name == 'index.htm
                 res.append(m.group(0).replace('<a href=', '<a class="reserva" href=', 1)); livres += 'data-libera' not in m.group(0)
             h = h[:j] + '\n'.join(res) + '\n    ' + h[j:]
     if h != h0: f.write_text(h)
-print('embargo:', sorted(k for k in EMB if k.startswith('/p/')))
+print('embargo:', sorted(k for k in EMB if k.startswith('/materias/')))
 
 # ---------- Busca e IA: canonical, JSON-LD, sitemap.xml, robots.txt, llms.txt ----------
 import json, re, subprocess, datetime, html as H
@@ -136,15 +141,15 @@ def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensu
 
 atalho = {}
 for r in json.loads((R/'vercel.json').read_text()).get('redirects', []):
-    atalho[r['destination']] = r['source']
+    atalho[r['destination'].replace('/p/', '/materias/', 1)] = r['source']
 
 paginas = []  # (caminho, titulo, descricao, data, mod, tipo)
 for f in sorted((R/'src').rglob('*.html')):
     if 'partials' in f.parts: continue
     rel = f.relative_to(R/'src')
-    out = R/'public'/rel
+    out = saida(rel)
     h = out.read_text()
-    caminho = '/' + str(rel.with_suffix('')).replace('index', '').rstrip('/')
+    caminho = ('/materias/' + rel.stem) if rel.parts[0] == 'p' else '/' + str(rel.with_suffix('')).replace('index', '').rstrip('/')
     caminho = caminho if caminho != '/' else '/'
     url = SITE + (caminho if caminho != '/' else '/')
     noindex = 'name="robots" content="noindex' in h

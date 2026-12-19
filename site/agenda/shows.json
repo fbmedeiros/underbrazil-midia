@@ -1,904 +1,925 @@
 {
- "atualizado": "2026-12-14",
- "regras": "Só shows de bandas de rock (punk, hardcore, metal, rock underground), priorizando o não mainstream. Cada show precisa de fonte. 'mulheres': true quando há banda com mulheres no line-up. 'fim' = último dia de festival. Shows que já passaram somem sozinhos da página (pela data) e saem deste arquivo na rotina.",
- "shows": [
-  {
-   "data": "2026-12-18",
-   "hora": "",
-   "titulo": "Matanza Ritual Fest",
-   "bandas": [
-    "Matanza Ritual",
-    "Gangrena Vodu",
-    "Catiça"
-   ],
-   "casa": "Circo Voador",
-   "endereco": "Lapa",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "ingresso": "https://www.eventim.com.br/es/artist/circo-voador/matanza-ritual-fest-no-circo-voador-4245700/",
-   "fonte": "https://shows.undershows.com.br/?state=RJ",
-   "fonte_nome": "Undershows / Eventim"
-  },
-  {
-   "data": "2026-12-18",
-   "hora": "",
-   "titulo": "Festival Febre Amarela, dia 1",
-   "bandas": [
-    "Paura",
-    "Statues On Fire",
-    "Ultimato"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Santo André",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-18",
-   "hora": "20h",
-   "titulo": "Fuzz Fest 2026",
-   "bandas": [
-    "Garage Fuzz",
-    "Zander",
-    "The Bombers",
-    "Seaport"
-   ],
-   "casa": "Rusbé",
-   "endereco": "Av. Mal. Deodoro, 49, Gonzaga",
-   "cidade": "Santos",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://underbrazil.com.br/santos",
-   "fonte_nome": "UnderBrazil (/santos)"
-  },
-  {
-   "data": "2026-12-18",
-   "hora": "19h",
-   "titulo": "Especial de Natal do Dead Fish, noite 1",
-   "bandas": [
-    "Dead Fish",
-    "Bayside Kings",
-    "Bullet Bane"
-   ],
-   "casa": "Hangar 110",
-   "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://pixelticket.com.br/eventos/33565/dead-fish-especial-de-natal",
-   "fonte": "https://pixelticket.com.br/eventos/33565/dead-fish-especial-de-natal",
-   "fonte_nome": "Pixelticket"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "",
-   "titulo": "Sem Massagem Fest III",
-   "bandas": [
-    "Räncör",
-    "Escárnio",
-    "MauAgouro",
-    "Malkrïado",
-    "D.M.S.P."
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Belém",
-   "uf": "PA",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=PA",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "20h",
-   "titulo": "Conexão Hardcore",
-   "bandas": [
-    "Uttara",
-    "Vertigo",
-    "Scarlet Stain"
-   ],
-   "casa": "Zona Pub",
-   "endereco": "R. 83, 471, Setor Sul",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "ingresso": "https://shotgun.live/pt-br/events/zona-apresenta-uttara-vertigo-scarlet-stain",
-   "fonte": "https://shotgun.live/pt-br/events/zona-apresenta-uttara-vertigo-scarlet-stain",
-   "fonte_nome": "Shotgun"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "",
-   "titulo": "Casalago apresenta",
-   "bandas": [
-    "Cáustico",
-    "Lágrima Negra",
-    "Inês é Morta"
-   ],
-   "casa": "Casalago",
-   "endereco": "",
-   "cidade": "Jundiaí",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "",
-   "titulo": "Välika na Dark Cave",
-   "bandas": [
-    "Välika",
-    "Mvsgo",
-    "Slamdunk"
-   ],
-   "casa": "Dark Cave",
-   "endereco": "",
-   "cidade": "Rio Grande",
-   "uf": "RS",
-   "ingresso": "https://www.instagram.com/darkcavestudio/",
-   "fonte": "https://shows.undershows.com.br/?state=RS",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "20h",
-   "titulo": "30 anos de Spinal Chords",
-   "bandas": [
-    "Beach Lizards",
-    "ACK"
-   ],
-   "casa": "Audio Rebel",
-   "endereco": "Botafogo",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "ingresso": "https://audiorebel.com.br/agenda/beach-lizards-ack-na-audio-rebel",
-   "fonte": "https://audiorebel.com.br/agenda/beach-lizards-ack-na-audio-rebel",
-   "fonte_nome": "Audio Rebel"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "17h",
-   "titulo": "Festival Febre Amarela, dia 2",
-   "bandas": [
-    "Garage Fuzz",
-    "Malvina",
-    "She Has Gone Insane"
-   ],
-   "casa": "74Club",
-   "endereco": "R. Itobi, 325, Vila Alpina",
-   "cidade": "Santo André",
-   "uf": "SP",
-   "ingresso": "https://www.sympla.com.br/evento/febre-amarela-2026-garage-fuzz-malvina-she-has-gone-insane/3657732",
-   "fonte": "https://www.sympla.com.br/evento/febre-amarela-2026-garage-fuzz-malvina-she-has-gone-insane/3657732",
-   "fonte_nome": "Sympla"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "",
-   "titulo": "Pitty em Sorocaba",
-   "bandas": [
-    "Pitty",
-    "Aléxia"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Sorocaba",
-   "uf": "SP",
-   "ingresso": "https://meaple.com.br/g1negocios/pitty-em-sorocaba",
-   "fonte": "https://meaple.com.br/g1negocios/pitty-em-sorocaba",
-   "fonte_nome": "Meaple",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "18h",
-   "titulo": "Zumbis do Espaço, Garotos Podres e Kães Vadius",
-   "bandas": [
-    "Zumbis do Espaço",
-    "Garotos Podres",
-    "Kães Vadius"
-   ],
-   "casa": "Hangar 110",
-   "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://pixelticket.com.br/eventos/33603/zumbis-do-espaco-garotos-podres-kaes-vadius",
-   "fonte": "https://pixelticket.com.br/eventos/33603/zumbis-do-espaco-garotos-podres-kaes-vadius",
-   "fonte_nome": "Pixelticket"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "",
-   "titulo": "Festa de Natal da Gaz Burning",
-   "bandas": [
-    "The Damnnation",
-    "Cemitério",
-    "Ultimato",
-    "Projeto Mayhem"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "16h",
-   "titulo": "Podrera Convida, 3ª edição (28 anos de Podrera)",
-   "bandas": [
-    "Podrera",
-    "Galinha Preta",
-    "Ghon",
-    "Pride 61",
-    "Rayet",
-    "Arame Farpado"
-   ],
-   "casa": "Centro Cultural Recita",
-   "endereco": "QNC 07, lote 29",
-   "cidade": "Taguatinga",
-   "uf": "DF",
-   "ingresso": "https://shotgun.live/pt-br/festivals/3-edicao-do-podrera-convida-28-anos-da-banda-podrera",
-   "fonte": "https://shotgun.live/pt-br/festivals/3-edicao-do-podrera-convida-28-anos-da-banda-podrera",
-   "fonte_nome": "Shotgun"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "17h",
-   "titulo": "Punk no Natal 2026",
-   "bandas": [
-    "Vermenoise",
-    "Capitalistic Death",
-    "Qi69",
-    "Dissönate",
-    "High Saturation",
-    "Crust",
-    "Miséria"
-   ],
-   "casa": "Bueiro do Rock",
-   "endereco": "",
-   "cidade": "Teresina",
-   "uf": "PI",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=PI",
-   "fonte_nome": "Undershows / Instagram do Bueiro do Rock"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "19h",
-   "titulo": "Prot(o): 20 anos do segundo disco",
-   "bandas": [
-    "Prot(o)"
-   ],
-   "casa": "Infinu Comunidade Criativa",
-   "endereco": "CRS 506 Bloco A, Loja 67, Asa Sul",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "ingresso": "https://shotgun.live/pt-br/events/proto-2",
-   "fonte": "https://shotgun.live/pt-br/events/proto-2",
-   "fonte_nome": "Shotgun",
-   "nota": "Meia com 1 kg de alimento"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "",
-   "titulo": "Ocupem as Ruas",
-   "bandas": [
-    "Set das Minas",
-    "Sara Linhares",
-    "Realife",
-    "Amados Mortos",
-    "Abajur Always On",
-    "Sangra D'Água"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=GO",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "18h",
-   "titulo": "Especial de Natal do Dead Fish, noite 2",
-   "bandas": [
-    "Dead Fish",
-    "Black Pantera"
-   ],
-   "casa": "Hangar 110",
-   "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://pixelticket.com.br/eventos/33566/dead-fish-especial-de-natal",
-   "fonte": "https://pixelticket.com.br/eventos/33566/dead-fish-especial-de-natal",
-   "fonte_nome": "Pixelticket"
-  },
-  {
-   "data": "2026-12-26",
-   "hora": "",
-   "titulo": "Vomitando a Ceia 2026",
-   "bandas": [
-    "Kaos Klitoriano",
-    "Os Maltrapilhos",
-    "Terror Revolucionário",
-    "HC 137",
-    "Suicídio Coletivo",
-    "Sala de Gritos",
-    "Bruno Z e os Amigos Punks"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=DF",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "20h",
-   "titulo": "Novos Rumores",
-   "bandas": [
-    "5 Generais",
-    "Finis Africae"
-   ],
-   "casa": "Praça das Avós (Infinu)",
-   "endereco": "CRS 506, Asa Sul",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "ingresso": "https://shotgun.live/pt-br/festivals/novos-rumores",
-   "fonte": "https://shotgun.live/pt-br/festivals/novos-rumores",
-   "fonte_nome": "Shotgun"
-  },
-  {
-   "data": "2027-01-05",
-   "hora": "a partir das 8h50",
-   "titulo": "Festival do Brasil, na posse do presidente Lula",
-   "bandas": [
-    "Roger Waters (UK)",
-    "Tom Morello (EUA)",
-    "Andreas Kisser",
-    "Fresno",
-    "Nação Zumbi",
-    "Dead Fish",
-    "A Cor do Som",
-    "Fernanda Takai",
-    "Ju Strassacapa"
-   ],
-   "casa": "Esplanada dos Ministérios",
-   "endereco": "",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "ingresso": "",
-   "gratis": true,
-   "fonte": "https://www.radiorock.com.br/en/news/lula-inauguration-2027-rock-artists-festival-do-brasil",
-   "fonte_nome": "89 A Rádio Rock",
-   "mulheres": true,
-   "nota": "Só os nomes de rock do line-up de 38 atrações. Ordem e horários dos shows ainda não saíram."
-  },
-  {
-   "data": "2027-01-08",
-   "hora": "19h",
-   "titulo": "Tocar e Protestar Fest #1",
-   "bandas": [
-    "Sociedade Armada",
-    "Siegrid Ingrid",
-    "Skarnio",
-    "Contramão"
-   ],
-   "casa": "Mucha Breja Rock Pub",
-   "endereco": "Av. Rei Alberto I, 161, Ponta da Praia",
-   "cidade": "Santos",
-   "uf": "SP",
-   "ingresso": "https://articket.com.br/e/7583/tocar-e-protestar-1",
-   "fonte": "https://articket.com.br/e/7583/tocar-e-protestar-1",
-   "fonte_nome": "Articket",
-   "mulheres": true
-  },
-  {
-   "data": "2027-01-09",
-   "hora": "",
-   "titulo": "Festival 2027",
-   "bandas": [
-    "Jacau",
-    "xReverx",
-    "Mais Treta",
-    "Our Garden Machine",
-    "Cobra de Coleira",
-    "Bozokill",
-    "Soft Porn",
-    "Profanos",
-    "Limítrofe",
-    "Carnage"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=BA",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-01-16",
-   "hora": "",
-   "titulo": "Crypta em Franca",
-   "bandas": [
-    "Crypta"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Franca",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2027-01-16",
-   "hora": "",
-   "titulo": "Punk Rock Destroy",
-   "bandas": [
-    "Rejeitados",
-    "Skizytos",
-    "Trágico",
-    "Sociopatas",
-    "Distravaatrava"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-01-17",
-   "hora": "17h",
-   "titulo": "Crypta em São Paulo",
-   "bandas": [
-    "Crypta",
-    "Agravo",
-    "Podridão",
-    "D.E.R.",
-    "Kryour"
-   ],
-   "casa": "Carioca Club Pinheiros",
-   "endereco": "R. Cardeal Arcoverde, 2899, Pinheiros",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://www.clubedoingresso.com/evento/cryptacariocaclub",
-   "fonte": "https://www.clubedoingresso.com/evento/cryptacariocaclub",
-   "fonte_nome": "Clube do Ingresso",
-   "mulheres": true
-  },
-  {
-   "data": "2027-01-23",
-   "hora": "15h",
-   "titulo": "Festival Clássicos do Hardcore",
-   "bandas": [
-    "Dead Fish",
-    "Dharma Numb",
-    "Garage Fuzz"
-   ],
-   "casa": "Distrital",
-   "endereco": "R. Opala, 55, Cruzeiro",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "ingresso": "https://fastix.com.br/events/festival-classicos-do-hardcore",
-   "fonte": "https://fastix.com.br/events/festival-classicos-do-hardcore",
-   "fonte_nome": "Fastix"
-  },
-  {
-   "data": "2027-01-29",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=RJ",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-01-30",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=MG",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-01-30",
-   "hora": "19h",
-   "titulo": "Nômades Beer Garden apresenta",
-   "bandas": [
-    "Stress Concentrado",
-    "Joker",
-    "Arize",
-    "Infortuno",
-    "Em Chamas"
-   ],
-   "casa": "Nômades Beer Garden",
-   "endereco": "Av. Dr. João Conceição, 429, Paulista",
-   "cidade": "Piracicaba",
-   "uf": "SP",
-   "ingresso": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
-   "fonte": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
-   "fonte_nome": "Fastix"
-  },
-  {
-   "data": "2027-01-30",
-   "hora": "",
-   "titulo": "Gaz Burning apresenta",
-   "bandas": [
-    "Ratas Rabiosas",
-    "Não Religião",
-    "Juventude Maldita",
-    "Los Surfer Smokers"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2027-01-31",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)",
-    "Agrotóxico",
-    "Hero Dishonest (FIN)",
-    "Sick Terror",
-    "Macakongs 2099",
-    "Vazio"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://101tickets.com.br/events/details/BREA-2027-Sao-Paulo",
-   "fonte": "https://shows.undershows.com.br/?state=SP",
-   "fonte_nome": "Undershows / 101tickets"
-  },
-  {
-   "data": "2027-02-05",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=PR",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-02-05",
-   "fim": "2027-02-08",
-   "hora": "",
-   "titulo": "Psycho Carnival 2027",
-   "bandas": [
-    "Line-up a divulgar"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "ingresso": "https://meaple.com.br/psycho/psycho-carnival-2027",
-   "fonte": "https://meaple.com.br/psycho/psycho-carnival-2027",
-   "fonte_nome": "Meaple"
-  },
-  {
-   "data": "2027-02-06",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Florianópolis",
-   "uf": "SC",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=SC",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-02-07",
-   "hora": "",
-   "titulo": "Bréa Extreme Tour 2027",
-   "bandas": [
-    "Ratos de Porão",
-    "Hirax (EUA)",
-    "Rattüs (FIN)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=RS",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-03-14",
-   "hora": "16h",
-   "titulo": "Point of No Return: último show",
-   "bandas": [
-    "Point of No Return",
-    "Nueva Ética",
-    "Catharsis",
-    "Agravo",
-    "BIG"
-   ],
-   "casa": "Espaço Usine",
-   "endereco": "Rua Barra Funda, 973",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://www.fastix.com.br/events/point-of-no-return-nueva-etica-catharsis-em-sao-paulo",
-   "fonte": "https://www.instagram.com/ndp.live/",
-   "fonte_nome": "NDP / Sonoridade Underground",
-   "mulheres": true
-  },
-  {
-   "data": "2027-03-20",
-   "hora": "",
-   "titulo": "Inocentes e Invasores de Cérebros no Rio",
-   "bandas": [
-    "Inocentes",
-    "Invasores de Cérebros",
-    "Desordem S.A."
-   ],
-   "casa": "",
-   "endereco": "Bangu",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "ingresso": "https://bileto.sympla.com.br/event/127903/d/418694/s/2717309",
-   "fonte": "https://shows.undershows.com.br/?state=RJ",
-   "fonte_nome": "Undershows / Sympla"
-  },
-  {
-   "data": "2027-04-15",
-   "hora": "",
-   "titulo": "Cockney Rejects em Goiânia",
-   "bandas": [
-    "Cockney Rejects (UK)",
-    "Few Thoughts (UK)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "ingresso": "https://fastix.com.br/events/cockney-rejects-em-goiania",
-   "fonte": "https://fastix.com.br/events/cockney-rejects-em-goiania",
-   "fonte_nome": "Fastix"
-  },
-  {
-   "data": "2027-04-16",
-   "hora": "",
-   "titulo": "Cockney Rejects em Curitiba",
-   "bandas": [
-    "Cockney Rejects (UK)",
-    "Few Thoughts (UK)"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=PR",
-   "fonte_nome": "Undershows"
-  },
-  {
-   "data": "2027-04-17",
-   "hora": "19h",
-   "titulo": "Cockney Rejects em São Paulo",
-   "bandas": [
-    "Cockney Rejects (UK)",
-    "Inocentes",
-    "Few Thoughts (UK)"
-   ],
-   "casa": "Hangar 110",
-   "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://pixelticket.com.br/eventos/33120/cockney-rejects",
-   "fonte": "https://pixelticket.com.br/eventos/33120/cockney-rejects",
-   "fonte_nome": "Pixelticket"
-  },
-  {
-   "data": "2027-04-18",
-   "hora": "17h",
-   "titulo": "Habak (México) em Porto Alegre",
-   "bandas": [
-    "Habak (MEX)",
-    "No Rest",
-    "Escöria"
-   ],
-   "casa": "Caos",
-   "endereco": "R. João Alfredo, 701",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "ingresso": "https://caospoa.com.br/event/habak-mexico-em-porto-alegre-%f0%9f%94%a5/",
-   "fonte": "https://caospoa.com.br/event/habak-mexico-em-porto-alegre-%f0%9f%94%a5/",
-   "fonte_nome": "Caos",
-   "mulheres": true
-  },
-  {
-   "data": "2027-04-23",
-   "hora": "20h",
-   "titulo": "Habak (México) em São Paulo",
-   "bandas": [
-    "Habak (MEX)"
-   ],
-   "casa": "Burning House",
-   "endereco": "Av. Santa Marina, 247, Água Branca",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
-   "fonte": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
-   "fonte_nome": "Ticket.com.vc",
-   "nota": "Neocrust e screamo de Tijuana"
-  },
-  {
-   "data": "2027-05-01",
-   "hora": "",
-   "titulo": "Matanza Ritual Fest",
-   "bandas": [
-    "Matanza Ritual",
-    "Nervosa",
-    "Gangrena Vodu",
-    "Sujera"
-   ],
-   "casa": "Audio",
-   "endereco": "",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://www.ticket360.com.br/evento/34448/ingressos-para-matanza-ritual-fest-com-matanza-ritual-nervosa-e-gangrena-vodu",
-   "fonte": "https://abcdoabc.com.br/matanza-ritual-fest-edicao-2027-audio-sp/",
-   "fonte_nome": "ABC do ABC / Ticket360",
-   "mulheres": true
-  },
-  {
-   "data": "2027-05-02",
-   "hora": "",
-   "titulo": "Matanza Ritual Fest",
-   "bandas": [
-    "Matanza Ritual",
-    "Nervosa"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "ingresso": "https://articket.com.br/e/7729/matanza-ritual-fest",
-   "fonte": "https://articket.com.br/e/7729/matanza-ritual-fest",
-   "fonte_nome": "Articket",
-   "mulheres": true
-  },
-  {
-   "data": "2027-08-07",
-   "hora": "",
-   "titulo": "Gritando HC no Rio",
-   "bandas": [
-    "Gritando HC",
-    "Sociedade Armada",
-    "Diabo de Saia",
-    "Recuse Resista"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "ingresso": "",
-   "fonte": "https://shows.undershows.com.br/?state=RJ",
-   "fonte_nome": "Undershows",
-   "mulheres": true
-  },
-  {
-   "data": "2027-09-15",
-   "hora": "",
-   "titulo": "Toy Dolls e Cólera",
-   "bandas": [
-    "Toy Dolls (UK)",
-    "Cólera"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "ingresso": "https://bileto.sympla.com.br/event/127893",
-   "fonte": "https://shows.undershows.com.br/?state=RS",
-   "fonte_nome": "Undershows / Sympla"
-  },
-  {
-   "data": "2027-09-17",
-   "hora": "",
-   "titulo": "Toy Dolls e Cólera",
-   "bandas": [
-    "Toy Dolls (UK)",
-    "Cólera"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "ingresso": "https://fastix.com.br/events/toy-dolls-em-curitiba",
-   "fonte": "https://fastix.com.br/events/toy-dolls-em-curitiba",
-   "fonte_nome": "Fastix"
-  },
-  {
-   "data": "2027-09-18",
-   "hora": "19h",
-   "titulo": "Toy Dolls e Cólera",
-   "bandas": [
-    "Toy Dolls (UK)",
-    "Cólera"
-   ],
-   "casa": "Cine Joia",
-   "endereco": "Praça Carlos Gomes, 82, Liberdade",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "https://fastix.com.br/events/toy-dolls-em-sao-paulo",
-   "fonte": "https://fastix.com.br/events/toy-dolls-em-sao-paulo",
-   "fonte_nome": "Fastix"
-  },
-  {
-   "data": "2027-09-19",
-   "hora": "",
-   "titulo": "Toy Dolls e Cólera",
-   "bandas": [
-    "Toy Dolls (UK)",
-    "Cólera"
-   ],
-   "casa": "",
-   "endereco": "",
-   "cidade": "Belo Horizonte",
-   "uf": "MG",
-   "ingresso": "https://fastix.com.br/events/toy-dolls-em-belo-horizonte",
-   "fonte": "https://fastix.com.br/events/toy-dolls-em-belo-horizonte",
-   "fonte_nome": "Fastix"
-  }
- ]
+  "atualizado": "2026-12-14",
+  "regras": "Só shows de bandas de rock (punk, hardcore, metal, rock underground), priorizando o não mainstream. Cada show precisa de fonte. 'mulheres': true quando há banda com mulheres no line-up. 'fim' = último dia de festival. Shows que já passaram somem sozinhos da página (pela data) e saem deste arquivo na rotina.",
+  "shows": [
+    {
+      "data": "2026-12-18",
+      "hora": "",
+      "titulo": "Matanza Ritual Fest",
+      "bandas": [
+        "Matanza Ritual",
+        "Gangrena Vodu",
+        "Catiça"
+      ],
+      "casa": "Circo Voador",
+      "endereco": "Lapa",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "ingresso": "https://www.eventim.com.br/es/artist/circo-voador/matanza-ritual-fest-no-circo-voador-4245700/",
+      "fonte": "https://shows.undershows.com.br/?state=RJ",
+      "fonte_nome": "Undershows / Eventim"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "",
+      "titulo": "Festival Febre Amarela, dia 1",
+      "bandas": [
+        "Paura",
+        "Statues On Fire",
+        "Ultimato"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Santo André",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "20h",
+      "titulo": "Fuzz Fest 2026",
+      "bandas": [
+        "Garage Fuzz",
+        "Zander",
+        "The Bombers",
+        "Seaport"
+      ],
+      "casa": "Rusbé",
+      "endereco": "Av. Mal. Deodoro, 49, Gonzaga",
+      "cidade": "Santos",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://underbrazil.com.br/santos",
+      "fonte_nome": "UnderBrazil (/santos)"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "19h",
+      "titulo": "Especial de Natal do Dead Fish, noite 1",
+      "bandas": [
+        "Dead Fish",
+        "Bayside Kings",
+        "Bullet Bane"
+      ],
+      "casa": "Hangar 110",
+      "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://pixelticket.com.br/eventos/33565/dead-fish-especial-de-natal",
+      "fonte": "https://pixelticket.com.br/eventos/33565/dead-fish-especial-de-natal",
+      "fonte_nome": "Pixelticket"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "",
+      "titulo": "Sem Massagem Fest III",
+      "bandas": [
+        "Räncör",
+        "Escárnio",
+        "MauAgouro",
+        "Malkrïado",
+        "D.M.S.P."
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Belém",
+      "uf": "PA",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=PA",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "20h",
+      "titulo": "Conexão Hardcore",
+      "bandas": [
+        "Uttara",
+        "Vertigo",
+        "Scarlet Stain"
+      ],
+      "casa": "Zona Pub",
+      "endereco": "R. 83, 471, Setor Sul",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "ingresso": "https://shotgun.live/pt-br/events/zona-apresenta-uttara-vertigo-scarlet-stain",
+      "fonte": "https://shotgun.live/pt-br/events/zona-apresenta-uttara-vertigo-scarlet-stain",
+      "fonte_nome": "Shotgun"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "",
+      "titulo": "Casalago apresenta",
+      "bandas": [
+        "Cáustico",
+        "Lágrima Negra",
+        "Inês é Morta"
+      ],
+      "casa": "Casalago",
+      "endereco": "",
+      "cidade": "Jundiaí",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "",
+      "titulo": "Välika na Dark Cave",
+      "bandas": [
+        "Välika",
+        "Mvsgo",
+        "Slamdunk"
+      ],
+      "casa": "Dark Cave",
+      "endereco": "",
+      "cidade": "Rio Grande",
+      "uf": "RS",
+      "ingresso": "https://www.instagram.com/darkcavestudio/",
+      "fonte": "https://shows.undershows.com.br/?state=RS",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "20h",
+      "titulo": "30 anos de Spinal Chords",
+      "bandas": [
+        "Beach Lizards",
+        "ACK"
+      ],
+      "casa": "Audio Rebel",
+      "endereco": "Botafogo",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "ingresso": "https://audiorebel.com.br/agenda/beach-lizards-ack-na-audio-rebel",
+      "fonte": "https://audiorebel.com.br/agenda/beach-lizards-ack-na-audio-rebel",
+      "fonte_nome": "Audio Rebel"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "17h",
+      "titulo": "Festival Febre Amarela, dia 2",
+      "bandas": [
+        "Garage Fuzz",
+        "Malvina",
+        "She Has Gone Insane"
+      ],
+      "casa": "74Club",
+      "endereco": "R. Itobi, 325, Vila Alpina",
+      "cidade": "Santo André",
+      "uf": "SP",
+      "ingresso": "https://www.sympla.com.br/evento/febre-amarela-2026-garage-fuzz-malvina-she-has-gone-insane/3657732",
+      "fonte": "https://www.sympla.com.br/evento/febre-amarela-2026-garage-fuzz-malvina-she-has-gone-insane/3657732",
+      "fonte_nome": "Sympla",
+      "foto": "/assets/img/santos-hero.jpg",
+      "foto_alt": "Os cinco integrantes do Garage Fuzz em foto de divulgação",
+      "foto_credito": "Garage Fuzz. Foto: Divulgação / Garage Fuzz (via TMDQA!)"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "",
+      "titulo": "Pitty em Sorocaba",
+      "bandas": [
+        "Pitty",
+        "Aléxia"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Sorocaba",
+      "uf": "SP",
+      "ingresso": "https://meaple.com.br/g1negocios/pitty-em-sorocaba",
+      "fonte": "https://meaple.com.br/g1negocios/pitty-em-sorocaba",
+      "fonte_nome": "Meaple",
+      "mulheres": true,
+      "foto": "/assets/img/pitty-hero.jpg",
+      "foto_alt": "Pitty em foto de divulgação",
+      "foto_credito": "Foto: Jorge Daux / Divulgação"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "18h",
+      "titulo": "Zumbis do Espaço, Garotos Podres e Kães Vadius",
+      "bandas": [
+        "Zumbis do Espaço",
+        "Garotos Podres",
+        "Kães Vadius"
+      ],
+      "casa": "Hangar 110",
+      "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://pixelticket.com.br/eventos/33603/zumbis-do-espaco-garotos-podres-kaes-vadius",
+      "fonte": "https://pixelticket.com.br/eventos/33603/zumbis-do-espaco-garotos-podres-kaes-vadius",
+      "fonte_nome": "Pixelticket"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "",
+      "titulo": "Festa de Natal da Gaz Burning",
+      "bandas": [
+        "The Damnnation",
+        "Cemitério",
+        "Ultimato",
+        "Projeto Mayhem"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows",
+      "mulheres": true
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "16h",
+      "titulo": "Podrera Convida, 3ª edição (28 anos de Podrera)",
+      "bandas": [
+        "Podrera",
+        "Galinha Preta",
+        "Ghon",
+        "Pride 61",
+        "Rayet",
+        "Arame Farpado"
+      ],
+      "casa": "Centro Cultural Recita",
+      "endereco": "QNC 07, lote 29",
+      "cidade": "Taguatinga",
+      "uf": "DF",
+      "ingresso": "https://shotgun.live/pt-br/festivals/3-edicao-do-podrera-convida-28-anos-da-banda-podrera",
+      "fonte": "https://shotgun.live/pt-br/festivals/3-edicao-do-podrera-convida-28-anos-da-banda-podrera",
+      "fonte_nome": "Shotgun"
+    },
+    {
+      "data": "2026-12-19",
+      "hora": "17h",
+      "titulo": "Punk no Natal 2026",
+      "bandas": [
+        "Vermenoise",
+        "Capitalistic Death",
+        "Qi69",
+        "Dissönate",
+        "High Saturation",
+        "Crust",
+        "Miséria"
+      ],
+      "casa": "Bueiro do Rock",
+      "endereco": "",
+      "cidade": "Teresina",
+      "uf": "PI",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=PI",
+      "fonte_nome": "Undershows / Instagram do Bueiro do Rock"
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "19h",
+      "titulo": "Prot(o): 20 anos do segundo disco",
+      "bandas": [
+        "Prot(o)"
+      ],
+      "casa": "Infinu Comunidade Criativa",
+      "endereco": "CRS 506 Bloco A, Loja 67, Asa Sul",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "ingresso": "https://shotgun.live/pt-br/events/proto-2",
+      "fonte": "https://shotgun.live/pt-br/events/proto-2",
+      "fonte_nome": "Shotgun",
+      "nota": "Meia com 1 kg de alimento"
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "",
+      "titulo": "Ocupem as Ruas",
+      "bandas": [
+        "Set das Minas",
+        "Sara Linhares",
+        "Realife",
+        "Amados Mortos",
+        "Abajur Always On",
+        "Sangra D'Água"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=GO",
+      "fonte_nome": "Undershows",
+      "mulheres": true
+    },
+    {
+      "data": "2026-12-20",
+      "hora": "18h",
+      "titulo": "Especial de Natal do Dead Fish, noite 2",
+      "bandas": [
+        "Dead Fish",
+        "Black Pantera"
+      ],
+      "casa": "Hangar 110",
+      "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://pixelticket.com.br/eventos/33566/dead-fish-especial-de-natal",
+      "fonte": "https://pixelticket.com.br/eventos/33566/dead-fish-especial-de-natal",
+      "fonte_nome": "Pixelticket",
+      "foto": "/assets/img/deadfish-hero.jpg",
+      "foto_alt": "Papai Noel dando stage dive no show de Natal do Dead Fish no Hangar 110",
+      "foto_credito": "Natal do Dead Fish no Hangar, 2025. Foto: Marcelo Marafante"
+    },
+    {
+      "data": "2026-12-26",
+      "hora": "",
+      "titulo": "Vomitando a Ceia 2026",
+      "bandas": [
+        "Kaos Klitoriano",
+        "Os Maltrapilhos",
+        "Terror Revolucionário",
+        "HC 137",
+        "Suicídio Coletivo",
+        "Sala de Gritos",
+        "Bruno Z e os Amigos Punks"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=DF",
+      "fonte_nome": "Undershows",
+      "mulheres": true
+    },
+    {
+      "data": "2026-12-27",
+      "hora": "20h",
+      "titulo": "Novos Rumores",
+      "bandas": [
+        "5 Generais",
+        "Finis Africae"
+      ],
+      "casa": "Praça das Avós (Infinu)",
+      "endereco": "CRS 506, Asa Sul",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "ingresso": "https://shotgun.live/pt-br/festivals/novos-rumores",
+      "fonte": "https://shotgun.live/pt-br/festivals/novos-rumores",
+      "fonte_nome": "Shotgun"
+    },
+    {
+      "data": "2027-01-05",
+      "hora": "a partir das 8h50",
+      "titulo": "Festival do Brasil, na posse do presidente Lula",
+      "bandas": [
+        "Roger Waters (UK)",
+        "Tom Morello (EUA)",
+        "Andreas Kisser",
+        "Fresno",
+        "Nação Zumbi",
+        "Dead Fish",
+        "A Cor do Som",
+        "Fernanda Takai",
+        "Ju Strassacapa"
+      ],
+      "casa": "Esplanada dos Ministérios",
+      "endereco": "",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "ingresso": "",
+      "gratis": true,
+      "fonte": "https://www.radiorock.com.br/en/news/lula-inauguration-2027-rock-artists-festival-do-brasil",
+      "fonte_nome": "89 A Rádio Rock",
+      "mulheres": true,
+      "nota": "Só os nomes de rock do line-up de 38 atrações. Ordem e horários dos shows ainda não saíram."
+    },
+    {
+      "data": "2027-01-08",
+      "hora": "19h",
+      "titulo": "Tocar e Protestar Fest #1",
+      "bandas": [
+        "Sociedade Armada",
+        "Siegrid Ingrid",
+        "Skarnio",
+        "Contramão"
+      ],
+      "casa": "Mucha Breja Rock Pub",
+      "endereco": "Av. Rei Alberto I, 161, Ponta da Praia",
+      "cidade": "Santos",
+      "uf": "SP",
+      "ingresso": "https://articket.com.br/e/7583/tocar-e-protestar-1",
+      "fonte": "https://articket.com.br/e/7583/tocar-e-protestar-1",
+      "fonte_nome": "Articket",
+      "mulheres": true
+    },
+    {
+      "data": "2027-01-09",
+      "hora": "",
+      "titulo": "Festival 2027",
+      "bandas": [
+        "Jacau",
+        "xReverx",
+        "Mais Treta",
+        "Our Garden Machine",
+        "Cobra de Coleira",
+        "Bozokill",
+        "Soft Porn",
+        "Profanos",
+        "Limítrofe",
+        "Carnage"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Salvador",
+      "uf": "BA",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=BA",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-01-16",
+      "hora": "",
+      "titulo": "Crypta em Franca",
+      "bandas": [
+        "Crypta"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Franca",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows",
+      "mulheres": true
+    },
+    {
+      "data": "2027-01-16",
+      "hora": "",
+      "titulo": "Punk Rock Destroy",
+      "bandas": [
+        "Rejeitados",
+        "Skizytos",
+        "Trágico",
+        "Sociopatas",
+        "Distravaatrava"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-01-17",
+      "hora": "17h",
+      "titulo": "Crypta em São Paulo",
+      "bandas": [
+        "Crypta",
+        "Agravo",
+        "Podridão",
+        "D.E.R.",
+        "Kryour"
+      ],
+      "casa": "Carioca Club Pinheiros",
+      "endereco": "R. Cardeal Arcoverde, 2899, Pinheiros",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://www.clubedoingresso.com/evento/cryptacariocaclub",
+      "fonte": "https://www.clubedoingresso.com/evento/cryptacariocaclub",
+      "fonte_nome": "Clube do Ingresso",
+      "mulheres": true,
+      "foto": "/assets/img/crypta-hoje.jpg",
+      "foto_alt": "As quatro integrantes da Crypta em foto promocional",
+      "foto_credito": "Crypta. Foto: @rkarelisky / divulgação"
+    },
+    {
+      "data": "2027-01-23",
+      "hora": "15h",
+      "titulo": "Festival Clássicos do Hardcore",
+      "bandas": [
+        "Dead Fish",
+        "Dharma Numb",
+        "Garage Fuzz"
+      ],
+      "casa": "Distrital",
+      "endereco": "R. Opala, 55, Cruzeiro",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "ingresso": "https://fastix.com.br/events/festival-classicos-do-hardcore",
+      "fonte": "https://fastix.com.br/events/festival-classicos-do-hardcore",
+      "fonte_nome": "Fastix"
+    },
+    {
+      "data": "2027-01-29",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=RJ",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-01-30",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=MG",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-01-30",
+      "hora": "19h",
+      "titulo": "Nômades Beer Garden apresenta",
+      "bandas": [
+        "Stress Concentrado",
+        "Joker",
+        "Arize",
+        "Infortuno",
+        "Em Chamas"
+      ],
+      "casa": "Nômades Beer Garden",
+      "endereco": "Av. Dr. João Conceição, 429, Paulista",
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "ingresso": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
+      "fonte": "https://fastix.com.br/events/stress-concentrado-joker-arize-infortuno-e-em-chamas-em-piracicaba",
+      "fonte_nome": "Fastix"
+    },
+    {
+      "data": "2027-01-30",
+      "hora": "",
+      "titulo": "Gaz Burning apresenta",
+      "bandas": [
+        "Ratas Rabiosas",
+        "Não Religião",
+        "Juventude Maldita",
+        "Los Surfer Smokers"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows",
+      "mulheres": true
+    },
+    {
+      "data": "2027-01-31",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)",
+        "Agrotóxico",
+        "Hero Dishonest (FIN)",
+        "Sick Terror",
+        "Macakongs 2099",
+        "Vazio"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://101tickets.com.br/events/details/BREA-2027-Sao-Paulo",
+      "fonte": "https://shows.undershows.com.br/?state=SP",
+      "fonte_nome": "Undershows / 101tickets"
+    },
+    {
+      "data": "2027-02-05",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=PR",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-02-05",
+      "fim": "2027-02-08",
+      "hora": "",
+      "titulo": "Psycho Carnival 2027",
+      "bandas": [
+        "Line-up a divulgar"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "ingresso": "https://meaple.com.br/psycho/psycho-carnival-2027",
+      "fonte": "https://meaple.com.br/psycho/psycho-carnival-2027",
+      "fonte_nome": "Meaple"
+    },
+    {
+      "data": "2027-02-06",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Florianópolis",
+      "uf": "SC",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=SC",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-02-07",
+      "hora": "",
+      "titulo": "Bréa Extreme Tour 2027",
+      "bandas": [
+        "Ratos de Porão",
+        "Hirax (EUA)",
+        "Rattüs (FIN)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=RS",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-03-14",
+      "hora": "16h",
+      "titulo": "Point of No Return: último show",
+      "bandas": [
+        "Point of No Return",
+        "Nueva Ética",
+        "Catharsis",
+        "Agravo",
+        "BIG"
+      ],
+      "casa": "Espaço Usine",
+      "endereco": "Rua Barra Funda, 973",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://www.fastix.com.br/events/point-of-no-return-nueva-etica-catharsis-em-sao-paulo",
+      "fonte": "https://www.instagram.com/ndp.live/",
+      "fonte_nome": "NDP / Sonoridade Underground",
+      "mulheres": true,
+      "foto": "/assets/img/ponr-hero.jpg",
+      "foto_alt": "Vocalista do Point of No Return no show de despedida de 2006",
+      "foto_credito": "Point of No Return em 2006. Foto: Daigo Oliva (CC BY-SA 3.0)"
+    },
+    {
+      "data": "2027-03-20",
+      "hora": "",
+      "titulo": "Inocentes e Invasores de Cérebros no Rio",
+      "bandas": [
+        "Inocentes",
+        "Invasores de Cérebros",
+        "Desordem S.A."
+      ],
+      "casa": "",
+      "endereco": "Bangu",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "ingresso": "https://bileto.sympla.com.br/event/127903/d/418694/s/2717309",
+      "fonte": "https://shows.undershows.com.br/?state=RJ",
+      "fonte_nome": "Undershows / Sympla"
+    },
+    {
+      "data": "2027-04-15",
+      "hora": "",
+      "titulo": "Cockney Rejects em Goiânia",
+      "bandas": [
+        "Cockney Rejects (UK)",
+        "Few Thoughts (UK)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Goiânia",
+      "uf": "GO",
+      "ingresso": "https://fastix.com.br/events/cockney-rejects-em-goiania",
+      "fonte": "https://fastix.com.br/events/cockney-rejects-em-goiania",
+      "fonte_nome": "Fastix"
+    },
+    {
+      "data": "2027-04-16",
+      "hora": "",
+      "titulo": "Cockney Rejects em Curitiba",
+      "bandas": [
+        "Cockney Rejects (UK)",
+        "Few Thoughts (UK)"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=PR",
+      "fonte_nome": "Undershows"
+    },
+    {
+      "data": "2027-04-17",
+      "hora": "19h",
+      "titulo": "Cockney Rejects em São Paulo",
+      "bandas": [
+        "Cockney Rejects (UK)",
+        "Inocentes",
+        "Few Thoughts (UK)"
+      ],
+      "casa": "Hangar 110",
+      "endereco": "R. Rodolfo Miranda, 110, Bom Retiro",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://pixelticket.com.br/eventos/33120/cockney-rejects",
+      "fonte": "https://pixelticket.com.br/eventos/33120/cockney-rejects",
+      "fonte_nome": "Pixelticket"
+    },
+    {
+      "data": "2027-04-18",
+      "hora": "17h",
+      "titulo": "Habak (México) em Porto Alegre",
+      "bandas": [
+        "Habak (MEX)",
+        "No Rest",
+        "Escöria"
+      ],
+      "casa": "Caos",
+      "endereco": "R. João Alfredo, 701",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "ingresso": "https://caospoa.com.br/event/habak-mexico-em-porto-alegre-%f0%9f%94%a5/",
+      "fonte": "https://caospoa.com.br/event/habak-mexico-em-porto-alegre-%f0%9f%94%a5/",
+      "fonte_nome": "Caos",
+      "mulheres": true
+    },
+    {
+      "data": "2027-04-23",
+      "hora": "20h",
+      "titulo": "Habak (México) em São Paulo",
+      "bandas": [
+        "Habak (MEX)"
+      ],
+      "casa": "Burning House",
+      "endereco": "Av. Santa Marina, 247, Água Branca",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
+      "fonte": "https://ticket.com.vc/evento/habak-mexico-em-sao-paulo",
+      "fonte_nome": "Ticket.com.vc",
+      "nota": "Neocrust e screamo de Tijuana"
+    },
+    {
+      "data": "2027-05-01",
+      "hora": "",
+      "titulo": "Matanza Ritual Fest",
+      "bandas": [
+        "Matanza Ritual",
+        "Nervosa",
+        "Gangrena Vodu",
+        "Sujera"
+      ],
+      "casa": "Audio",
+      "endereco": "",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://www.ticket360.com.br/evento/34448/ingressos-para-matanza-ritual-fest-com-matanza-ritual-nervosa-e-gangrena-vodu",
+      "fonte": "https://abcdoabc.com.br/matanza-ritual-fest-edicao-2027-audio-sp/",
+      "fonte_nome": "ABC do ABC / Ticket360",
+      "mulheres": true
+    },
+    {
+      "data": "2027-05-02",
+      "hora": "",
+      "titulo": "Matanza Ritual Fest",
+      "bandas": [
+        "Matanza Ritual",
+        "Nervosa"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "ingresso": "https://articket.com.br/e/7729/matanza-ritual-fest",
+      "fonte": "https://articket.com.br/e/7729/matanza-ritual-fest",
+      "fonte_nome": "Articket",
+      "mulheres": true
+    },
+    {
+      "data": "2027-08-07",
+      "hora": "",
+      "titulo": "Gritando HC no Rio",
+      "bandas": [
+        "Gritando HC",
+        "Sociedade Armada",
+        "Diabo de Saia",
+        "Recuse Resista"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "ingresso": "",
+      "fonte": "https://shows.undershows.com.br/?state=RJ",
+      "fonte_nome": "Undershows",
+      "mulheres": true,
+      "foto": "/assets/img/gritando-hero.jpg",
+      "foto_alt": "Lê, vocalista do Gritando HC, cantando ao vivo",
+      "foto_credito": "Lê com o Gritando HC. Foto: Canibal Vegetariano"
+    },
+    {
+      "data": "2027-09-15",
+      "hora": "",
+      "titulo": "Toy Dolls e Cólera",
+      "bandas": [
+        "Toy Dolls (UK)",
+        "Cólera"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "ingresso": "https://bileto.sympla.com.br/event/127893",
+      "fonte": "https://shows.undershows.com.br/?state=RS",
+      "fonte_nome": "Undershows / Sympla",
+      "foto": "/assets/img/colera-hoje.jpg",
+      "foto_alt": "Os integrantes atuais do Cólera no palco",
+      "foto_credito": "Cólera no Heavy Beer Bar, Rio, 05/12/2026. Foto: @colera.banda"
+    },
+    {
+      "data": "2027-09-17",
+      "hora": "",
+      "titulo": "Toy Dolls e Cólera",
+      "bandas": [
+        "Toy Dolls (UK)",
+        "Cólera"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "ingresso": "https://fastix.com.br/events/toy-dolls-em-curitiba",
+      "fonte": "https://fastix.com.br/events/toy-dolls-em-curitiba",
+      "fonte_nome": "Fastix"
+    },
+    {
+      "data": "2027-09-18",
+      "hora": "19h",
+      "titulo": "Toy Dolls e Cólera",
+      "bandas": [
+        "Toy Dolls (UK)",
+        "Cólera"
+      ],
+      "casa": "Cine Joia",
+      "endereco": "Praça Carlos Gomes, 82, Liberdade",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "ingresso": "https://fastix.com.br/events/toy-dolls-em-sao-paulo",
+      "fonte": "https://fastix.com.br/events/toy-dolls-em-sao-paulo",
+      "fonte_nome": "Fastix"
+    },
+    {
+      "data": "2027-09-19",
+      "hora": "",
+      "titulo": "Toy Dolls e Cólera",
+      "bandas": [
+        "Toy Dolls (UK)",
+        "Cólera"
+      ],
+      "casa": "",
+      "endereco": "",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "ingresso": "https://fastix.com.br/events/toy-dolls-em-belo-horizonte",
+      "fonte": "https://fastix.com.br/events/toy-dolls-em-belo-horizonte",
+      "fonte_nome": "Fastix"
+    }
+  ]
 }
