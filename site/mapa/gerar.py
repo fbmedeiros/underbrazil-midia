@@ -41,8 +41,8 @@ def card(c, nivel):  # card no visual da Rede UnderBrazil (19/12)
     foto = ''
     if c.get('foto'):
         f = c['foto']
-        foto = ('<figure class="dir-foto"><img src="%s" alt="%s" loading="lazy" decoding="async"%s>'
-                '<figcaption>%s</figcaption></figure>' % (f['src'], e(f['alt']), (' width="%s" height="%s"' % (f['w'], f['h'])) if f.get('w') else '', f['legenda']))
+        foto = ('<figure class="dir-foto"><img src="%s" alt="%s" loading="lazy" decoding="async"%s%s>'
+                '<figcaption>%s</figcaption></figure>' % (f['src'], e(f['alt']), (' width="%s" height="%s"' % (f['w'], f['h'])) if f.get('w') else '', (' style="object-position:%s"' % f['pos']) if f.get('pos') else '', f['legenda']))
     onde = c['local'].split(' · ', 1)
     end = e(onde[1]) if len(onde) > 1 else ''
     meta = '<a href="%s">%s, %s</a>' % (url_cid(c['uf'], c['cidade']), e(c['cidade']), c['uf'])
@@ -197,8 +197,8 @@ def gerar():
     dest.sort(key=lambda c: 0 if c['uf'] == 'SC' else 1)
     destq = ('<section class="dir-sec"><div class="dir-sec-cab"><h2>Em destaque</h2><span>casas com destaque nas edições do Instagram</span></div>'
              '<div class="dir-dest">%s</div></section>' % ''.join(
-                 '<a href="%s#casa-%s"><figure><img src="%s" alt="%s" loading="lazy" decoding="async"></figure><b>%s</b><span>%s (%s)</span></a>'
-                 % (url_uf(c['uf']), c['id'], c['foto']['src'], e(c['foto']['alt']), e(c['nome']), e(c['cidade']), c['uf']) for c in dest))
+                 '<a href="%s#casa-%s"><figure><img src="%s" alt="%s" loading="lazy" decoding="async"%s></figure><b>%s</b><span>%s (%s)</span></a>'
+                 % (url_uf(c['uf']), c['id'], c['foto']['src'], e(c['foto']['alt']), (' style="object-position:%s"' % c['foto']['pos']) if c['foto'].get('pos') else '', e(c['nome']), e(c['cidade']), c['uf']) for c in dest))
     regt = tiles([(url_reg(r), r, (plural(sum(c['regiao'] == r and c['status'] == 'aberta' for c in CASAS), 'casa', 'casas') + ' · ' +
                    plural(len({c['uf'] for c in CASAS if c['regiao'] == r}), 'estado', 'estados')) if any(c['regiao'] == r for c in CASAS) else 'em breve',
                    any(c['regiao'] == r for c in CASAS)) for r in REGS])

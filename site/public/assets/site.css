@@ -1027,3 +1027,11 @@ html.selo-peel .selo:hover{transform:rotate(-4deg)}
 .pg-agenda .ag-vazio{border-radius:24px}
 @media (max-width:1100px){.pg-agenda .ag-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){.pg-agenda .ag-lista{grid-template-columns:minmax(0,1fr);gap:16px}.dir-grade{columns:1}.pg-agenda .ag-show,.dir-corpo{padding:22px 20px}.ag-foto{margin:-22px -20px 6px}.dir-foto figcaption{padding:10px 20px 0}}
+/* 19/12: conteúdo do topo do diretório abaixo do selo; barra de filtros cinza clarinho */
+.dir-topo{padding-top:150px}
+.dir-barra{background:#F2F2F2}
+@media (max-width:820px){.dir-topo{padding-top:84px}}
+.dir-filtros,.pg-agenda .dir-filtros{padding:44px 0 48px;gap:24px}
+@media (max-width:820px){.dir-filtros,.pg-agenda .dir-filtros{padding:28px 0 32px;gap:16px}}
+.dir-dest{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.dir-dest figure{aspect-ratio:16/10}
