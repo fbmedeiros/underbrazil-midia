@@ -46,8 +46,8 @@ def foto_tag(c, cls='dir-foto', lazy=True):
 
 def pilula(c):
     if c['status'] == 'fechou': return '<span class="rc-pill">Fechou</span>'
-    if c['status'] == 'fila': return '<span class="rc-pill">Na fila</span>'
-    return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', e(c['tag'] or 'Casa aberta'))
+    if c['status'] == 'fila': return '<span class="rc-pill">Em apuração</span>'
+    return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', 'Destaque' if c['tag'] else 'Aberta')
 
 def card(c, nivel):  # card compacto (visual da Rede, 19/12): foto, pílula, nome, endereço; os detalhes ficam na página da casa
     onde = c['local'].split(' · ', 1)
@@ -197,7 +197,7 @@ def gerar():
                    any(c['regiao'] == r for c in CASAS)) for r in REGS])
     sobre = ('<section class="dir-sec dir-intro"><p>Bares, casas de show, coletivos e festivais que seguram o rock underground (punk, hardcore, metal e autoral). '
              'O mapa sai por região no Instagram, uma parte por semana, e cada edição entra aqui. Começamos pelo Nordeste; o Sul começou por Santa Catarina. '
-             '"Top 1 a 5" são as casas do carrossel de cada edição. Antes de ir, confira a agenda no perfil da casa.</p></section>'
+             'As casas com a etiqueta "Destaque" são as escolhidas de cada edição do Mapa no Instagram. Antes de ir, confira a agenda no perfil da casa.</p></section>'
              '<section class="dir-sec"><div class="dir-sec-cab"><h2>Escolha a região</h2></div>%s</section>%s' % (regt, destq))
     corpo = grupos(CASAS, lambda c: c['uf'], lambda k, c: UFS[k], lambda k, c: url_uf(k), 'raiz') + blocos_status(CASAS, 'raiz')
     pagina('index.html', 'Mapa do Rock: as casas do rock underground no Brasil · UnderBrazil',
@@ -251,7 +251,7 @@ def casa(c, cc, cs):
     fonte = ('<p class="casa-fonte"><b>Fontes</b> %s</p>' % c['fonte']) if c.get('fonte') else ''
     gmaps = 'https://www.google.com/maps/search/?api=1&query=' + H.escape('%s, %s, %s' % (c['nome'], end or c['cidade'], u)).replace(' ', '+')
     linhas = [('Endereço', e(end) if end else 'Não divulgado'), ('Cidade', '<a href="%s">%s</a>, <a href="%s">%s</a>' % (url_cid(u, c['cidade']), e(c['cidade']), url_uf(u), u)), ('Situação', st)]
-    if c['tag']: linhas.append(('No Mapa', e(c['tag'])))
+    if c['tag']: linhas.append(('No Mapa', 'Destaque da edição' + (' (%s)' % e(c['tag']) if c['tag'].startswith('Top') else '')))
     info = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % x for x in linhas)
     bts = ''
     if c.get('instagram'): bts += '<a class="btn escuro" href="%s" target="_blank" rel="noopener">%s no Instagram</a>' % (e(c['instagram']['url']), e(c['instagram']['handle']))
