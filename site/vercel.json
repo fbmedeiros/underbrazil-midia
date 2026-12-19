@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/polifonia",
+      "destination": "/materias/polifonia",
+      "permanent": false
+    },
+    {
       "source": "/baratos",
       "destination": "/materias/baratos-afins",
       "permanent": false
