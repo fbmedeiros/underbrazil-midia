@@ -471,7 +471,14 @@
    "regiao": "Nordeste",
    "cidade": "Natal",
    "local": "Natal · Rua Chile, 45, Ribeira",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-ribeira-music.jpg",
+    "alt": "Fachada de tijolos do galpão do Ribeira Music",
+    "w": "720",
+    "h": "720",
+    "legenda": "Galpão do Ribeira Music, antigo Armazém Hall, na rua Chile. Foto: reprodução / Tribuna do Norte",
+    "pos": "50% 45%"
+   },
    "texto": [
     "Casa de shows mais voltada ao metal, com agenda em 2026."
    ],
@@ -910,7 +917,14 @@
    "regiao": "Sul",
    "cidade": "Blumenau",
    "local": "Blumenau · Rua Padre Jacobs, 177, subsolo, Centro",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-don-pub.jpg",
+    "alt": "Salão do Don Pub com mesa de sinuca",
+    "w": "686",
+    "h": "386",
+    "legenda": "Salão do Don Pub, em Blumenau. Foto: reprodução / Grupo Dicas de Viagem",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Em 4 de dezembro de 2026, Polara, Sorosoro e Cama de Prego, numa produção de integrantes do Sorosoro. A agenda é variada (samba, hip hop, festas)."
    ],
