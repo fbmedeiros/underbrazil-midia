@@ -56,7 +56,7 @@
    ]
   },
   "Sudeste": {
-   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa). Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
    "botoes": []
   }
  },
@@ -2004,14 +2004,15 @@
     "pos": "50% 50%"
    },
    "texto": [
-    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans."
+    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans.",
+    "Em maio de 2026, o festival Pop Desastre juntou ali Meu Funeral, Melton Sello, Swave, Sudano e Venuz."
    ],
    "instagram": {
     "handle": "@calaboucobar",
     "url": "https://www.instagram.com/calaboucobar/"
    },
    "extra": [],
-   "fonte": "Anda Pride"
+   "fonte": "Anda Pride; flyer do Pop Desastre (30/05)"
   },
   {
    "id": "experience-music",
@@ -2271,14 +2272,94 @@
    "local": "Maricá",
    "foto": null,
    "texto": [
-    "Rock bar e cultura underground em Maricá. O Meu Funeral toca lá em 23 de janeiro de 2027."
+    "Rock bar e cultura underground em Maricá. Em 23 de janeiro de 2027 recebe o Nexobum Festival, com Meu Funeral, Skore, Grito Urbano e A Última Sessão."
    ],
    "instagram": {
     "handle": "@skullbeerbar",
     "url": "https://www.instagram.com/skullbeerbar/"
    },
    "extra": [],
-   "fonte": "Bandsintown (Meu Funeral, 23/01/2027)"
+   "fonte": "Flyer do Nexobum Festival; Bandsintown (Meu Funeral)"
+  },
+  {
+   "id": "vizinha-123",
+   "nome": "Vizinha 123",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Botafogo",
+   "foto": null,
+   "texto": [
+    "Casa de shows em Botafogo. Foi ali que o Carbona e o Morcegula fizeram o show de lançamento de disco, em abril de 2025."
+   ],
+   "instagram": {
+    "handle": "@_vizinha123_",
+    "url": "https://www.instagram.com/_vizinha123_/"
+   },
+   "extra": [],
+   "fonte": "Flyer do show (abril de 2025)"
+  },
+  {
+   "id": "neu-niteroi",
+   "nome": "NEU!",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Niterói",
+   "local": "Niterói · Rua Dr. Carlos Halfeld, 230, 5º andar, Icaraí",
+   "foto": null,
+   "texto": [
+    "Palco do rock independente em Icaraí, com lista trans free na porta. Recebeu Malvina, Meu Funeral (banda de Niterói) e Margem Livre na mesma noite."
+   ],
+   "instagram": {
+    "handle": "@neu_niteroi",
+    "url": "https://www.instagram.com/neu_niteroi/"
+   },
+   "extra": [],
+   "fonte": "Flyer do show e perfil da casa"
+  },
+  {
+   "id": "taverna-do-troll",
+   "nome": "Taverna do Troll",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Belford Roxo",
+   "local": "Belford Roxo · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Bar da Baixada com agenda variada que abriu espaço para a Pink Punk Party, festa das Undergirls com Korja e Perereca do Brejo."
+   ],
+   "instagram": {
+    "handle": "@tavernadotroll",
+    "url": "https://www.instagram.com/tavernadotroll/"
+   },
+   "extra": [],
+   "fonte": "Flyer da Pink Punk Party (Undergirls)"
+  },
+  {
+   "id": "grua-retifica",
+   "nome": "GRUA Retífica Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Nova Friburgo",
+   "local": "Nova Friburgo · Duas Pedras",
+   "foto": null,
+   "texto": [
+    "Na serra, recebeu o Festival Imaginário, com Malvina, Korja e outras bandas independentes, em junho de 2026."
+   ],
+   "instagram": {
+    "handle": "@gruaretificabar",
+    "url": "https://www.instagram.com/gruaretificabar/"
+   },
+   "extra": [],
+   "fonte": "Flyer do Festival Imaginário (junho de 2026)"
   }
  ]
 }
