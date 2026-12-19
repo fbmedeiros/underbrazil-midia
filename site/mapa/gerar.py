@@ -24,6 +24,7 @@ def e(s): return H.escape(s or '', quote=True)
 def url_reg(r): return '/mapa/' + slug(r)
 def url_uf(uf): return '/mapa/' + slug(UFS[uf])
 def url_cid(uf, c): return url_uf(uf) + '/' + slug(c)
+def url_casa(c): return url_cid(c['uf'], c['cidade']) + '/' + c['id']
 def plural(n, um, varios): return '%d %s' % (n, um if n == 1 else varios)
 
 CASAS = D['casas']
@@ -35,41 +36,34 @@ def iniciais(nome):
     ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
     return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
 
-def card(c, nivel):  # card no visual da Rede UnderBrazil (19/12)
-    pill = c['tag'] or 'Casa aberta'
-    tag = '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', e(pill))
-    foto = ''
-    if c.get('foto'):
-        f = c['foto']
-        foto = ('<figure class="dir-foto"><img src="%s" alt="%s" loading="lazy" decoding="async"%s%s>'
-                '<figcaption>%s</figcaption></figure>' % (f['src'], e(f['alt']), (' width="%s" height="%s"' % (f['w'], f['h'])) if f.get('w') else '', (' style="object-position:%s"' % f['pos']) if f.get('pos') else '', f['legenda']))
+def foto_tag(c, cls='dir-foto', lazy=True):
+    if not c.get('foto'):
+        return '<figure class="%s sem"><span aria-hidden="true">%s</span></figure>' % (cls, e(iniciais(c['nome'])))
+    f = c['foto']
+    return ('<figure class="%s"><img src="%s" alt="%s"%s decoding="async"%s%s><figcaption>%s</figcaption></figure>'
+            % (cls, f['src'], e(f['alt']), ' loading="lazy"' if lazy else '', (' width="%s" height="%s"' % (f['w'], f['h'])) if f.get('w') else '',
+               (' style="object-position:%s"' % f['pos']) if f.get('pos') else '', f['legenda']))
+
+def pilula(c):
+    if c['status'] == 'fechou': return '<span class="rc-pill">Fechou</span>'
+    if c['status'] == 'fila': return '<span class="rc-pill">Na fila</span>'
+    return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', e(c['tag'] or 'Casa aberta'))
+
+def card(c, nivel):  # card compacto (visual da Rede, 19/12): foto, pílula, nome, endereço; os detalhes ficam na página da casa
     onde = c['local'].split(' · ', 1)
-    end = e(onde[1]) if len(onde) > 1 else ''
-    meta = '<a href="%s">%s, %s</a>' % (url_cid(c['uf'], c['cidade']), e(c['cidade']), c['uf'])
-    texto = ''.join('<p>%s</p>' % t for t in c['texto'])
-    extra = ''.join('<p class="dir-extra">%s</p>' % x for x in c['extra'])
-    if c.get('instagram'):
-        quem, sub, link, alvo = e(c['instagram']['handle']), 'Instagram · %s, %s' % (e(c['cidade']), c['uf']), e(c['instagram']['url']), ' target="_blank" rel="noopener"'
-        rot = 'Abrir o Instagram de ' + e(c['nome'])
-    else:
-        quem, sub, link, alvo = e(c['nome']), 'Mais casas em %s' % e(c['cidade']), url_cid(c['uf'], c['cidade']), ''
-        rot = 'Ver mais casas em ' + e(c['cidade'])
-    pe = ('<a class="rc-pe" href="%s"%s aria-label="%s"><span class="rc-av" aria-hidden="true">%s</span>'
-          '<span class="rc-quem"><b>%s</b><small>%s</small></span><span class="rc-seta" aria-hidden="true">→</span></a>'
-          % (link, alvo, rot, e(iniciais(c['nome'])), quem, sub))
-    fonte = ('<p class="dir-fonte">Fonte: %s</p>' % c['fonte']) if c.get('fonte') else ''
-    return ('<article class="dir-card%s" id="casa-%s">%s<div class="dir-corpo"><div class="rc-top">%s<span class="rc-meta">%s</span></div>'
-            '<h3 class="rc-tit">%s</h3>%s%s%s%s%s</div></article>'
-            % (' com-foto' if foto else '', c['id'], foto, tag, meta, e(c['nome']),
-               ('<p class="rc-sub">%s</p>' % end) if end else '', texto, extra, pe, fonte))
+    end = e(onde[1]) if len(onde) > 1 else e(c['cidade'])
+    return ('<a class="dir-card" id="casa-%s" href="%s">%s<div class="dir-corpo"><div class="rc-top">%s<span class="rc-meta">%s, %s</span></div>'
+            '<h3 class="rc-tit">%s</h3><p class="rc-sub">%s</p><span class="rc-ver">Ver a casa <span aria-hidden="true">→</span></span>'
+            '<span hidden>%s</span></div></a>'
+            % (c['id'], url_casa(c), foto_tag(c), pilula(c), e(c['cidade']), c['uf'], e(c['nome']), end, e(' '.join(c['texto']))))
 
 def mini(c, nivel):  # fecharam / na fila: linha compacta
     onde = c['local']
     texto = ' '.join(c['texto'])
     ig = (' <a href="%s" target="_blank" rel="noopener">%s</a>' % (e(c['instagram']['url']), e(c['instagram']['handle']))) if c.get('instagram') and c['instagram']['handle'] not in texto else ''
     fonte = ('<small>Fonte: %s</small>' % c['fonte']) if c.get('fonte') else ''
-    return ('<li id="casa-%s"><div><h4>%s</h4><span class="dir-mini-onde">%s%s</span></div><p>%s%s</p>%s</li>'
-            % (c['id'], e(c['nome']), e(onde), '' if nivel in ('estado', 'cidade') else ' · ' + c['uf'], texto, ig, fonte))
+    return ('<li id="casa-%s"><div><h4><a href="%s">%s</a></h4><span class="dir-mini-onde">%s%s</span></div><p>%s%s</p>%s</li>'
+            % (c['id'], url_casa(c), e(c['nome']), e(onde), '' if nivel in ('estado', 'cidade') else ' · ' + c['uf'], texto, ig, fonte))
 
 def blocos_status(cs, nivel):
     out = []
@@ -148,7 +142,7 @@ FECHA = ('<section class="fechamento"><h2>Faltou alguma casa?</h2><p>Esse mapa �
          'A próxima versão sai com as indicações de vocês.</p>'
          '<a class="btn escuro" href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">Indicar uma casa</a></section>')
 
-def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=False, og='/assets/img/mapa-ne-estelita.jpg'):
+def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=False, og='/assets/img/mapa-ne-estelita.jpg', extra_topo='', corpo_cls='pg-mapa'):
     h = '''<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -165,7 +159,7 @@ def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=Fa
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body class="pg-mapa">
+<body class="%s">
 <!--TOPO-->
 <header class="dir-topo"><div class="wrap">
 %s
@@ -173,9 +167,9 @@ def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=Fa
 <h1 class="titulo">%s</h1>
 <p class="dir-lede">%s</p>
 %s
-<p class="dir-atual">Atualizado em %s · Feito com a comunidade</p>
+%s<p class="dir-atual">Atualizado em %s · Feito com a comunidade</p>
 </div></header>
-<div class="dir-barra"><div class="wrap">%s</div></div>
+%s
 <main class="wrap dir">
 %s
 %s
@@ -184,8 +178,8 @@ def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=Fa
 <!--RODAPE-->
 </body>
 </html>
-''' % (e(titulo), e(desc), '\n<meta name="robots" content="noindex">' if noindex else '', e(titulo.split(' · UnderBrazil')[0]), e(desc), og,
-       migalha(migs), e(h1), lede, numeros(cs) if cs else '', ATUAL, filt, sobre, corpo, FECHA)
+''' % (e(titulo), e(desc), '\n<meta name="robots" content="noindex">' if noindex else '', e(titulo.split(' · UnderBrazil')[0]), e(desc), og, corpo_cls,
+       migalha(migs), e(h1), lede, (numeros(cs) if cs else '') + extra_topo, '', ATUAL, ('<div class="dir-barra"><div class="wrap">%s</div></div>' % filt) if filt else '', sobre, corpo, FECHA)
     p = OUT/arq; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(h)
 
 def gerar():
@@ -197,8 +191,8 @@ def gerar():
     dest.sort(key=lambda c: 0 if c['uf'] == 'SC' else 1)
     destq = ('<section class="dir-sec"><div class="dir-sec-cab"><h2>Em destaque</h2><span>casas com destaque nas edições do Instagram</span></div>'
              '<div class="dir-dest">%s</div></section>' % ''.join(
-                 '<a href="%s#casa-%s"><figure><img src="%s" alt="%s" loading="lazy" decoding="async"%s></figure><b>%s</b><span>%s (%s)</span></a>'
-                 % (url_uf(c['uf']), c['id'], c['foto']['src'], e(c['foto']['alt']), (' style="object-position:%s"' % c['foto']['pos']) if c['foto'].get('pos') else '', e(c['nome']), e(c['cidade']), c['uf']) for c in dest))
+                 '<a href="%s"><figure><img src="%s" alt="%s" loading="lazy" decoding="async"%s></figure><b>%s</b><span>%s (%s)</span></a>'
+                 % (url_casa(c), c['foto']['src'], e(c['foto']['alt']), (' style="object-position:%s"' % c['foto']['pos']) if c['foto'].get('pos') else '', e(c['nome']), e(c['cidade']), c['uf']) for c in dest))
     regt = tiles([(url_reg(r), r, (plural(sum(c['regiao'] == r and c['status'] == 'aberta' for c in CASAS), 'casa', 'casas') + ' · ' +
                    plural(len({c['uf'] for c in CASAS if c['regiao'] == r}), 'estado', 'estados')) if any(c['regiao'] == r for c in CASAS) else 'em breve',
                    any(c['regiao'] == r for c in CASAS)) for r in REGS])
@@ -240,11 +234,47 @@ def gerar():
             cc = [c for c in cs if c['cidade'] == cid]
             corpo = grupos(cc, lambda c: c['cidade'], lambda k, c: 'Casas abertas', lambda k, c: url_cid(u, k), 'cidade') + blocos_status(cc, 'cidade')
             img = next((c['foto']['src'] for c in cc if c.get('foto')), '/assets/img/mapa-ne-estelita.jpg')
-            pagina('%s/%s.html' % (slug(nome), slug(cid)), 'Mapa do Rock · %s (%s): casas de rock underground · UnderBrazil' % (cid, u),
+            pagina('%s/%s/index.html' % (slug(nome), slug(cid)), 'Mapa do Rock · %s (%s): casas de rock underground · UnderBrazil' % (cid, u),
                    'Onde tem rock underground em %s (%s): casas de show, bares e coletivos de punk, hardcore e metal.' % (cid, u),
                    cid, '', 'As casas de rock underground de %s, %s.' % (cid, nome), corpo,
                    [('/mapa', 'Mapa do Rock'), (url_reg(r), r), (url_uf(u), nome), (None, cid)], filtros(r, u, cid), cc, og=img); n += 1
+            for c in cc:
+                casa(c, cc, cs); n += 1
     return n
+
+def casa(c, cc, cs):
+    u, r, nome = c['uf'], c['regiao'], UFS[c['uf']]
+    onde = c['local'].split(' · ', 1)
+    end = onde[1] if len(onde) > 1 else ''
+    st = {'aberta': 'Aberta', 'fechou': 'Fechou', 'fila': 'Na fila (em apuração)'}[c['status']]
+    texto = ''.join('<p>%s</p>' % t for t in c['texto'])
+    extra = ''.join('<p class="casa-extra">%s</p>' % x for x in c['extra'])
+    fonte = ('<p class="casa-fonte"><b>Fontes</b> %s</p>' % c['fonte']) if c.get('fonte') else ''
+    gmaps = 'https://www.google.com/maps/search/?api=1&query=' + H.escape('%s, %s, %s' % (c['nome'], end or c['cidade'], u)).replace(' ', '+')
+    linhas = [('Endereço', e(end) if end else 'Não divulgado'), ('Cidade', '<a href="%s">%s</a>, <a href="%s">%s</a>' % (url_cid(u, c['cidade']), e(c['cidade']), url_uf(u), u)), ('Situação', st)]
+    if c['tag']: linhas.append(('No Mapa', e(c['tag'])))
+    info = ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % x for x in linhas)
+    bts = ''
+    if c.get('instagram'): bts += '<a class="btn escuro" href="%s" target="_blank" rel="noopener">%s no Instagram</a>' % (e(c['instagram']['url']), e(c['instagram']['handle']))
+    if c['status'] != 'fechou' and end: bts += '<a class="btn" href="%s" target="_blank" rel="noopener">Ver no mapa</a>' % gmaps
+    ed = D['regioes'].get(r)
+    edicao = ''.join('<a class="casa-ed" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">→</span></a>' % (e(b['url']), e(b['txt'])) for b in ed['botoes']) if ed else ''
+    aside = ('<aside class="casa-info"><div class="rc-top">%s<span class="rc-meta">%s, %s</span></div><dl>%s</dl><div class="casa-bts">%s</div>'
+             '<p class="casa-aviso">Antes de ir, confira a agenda no perfil da casa.</p>%s</aside>'
+             % (pilula(c), e(c['cidade']), u, info, bts, ('<div class="casa-eds"><b>A edição no Instagram</b>' + edicao + '</div>') if edicao else ''))
+    viz = [x for x in cc if x is not c and x['status'] == 'aberta'] or [x for x in cs if x is not c and x['status'] == 'aberta']
+    viz = sorted(viz, key=ORDEM_TAG)[:3]
+    mais = ('<section class="dir-sec"><div class="dir-sec-cab"><h2>Mais casas %s</h2><a class="link" href="%s">Ver todas</a></div><div class="dir-grade">%s</div></section>'
+            % (('em ' + e(c['cidade'])) if any(x['cidade'] == c['cidade'] for x in viz) else ('em ' + nome), url_cid(u, c['cidade']) if any(x['cidade'] == c['cidade'] for x in viz) else url_uf(u),
+               ''.join(card(x, 'cidade') for x in viz))) if viz else ''
+    corpo = ('<div class="casa-grade"><article class="casa-art">%s<div class="casa-txt">%s%s%s</div></article>%s</div>%s'
+             % (foto_tag(c, 'casa-foto', False), texto, extra, fonte, aside, mais))
+    desc = (c['texto'][0] if c['texto'] else '%s, casa de rock em %s (%s).' % (c['nome'], c['cidade'], u))
+    desc = re.sub('<[^>]+>', '', desc)[:155]
+    pagina('%s/%s/%s.html' % (slug(nome), slug(c['cidade']), c['id']), '%s · %s (%s) · Mapa do Rock · UnderBrazil' % (c['nome'], c['cidade'], u),
+           desc, c['nome'], '', e(end + (' · ' if end else '') + '%s, %s' % (c['cidade'], nome)), corpo,
+           [('/mapa', 'Mapa do Rock'), (url_reg(r), r), (url_uf(u), nome), (url_cid(u, c['cidade']), c['cidade']), (None, c['nome'])],
+           '', None, noindex=c['status'] == 'fila', og=c['foto']['src'] if c.get('foto') else '/assets/img/mapa-ne-estelita.jpg', corpo_cls='pg-mapa pg-casa')
 
 if __name__ == '__main__':
     print('mapa: %d páginas' % gerar())

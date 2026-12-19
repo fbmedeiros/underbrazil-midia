@@ -355,8 +355,9 @@ if ('IntersectionObserver' in window && !semMovimento) {
     if (/instagram\.com\/p\//.test(href)) return /comentar/.test(txt) ? 'Comentar' : 'Ver';
     if (k === 'instagram') return a.classList.contains('tile') ? 'Ver' : 'Seguir';
     if (/^\/?#/.test(href)) return 'Ir';
-    if (/cappen\.com/.test(href)) return 'Visitar';
-    if (/^\/(p\/|privacidade|regina|versus)/.test(href) || /^https?:/.test(href)) return 'Ler';
+    if (/cappen\.com|instagram\.com\/[^/]+\/?$|google\.com\/maps/.test(href)) return 'Visitar';
+    if (/sympla|shotgun|eventim|ingresso|pixelticket|101tickets/.test(href) || /ingresso/.test(txt)) return 'Comprar';
+    if (/^\/(p\/|materias\/|privacidade|regina|versus)/.test(href) || /^https?:/.test(href)) return 'Ler';
     return 'Ver';
   };
   document.addEventListener('mousemove', (e) => {
