@@ -313,7 +313,14 @@
    "regiao": "Nordeste",
    "cidade": "Fortaleza",
    "local": "Fortaleza · Av. João Pessoa, 4558, Damas",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-esconderijo-rock-pub.jpg",
+    "alt": "Palco e salão do Esconderijo Rock Pub",
+    "w": "1400",
+    "h": "1050",
+    "legenda": "Esconderijo Rock Pub, no bairro Damas. Foto: reprodução / O Povo Mais",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Estúdio e bar com tributos e autorais. Um dos palcos do ForCaos 2025."
    ],
@@ -367,7 +374,14 @@
    "regiao": "Nordeste",
    "cidade": "Fortaleza",
    "local": "Fortaleza · Av. Godofredo Maciel, 470, Parangaba",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-opera-music-bar.jpg",
+    "alt": "Ratos de Porão no palco do Opera Music Bar, com a pista cheia",
+    "w": "1280",
+    "h": "853",
+    "legenda": "Show do Ratos de Porão no Opera Music Bar. Foto: divulgação / Diário do Nordeste",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Desde 2024, para 600 pessoas. Recebeu Ratos de Porão. Mais voltado ao metal."
    ],
@@ -384,7 +398,14 @@
    "regiao": "Nordeste",
    "cidade": "Fortaleza",
    "local": "Fortaleza · vários palcos",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-forcaos-festival.jpg",
+    "alt": "Guitarrista diante do público do ForCaos",
+    "w": "1280",
+    "h": "853",
+    "legenda": "10ª edição do ForCaos, no antigo Metrópole Shows (2008). Foto: Karen Pedregal / Diário do Nordeste",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Festival de punk e grind desde 1999. Entrada com 1 kg de alimento, doado a cozinhas solidárias do Bom Jardim."
    ],
@@ -1062,7 +1083,14 @@
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Barra, cerca de 2009 a 2020",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-groove-bar.jpg",
+    "alt": "Salão do Groove Bar com mesas cheias",
+    "w": "1270",
+    "h": "500",
+    "legenda": "Groove Bar, Salvador. Foto: Fábio Marconi / Salvador da Bahia",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Um dos principais palcos do rock soteropolitano."
    ],
@@ -1079,7 +1107,14 @@
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · cerca de 2008 a 2021",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-portela-cafe.jpg",
+    "alt": "Sofás laranja e piso xadrez do Portela Café",
+    "w": "640",
+    "h": "480",
+    "legenda": "Salão do Portela Café, no Rio Vermelho. Foto: reprodução / Apontador",
+    "pos": "50% 60%"
+   },
    "texto": [
     "Um dos poucos espaços de música alternativa da capital."
    ],
