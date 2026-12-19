@@ -1023,7 +1023,7 @@ html.selo-peel .selo:hover{transform:rotate(-4deg)}
 .pg-agenda .ag-chip{border-radius:99px;border:1px solid #cfcac2}
 .pg-agenda .ag-chip[aria-pressed=true]{border-color:var(--amarelo)}
 .pg-agenda .ag-mes{border-bottom:1px solid var(--linha);padding-bottom:16px}
-.ag-foto{margin:-26px -26px 6px}
+.ag-foto{margin:-30px -30px 6px}
 .pg-agenda .ag-vazio{border-radius:24px}
 @media (max-width:1100px){.pg-agenda .ag-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){.pg-agenda .ag-lista{grid-template-columns:minmax(0,1fr);gap:16px}.dir-grade{columns:1}.pg-agenda .ag-show,.dir-corpo{padding:22px 20px}.ag-foto{margin:-22px -20px 6px}.dir-foto figcaption{padding:10px 20px 0}}
@@ -1089,3 +1089,12 @@ a.dir-card:hover .dir-foto img{transform:scale(1.04)}
 .dir-foto.sem span,.casa-foto.sem span{color:#cdc8be}
 .dir-sec-cab .link{white-space:nowrap}
 @media (max-width:900px){.casa-art{display:contents}.casa-foto{order:1;margin:0}.casa-info{order:2}.casa-txt{order:3}}
+/* 19/12: leitura mais leve nos cards (pedido do Felipe) */
+.rc-tit{line-height:1.08;margin-top:10px}
+.pg-agenda .ag-show{gap:18px;padding:30px 30px 28px}
+.pg-agenda .ag-lista{gap:32px}
+.pg-agenda .ag-bandas{line-height:1.65}
+.rc-pe{padding-top:22px;margin-top:12px}
+.dir-card .dir-corpo{gap:14px;padding:26px 26px 24px}
+.dir-grade{gap:32px}
+@media (max-width:700px){.pg-agenda .ag-show{padding:24px 22px}.pg-agenda .ag-lista,.dir-grade{gap:20px}.ag-foto{margin:-24px -22px 6px}}
