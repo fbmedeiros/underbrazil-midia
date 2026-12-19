@@ -628,60 +628,29 @@ void main(){
 (function(){var fr=document.getElementById('pl-frame');if(!fr)return;var bs=document.querySelectorAll('.pl-lista button');var ab=document.querySelector('#playlists .cab .link');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var id=b.getAttribute('data-pl');fr.src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';fr.title=b.getAttribute('data-nome')+' no Spotify';if(ab){ab.href='https://open.spotify.com/playlist/'+id;ab.removeAttribute('data-link')}})})})();
 
-// Mapa do Rock: filtros encadeados região > estado > cidade (09/12; região e cidade 18/12)
-(() => {
-  const sel = document.getElementById('mapa-uf'); if (!sel) return;
-  const rsel = document.getElementById('mapa-reg');
-  const cid = document.getElementById('mapa-cidade');
-  const secoes = [...document.querySelectorAll('section.regiao')];
-  const regioes = [...document.querySelectorAll('.mapa-regiao')];
-  const vazio = document.querySelector('.mapa-vazio');
-  const grupos = [...sel.querySelectorAll('optgroup')].map((g) => ({ label: g.label, html: g.outerHTML }));
-  const ufReg = {}, ufNome = {};
-  sel.querySelectorAll('optgroup option').forEach((o) => { ufReg[o.value] = o.parentElement.label; ufNome[o.value] = o.textContent.split(' · ')[0]; });
-  if (rsel) rsel.innerHTML = '<option value="">Todas as regiões</option>' + grupos.map((g) => '<option>' + g.label + '</option>').join('');
-  const casas = [];
-  secoes.forEach((s) => s.querySelectorAll('li').forEach((li) => {
-    const o = li.querySelector('.onde'); const c = o ? o.textContent.split(' · ')[0].replace(/\s*\(.*?\)\s*$/, '').split(', ').pop().trim() : '';
-    const uf = li.dataset.uf || s.dataset.uf || '';
-    casas.push({ li, uf, reg: ufReg[uf] || s.dataset.reg || '', c });
-  }));
-  const R = () => (rsel ? rsel.value : ''), C = () => (cid ? cid.value : '');
-  function estados() {
-    const r = R(), atual = sel.value;
-    sel.innerHTML = '<option value="">Todos os estados</option>' + grupos.filter((g) => !r || g.label === r).map((g) => g.html).join('');
-    sel.value = sel.querySelector(`option[value="${atual}"]`) ? atual : '';
+// Mapa do Rock em diretório (19/12): os filtros levam para a página da região, do estado ou da cidade
+(function(){
+  var f=document.getElementById('filtros');
+  // link antigo do ManyChat (/mapa?uf=SC) e da página antiga: leva para a página do estado
+  if(document.body.classList.contains('pg-mapa')&&location.pathname.replace(/\/$/,'')==='/mapa'){
+    var q=new URLSearchParams(location.search),uf=(q.get('uf')||'').toUpperCase();
+    if(uf){
+      var nomes={AC:'acre',AL:'alagoas',AP:'amapa',AM:'amazonas',BA:'bahia',CE:'ceara',DF:'distrito-federal',ES:'espirito-santo',GO:'goias',MA:'maranhao',MT:'mato-grosso',MS:'mato-grosso-do-sul',MG:'minas-gerais',PA:'para',PB:'paraiba',PR:'parana',PE:'pernambuco',PI:'piaui',RJ:'rio-de-janeiro',RN:'rio-grande-do-norte',RS:'rio-grande-do-sul',RO:'rondonia',RR:'roraima',SC:'santa-catarina',SP:'sao-paulo',SE:'sergipe',TO:'tocantins'};
+      if(nomes[uf]){location.replace('/mapa/'+nomes[uf]+(location.hash||''));return;}}
   }
-  function cidades() {
-    if (!cid) return;
-    const atual = cid.value, r = R(), uf = sel.value;
-    const lista = [...new Set(casas.filter((k) => k.c && (!r || k.reg === r) && (!uf || k.uf === uf)).map((k) => k.c))].sort((x, y) => x.localeCompare(y, 'pt'));
-    cid.innerHTML = '<option value="">Todas as cidades</option>' + lista.map((c) => '<option>' + c.replace(/</g, '&lt;') + '</option>').join('');
-    cid.value = lista.includes(atual) ? atual : '';
-  }
-  function aplica(rolar) {
-    const r = R(), uf = sel.value, c = C();
-    let achou = 0;
-    casas.forEach((k) => { k.li.hidden = !((!r || k.reg === r) && (!uf || k.uf === uf) && (!c || k.c === c)); });
-    secoes.forEach((s) => { const n = [...s.querySelectorAll('li')].some((li) => !li.hidden); s.hidden = !n; if (n && s.dataset.uf) achou++; });
-    const rr = uf ? ufReg[uf] : r;
-    regioes.forEach((x) => { x.hidden = !!rr && x.dataset.reg !== rr; });
-    if (vazio) { const alvo = uf ? ufNome[uf] : r; vazio.hidden = !alvo || achou > 0; const e = vazio.querySelector('.mapa-vazio-uf'); if (e) e.textContent = alvo || ''; }
-    try { const u = new URL(location.href); [['reg', r], ['uf', uf], ['cidade', c]].forEach(([k, v]) => (v ? u.searchParams.set(k, v) : u.searchParams.delete(k))); u.hash = ''; history.replaceState(null, '', u); } catch (e) {}
-    if (rolar) document.getElementById('estados').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-  if (rsel) rsel.addEventListener('change', () => { sel.value = ''; if (cid) cid.value = ''; estados(); cidades(); aplica(true); });
-  sel.addEventListener('change', () => { if (rsel && sel.value) rsel.value = ufReg[sel.value]; if (cid) cid.value = ''; estados(); cidades(); aplica(true); });
-  if (cid) cid.addEventListener('change', () => aplica(true));
-  document.querySelectorAll('.dest[data-ir]').forEach((a) => a.addEventListener('click', () => {
-    if (R() || sel.value || C()) { if (rsel) rsel.value = ufReg[a.dataset.ir] || ''; estados(); sel.value = a.dataset.ir; if (cid) cid.value = ''; cidades(); aplica(false); }
-  }));
-  let q; try { q = new URL(location.href).searchParams; } catch (e) { q = new URLSearchParams(); }
-  const iu = (q.get('uf') || '').toUpperCase(), ir = q.get('reg') || '', ic = q.get('cidade') || '';
-  if (rsel) rsel.value = ufReg[iu] || (grupos.some((g) => g.label === ir) ? ir : '');
-  estados(); if (ufReg[iu]) sel.value = iu;
-  cidades(); if (ic && cid && [...cid.options].some((o) => o.value === ic)) cid.value = ic;
-  if (R() || sel.value || C()) aplica(false);
+  if(!f)return;
+  f.querySelectorAll('select[data-mapa-nav]').forEach(function(s){s.addEventListener('change',function(){if(s.value)location.href=s.value+'#filtros';});});
+  var b=f.querySelector('[data-mapa-busca]');if(!b)return;
+  var tira=function(t){return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();};
+  var nada=document.querySelector('.dir-nada');
+  b.addEventListener('input',function(){
+    var v=tira(b.value.trim()),vis=0;
+    document.querySelectorAll('.dir-card,.dir-mini li').forEach(function(c){var ok=!v||tira(c.textContent).indexOf(v)>=0;c.hidden=!ok;if(ok)vis++;});
+    document.querySelectorAll('main.dir .dir-sec').forEach(function(s){var it=s.querySelectorAll('.dir-card,.dir-mini li');if(!it.length)return;var algum=false;it.forEach(function(c){if(!c.hidden)algum=true;});s.hidden=!!v&&!algum;});
+    document.querySelectorAll('main.dir .dir-sec').forEach(function(s){if(!s.querySelector('.dir-card,.dir-mini li'))s.hidden=!!v;});
+    var n=document.querySelector('main.dir .dir-nota');if(n)n.hidden=!!v;
+    if(nada)nada.hidden=!(v&&!vis);
+  });
 })();
 
 // ---------- Agenda (/agenda): some com o que já passou e filtra por estado, cidade, mulheres e fora do eixo ----------

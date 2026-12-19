@@ -58,6 +58,9 @@ def agenda_html():
     at = _dt.date.fromisoformat(d['atualizado'])
     return '\n'.join(out), opts, '%d de %s de %d' % (at.day, MESES[at.month-1], at.year), len(shows), evs
 AG = agenda_html() if (R/'agenda/shows.json').exists() else None
+# Mapa do Rock: mapa/casas.json vira as páginas de src/mapa (diretório por região, estado e cidade)
+import importlib.util as _iu
+_sp = _iu.spec_from_file_location('mapa_gerar', R/'mapa/gerar.py'); _mg = _iu.module_from_spec(_sp); _sp.loader.exec_module(_mg); print('mapa: %d páginas' % _mg.gerar())
 for f in (R/'src').rglob('*.html'):
     if 'partials' in f.parts: continue
     rel = f.relative_to(R/'src')
@@ -208,6 +211,7 @@ lt += ['', '## Páginas', '',
        '- [Início](%s/): destaques, posts recentes do Instagram, matérias e playlists' % SITE,
        '- [Matérias](%s/materias): todas as matérias publicadas' % SITE,
        '- [Posts](%s/posts): todos os posts publicados no Instagram' % SITE,
+       '- [Mapa do Rock](%s/mapa): diretório das casas de rock underground do Brasil, por região, estado e cidade' % SITE,
        '- [Agenda](%s/agenda): próximos shows de punk, hardcore e rock underground no Brasil, por estado e cidade' % SITE, '',
        '## Links', '',
        '- [Instagram @underbrazil.com.br](https://www.instagram.com/underbrazil.com.br/)',

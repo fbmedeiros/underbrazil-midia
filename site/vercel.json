@@ -254,8 +254,8 @@
       "permanent": false
     },
     {
-      "source": "/mapa",
-      "destination": "/p/mapa-do-rock",
+      "source": "/p/mapa-do-rock",
+      "destination": "/mapa",
       "permanent": false
     },
     {
