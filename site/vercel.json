@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/saobento",
+      "destination": "/materias/racionais-punk-e-rap",
+      "permanent": false
+    },
+    {
       "source": "/polifonia",
       "destination": "/materias/polifonia",
       "permanent": false
