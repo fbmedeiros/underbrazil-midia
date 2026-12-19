@@ -76,7 +76,14 @@
    "regiao": "Nordeste",
    "cidade": "Recife",
    "local": "Recife · Av. Saturnino de Brito, 385, Cabanga",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-estelita.jpg",
+    "alt": "Ratos de Porão no palco do Estelita, com a pista cheia",
+    "w": "1400",
+    "h": "788",
+    "legenda": "Ratos de Porão no Estelita, 16/03/2024. Quadro do vídeo de Fabian Oliveira (YouTube)",
+    "pos": "55% 50%"
+   },
    "texto": [
     "Casa de festas e shows aberta em janeiro de 2014, para 380 pessoas. A agenda é variada (festas, pop, rock), mas recebe shows punk: em fevereiro de 2018, o Ratos de Porão (com o Matakabra) esgotou e ganhou sessão extra, e a banda voltou à casa em 16/03/2024. Fechou na pandemia e reabriu em dezembro de 2021."
    ],
@@ -168,7 +175,14 @@
    "regiao": "Nordeste",
    "cidade": "João Pessoa",
    "local": "João Pessoa · Praça São Frei Pedro Gonçalves, 8, Varadouro",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-vila-do-porto.jpg",
+    "alt": "Fachada da Vila do Porto, em João Pessoa",
+    "w": "1400",
+    "h": "467",
+    "legenda": "Fachada da Vila do Porto. Foto: divulgação / Shotgun",
+    "pos": "45% 50%"
+   },
    "texto": [
     "Casa de shows desde 2012 num prédio de 1922, tombado pelo IPHAN. Ratos de Porão, Dead Fish e Garotos Podres já tocaram ali. Sede do Pogo Fest 2025, com a volta do Noskill (hardcore feminino)."
    ],
@@ -255,7 +269,14 @@
    "regiao": "Nordeste",
    "cidade": "Fortaleza",
    "local": "Fortaleza · Rua Waldery Uchôa, 197, Benfica",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-covil-rockn-bar.jpg",
+    "alt": "Público no Covil Rock'n Bar, em Fortaleza",
+    "w": "1280",
+    "h": "1920",
+    "legenda": "Público no Covil. Foto: Aurélio Alves / O Povo",
+    "pos": "50% 30%"
+   },
    "texto": [
     "Aberto em 2017, se diz o bar mais underground da cidade. Noites Covil dos Punk, BatCovil e Feira Punk. Sócios: Marcelo Victor e Daniel Biffão."
    ],
@@ -402,7 +423,14 @@
    "regiao": "Nordeste",
    "cidade": "Natal",
    "local": "Natal · sede em Lagoa Nova (antes, 15 anos na Rua Chile, Ribeira)",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-dosol.jpg",
+    "alt": "Público num show do DoSol, em Natal",
+    "w": "1400",
+    "h": "933",
+    "legenda": "Público no DoSol. Crédito: desconhecido, via Agora RN",
+    "pos": "50% 40%"
+   },
    "texto": [
     "Criado por Ana Morena e Anderson Foca. Festival desde 2001, Patrimônio Cultural do RN desde 2025. Sede com shows, residências e o Portas Abertas."
    ],
@@ -467,7 +495,14 @@
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Quadra de São Caetano",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-hora-do-rock-quadras-bar.jpg",
+    "alt": "Divinora, cofundadora do Hora do Rock",
+    "w": "1050",
+    "h": "700",
+    "legenda": "Divinora, cofundadora do Hora do Rock. Foto: divulgação",
+    "pos": "50% 30%"
+   },
    "texto": [
     "Coletivo das bandas Divinora, The Zero e Vernal na periferia de Salvador. Entrada: pague quanto puder."
    ],
@@ -555,7 +590,14 @@
    "regiao": "Nordeste",
    "cidade": "Maceió",
    "local": "Maceió · Rua Soldado José Guilherme da Silva, 142, Poço",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-popfuzz-pub.jpg",
+    "alt": "Show no Popfuzz Pub, em Maceió",
+    "w": "1400",
+    "h": "1071",
+    "legenda": "Popfuzz Pub, Maceió. Foto: @maivi.simulator",
+    "pos": "50% 40%"
+   },
    "texto": [
     "Pub intimista no Poço, onde o público fica colado no palco. Recebe punk, crust, rock alternativo e jazz: Ação Direta, Pústula (crust alagoano) e, em 05/12/2026, a festa gratuita de 35 anos do Misantropia, com Sentença de Morte e C.O.V.A. Também faz festas como a HallowQueer, voltada ao público LGBTQIAPN+. Foi a casa mais citada de Alagoas nos comentários da parte 1."
    ],
@@ -722,7 +764,14 @@
    "regiao": "Sul",
    "cidade": "Florianópolis",
    "local": "Florianópolis · Rua Padre Roma, 174, Centro",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-desgosto.jpg",
+    "alt": "Show do Walfredo em Busca da Simbiose no Desgosto",
+    "w": "1080",
+    "h": "1350",
+    "legenda": "Walfredo em Busca da Simbiose no Desgosto (12/12/2026). Foto: Masiero Santos",
+    "pos": "50% 30%"
+   },
    "texto": [
     "A bio avisa: \"Nós já sabíamos que ia dar errado.\" Agenda variada (festas, k-pop, funk), mas com hardcore e peso: em 1º de maio de 2026 recebeu a Mantra Tour de Eskröta e MC Taya. Também passaram por lá, segundo agendas de 2026, Facada, Guro e Söödiö."
    ],
@@ -742,7 +791,14 @@
    "regiao": "Sul",
    "cidade": "Joinville",
    "local": "Joinville · Rua João Ebert, 174, Comasa",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-hangar-7.jpg",
+    "alt": "Casa cheia no Hangar 7, em Joinville",
+    "w": "1400",
+    "h": "1050",
+    "legenda": "Casa cheia no Hangar 7 (dez/2026). Foto: divulgação Brianstorm",
+    "pos": "50% 50%"
+   },
    "texto": [
     "\"11 anos de Resistência Underground\", diz a bio, numa cidade que já perdeu pelo menos 15 casas de rock (OCP News, 2018) e viu a Casa Raul fechar em 2024 por falta de público. Em 7 de novembro de 2026, o Scumfest celebrou os 9 anos dos Scumbags com Algo Errado, End of Pipe, Solid Grind e Bubônica, banda punk de Joinville formada só por mulheres. Foi também no Hangar 7 a estreia do trio feminino Cacofonia."
    ],
@@ -762,7 +818,14 @@
    "regiao": "Sul",
    "cidade": "Criciúma",
    "local": "Criciúma · Rua Seis de Janeiro, 111, Centro",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-meteoro.jpg",
+    "alt": "Betrayer no palco do Meteoro, em Criciúma",
+    "w": "1066",
+    "h": "1066",
+    "legenda": "Betrayer no palco do Meteoro (dez/2026). Foto: Camila Rosso",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Estúdio de ensaio, pub e palco no Sul do estado. Em 20 de novembro de 2026 recebeu Abraskadabra (Curitiba) e Faintest Idea (Inglaterra), turnê de ska punk."
    ],
@@ -782,7 +845,14 @@
    "regiao": "Sul",
    "cidade": "Blumenau",
    "local": "Blumenau · Rua São Paulo, 2083, Itoupava Seca",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-ahoy.jpg",
+    "alt": "Dirty Grills tocando no Ahoy!, em Blumenau",
+    "w": "1400",
+    "h": "1400",
+    "legenda": "Dirty Grills no Schimiafest, no Ahoy! (nov/2026). Foto: PHL Photo",
+    "pos": "50% 40%"
+   },
    "texto": [
     "De 13 a 15 de novembro de 2026 sediou o Schimiafest, três dias de festa pelos 20 anos do Grupo Barba Ruiva, com bandas de Blumenau, Joinville, Florianópolis, Indaial, Rio do Sul, Brusque e Porto União, entre elas Scumbags, Sorosoro, Budang e Dirty Grills. Em 2 de agosto de 2025, juntou Black Pantera, Eskröta e Surra numa noite só, com Cacofonia e Motim abrindo."
    ],
