@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/capista",
+      "destination": "/materias/designers-da-cena",
+      "permanent": false
+    },
+    {
       "source": "/saobento",
       "destination": "/materias/racionais-punk-e-rap",
       "permanent": false
