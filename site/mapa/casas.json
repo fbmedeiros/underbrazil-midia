@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "ufs_regiao": {
   "AC": "Norte",
   "AP": "Norte",
@@ -46,7 +46,7 @@
    ]
   },
   "Sul": {
-   "nota": "Última atualização: 18 de dezembro de 2026. O Sul começa por Santa Catarina. As 5 principais: Célula, que pegou fogo em junho e voltou a ter show, Desgosto (Florianópolis), Hangar 7 (Joinville), Meteoro (Criciúma) e Ahoy! (Blumenau). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau).",
+   "nota": "Última atualização: 19 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: São Patrício (Caxias do Sul), Bar Ocidente e Caos (Porto Alegre), Galpão Satolep (Pelotas) e Gárgula (Santa Maria). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz.",
    "botoes": [
     {
      "txt": "Ver Santa Catarina no Instagram",
@@ -54,15 +54,16 @@
      "escuro": true
     }
    ]
+  },
+  "Sudeste": {
+   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e Experience Music (Lapa). Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "botoes": []
   }
  },
  "destaques": [
-  "darkside-studio",
-  "backstage",
-  "rex-jazz-bar",
-  "caravela-cultural",
-  "freedom-discos",
-  "bueiro-do-rock"
+  "garage-grindhouse",
+  "heavy-beer-bar",
+  "calabouco"
  ],
  "fila_nota": "Casas citadas nos comentários que ainda estamos checando (se estão ativas e se recebem rock autoral, punk, hardcore ou metal). Quando confirmadas, entram no mapa.",
  "fila_fim": "Casas que fecharam e foram lembradas (Galpão 14, Armazém 14, Burburinho, Apolo 17, Bomber Rock Bar, Buck Porão, Idearium, Quilombo Cecília, Mahalo, Fábrica 86, Acervo Imaginário, Teatro Cilaio Ribeiro, Recanto Universitário) estão sendo apuradas para a parte 3.",
@@ -1607,6 +1608,588 @@
     "handle": "@centroculturaldocentro",
     "url": "https://www.instagram.com/centroculturaldocentro/"
    },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "sao-patricio",
+   "nome": "São Patrício Bar",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Caxias do Sul",
+   "local": "Caxias do Sul · Rua Tronca, 2803, Rio Branco",
+   "foto": {
+    "src": "/assets/img/mapa-sao-patricio.jpg",
+    "alt": "Banda e público na festa do São Patrício Bar",
+    "w": "1400",
+    "h": "933",
+    "legenda": "Festa do São Patrício Bar com cinco bandas (2023). Foto: divulgação / Pioneiro",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Abriu em 23 de agosto de 2007 como pub irlandês, de Nassib Turelly. Um ano depois ganhou música ao vivo, trocou a MPB pelo rock e virou a casa dos músicos de Caxias, com foco nas bandas locais e entrada gratuita. Já passou de 2.500 shows. Em outubro de 2026, fez o Rock Gol no Estádio Municipal: times formados por bandas da cidade, shows, feirinha de rock e arrecadação de alimentos para famílias em vulnerabilidade."
+   ],
+   "instagram": {
+    "handle": "@saopatricio_bar",
+    "url": "https://www.instagram.com/saopatricio_bar/"
+   },
+   "extra": [],
+   "fonte": "Rádio Putzgrila (2022); Rádio Caxias (05/07/2025 e 07/10/2026)"
+  },
+  {
+   "id": "ocidente",
+   "nome": "Bar Ocidente",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Av. Osvaldo Aranha com Rua João Telles, Bom Fim",
+   "foto": {
+    "src": "/assets/img/mapa-ocidente.jpg",
+    "alt": "Fila na frente do casarão amarelo do Bar Ocidente, à noite",
+    "w": "800",
+    "h": "533",
+    "legenda": "Fila na festa Goodbye Lenin, na esquina do Ocidente. Foto: Enrique Salgado / divulgação",
+    "pos": "50% 60%"
+   },
+   "texto": [
+    "Abriu em 3 de dezembro de 1980, numa segunda-feira, num casarão com mais de 150 anos no Bom Fim, criado por um grupo de amigos do teatro. Fiapo Barth está à frente desde o início. O palco foi montado para esquetes teatrais, mas o rock tomou conta: \"sempre que as bandas vinham para Porto Alegre, alguém trazia aqui\", disse ele ao Jornal do Comércio. Hoje tem almoço vegetariano, shows, festas e o Sarau Elétrico, que existe desde 1999."
+   ],
+   "instagram": {
+    "handle": "@ocidente",
+    "url": "https://www.instagram.com/ocidente/"
+   },
+   "extra": [],
+   "fonte": "Jornal do Comércio (25/03/2020; 20/10/2022)"
+  },
+  {
+   "id": "caos-bar",
+   "nome": "Caos Bar",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Rua João Alfredo, 701, Cidade Baixa",
+   "foto": {
+    "src": "/assets/img/mapa-caos-bar.jpg",
+    "alt": "Fachada grafitada do Caos Bar com público na calçada",
+    "w": "1400",
+    "h": "933",
+    "legenda": "A porta do Caos, na João Alfredo. Foto: Giovani Baltezan / Beta Redação",
+    "pos": "40% 50%"
+   },
+   "texto": [
+    "Bar de bandas autorais, a maioria da região metropolitana, com mais de 30 shows por mês. Quase 200 bandas tocaram lá no primeiro ano. Em maio de 2024, a enchente atingiu o bar e deu prejuízo de cerca de R$ 30 mil. As bandas tocaram de graça por semanas e a arrecadação recuperou R$ 20 mil. Recebe o Festival Rocha Dura, de rock latino-americano, e punk e hardcore: \"No centro, só existe o Caos\", resumiu o músico Gustavo Mec à Beta Redação."
+   ],
+   "instagram": {
+    "handle": "@caospoa",
+    "url": "https://www.instagram.com/caospoa/"
+   },
+   "extra": [],
+   "fonte": "Sul21 (31/12/2024; 13/02/2025); Beta Redação (31/05/2025)"
+  },
+  {
+   "id": "galpao-satolep",
+   "nome": "Galpão Satolep",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Pelotas",
+   "local": "Pelotas · Rua José do Patrocínio, 8, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-galpao-satolep.jpg",
+    "alt": "Público na pista do Galpão Satolep sob luzes",
+    "w": "1170",
+    "h": "716",
+    "legenda": "Pista do Galpão Satolep. Foto: divulgação / A Hora do Sul",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Criado em 2005 pelos sócios Mano Val Robe e Rafael Coelho, trocou de sede em 2024 e seguiu. A agenda mistura festas e shows, com punk e metal: os Ratos de Porão já tocaram lá, e em junho de 2026 recebeu o Black Pantera com a No Rest. Muitos eventos arrecadam dinheiro para causas sociais da cidade."
+   ],
+   "instagram": {
+    "handle": "@galpao_satolep",
+    "url": "https://www.instagram.com/galpao_satolep/"
+   },
+   "extra": [],
+   "fonte": "A Hora do Sul (14/09/2024); UFPel Reportagem em Curso (02/04/2025); Diário da Manhã (jun/2026)"
+  },
+  {
+   "id": "gargula",
+   "nome": "Gárgula",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Santa Maria",
+   "local": "Santa Maria · Rua Floriano Peixoto, 843, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-gargula.jpg",
+    "alt": "Ratos de Porão tocam no Gárgula com o público na frente do palco",
+    "w": "1200",
+    "h": "676",
+    "legenda": "Ratos de Porão no palco do Gárgula. Foto: reprodução / Google Maps",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Bar de metal com as paredes cobertas de cartazes de filmes de terror, pebolim e clima de fliperama. Organiza o Circuito Gárgula Underground e o festival Gárgula Open Air. Já recebeu os Ratos de Porão e, em junho de 2026, o Black Pantera com a No Rest. Em dezembro de 2025, a banda Finita comemorou 15 anos lá com um baile de máscaras."
+   ],
+   "instagram": {
+    "handle": "@gargulabar",
+    "url": "https://www.instagram.com/gargulabar/"
+   },
+   "extra": [],
+   "fonte": "meVOU; Diário da Manhã (jun/2026); Headbangers News (dez/2025); OSubsolo (12/12/2023)"
+  },
+  {
+   "id": "opiniao",
+   "nome": "Opinião",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Rua José do Patrocínio, 834, Cidade Baixa",
+   "foto": null,
+   "texto": [
+    "Quase quatro décadas como casa de shows de rock, também com teatro. Em 2024, os Ratos de Porão fizeram lá o show dos 40 anos da banda."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Catraca Livre (atualizado em 09/09/2026); Jornal do Comércio (ago/2024)"
+  },
+  {
+   "id": "gravador-pub",
+   "nome": "Gravador Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre",
+   "foto": null,
+   "texto": [
+    "Pub de música ao vivo. Em 2026, o baterista Júlio Sasquatt gravou lá, ao vivo, o primeiro disco dos Zodíacos."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Jornal do Comércio (ago/2026)"
+  },
+  {
+   "id": "signos-pub-rock",
+   "nome": "Signos Pub Rock",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Rua Joaquim Nabuco, 272",
+   "foto": null,
+   "texto": [
+    "Reduto underground com shows de bandas autorais."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Catraca Livre (atualizado em 09/09/2026)"
+  },
+  {
+   "id": "divina-comedia",
+   "nome": "Divina Comédia Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Rua da República, 649, Cidade Baixa",
+   "foto": null,
+   "texto": [
+    "Pub da Rua da República com shows e festas de rock."
+   ],
+   "instagram": {
+    "handle": "@divinacomediapoa",
+    "url": "https://www.instagram.com/divinacomediapoa/"
+   },
+   "extra": [],
+   "fonte": "Shotgun (agenda 2026)"
+  },
+  {
+   "id": "overdrive-pub",
+   "nome": "OverDrive Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · Rua Sarmento Leite, 1086, Cidade Baixa",
+   "foto": null,
+   "texto": [
+    "Abriu no fim de outubro de 2026, perto do Largo Zumbi dos Palmares, com palco no segundo andar e a ideia de impulsionar a cena do rock da cidade."
+   ],
+   "instagram": {
+    "handle": "@overdrive_pub",
+    "url": "https://www.instagram.com/overdrive_pub/"
+   },
+   "extra": [],
+   "fonte": "Jornal do Comércio (11/11/2026)"
+  },
+  {
+   "id": "rock-na-praca",
+   "nome": "Rock na Praça",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Esteio",
+   "local": "Esteio · Praça Coração de Maria, Centro",
+   "foto": null,
+   "texto": [
+    "Festival de rock de praça com mais de 20 anos. Em 2026, recebeu o Black Pantera e a No Rest, com entrada por pix colaborativo."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário da Manhã Pelotas (jun/2026)"
+  },
+  {
+   "id": "canto-de-conexao",
+   "nome": "Ocupação Canto de Conexão",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Pelotas",
+   "local": "Pelotas",
+   "foto": null,
+   "texto": [
+    "A Okupa: ocupação que recebe bandas de punk e metal e faz eventos com arrecadação para causas sociais."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "UFPel Reportagem em Curso (02/04/2025)"
+  },
+  {
+   "id": "brotherhood",
+   "nome": "Brotherhood Tattoo Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Canoas",
+   "local": "Canoas",
+   "foto": null,
+   "texto": [
+    "Pub e estúdio de tatuagem que recebe shows, como o Rocktobeer Fest com tributo ao Black Sabbath."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Accrue (agenda)"
+  },
+  {
+   "id": "agulha",
+   "nome": "Agulha",
+   "tag": "",
+   "status": "fechou",
+   "uf": "RS",
+   "regiao": "Sul",
+   "cidade": "Porto Alegre",
+   "local": "Porto Alegre · 4º Distrito · até 2024",
+   "foto": null,
+   "texto": [
+    "Fechou depois da enchente de maio de 2024. Os donos abriram em 2025 a Rádio Agulha, bar de MPB."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Imprensa de Porto Alegre (2025)"
+  },
+  {
+   "id": "garage-grindhouse",
+   "nome": "Garage Grindhouse",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 154, Praça da Bandeira",
+   "foto": {
+    "src": "/assets/img/mapa-garage-grindhouse.jpg",
+    "alt": "Fachada do Garage Grindhouse à noite, com luz verde",
+    "w": "1140",
+    "h": "680",
+    "legenda": "A porta do Garage, na Rua Ceará, 154. Foto: Garage Grindhouse / divulgação",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "De 1991 a 2007, o Garage foi o porão do rock carioca: Planet Hemp, Los Hermanos e Zumbi do Mato começaram ali, e o palco recebeu Exodus, DRI, Buzzcocks e Agnostic Front. A casa fechou e voltou em outubro de 2023 como Garage Grindhouse, com financiamento coletivo dos fãs. No aviso da casa: não toleramos racistas, fascistas, homofóbicos e machistas."
+   ],
+   "instagram": {
+    "handle": "@garagegrindhouserj",
+    "url": "https://www.instagram.com/garagegrindhouserj/"
+   },
+   "extra": [],
+   "fonte": "Portal C3 (out/2023); Diário do Rio; artigo Intercom 2025"
+  },
+  {
+   "id": "heavy-beer-bar",
+   "nome": "Heavy Beer Bar",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 104, Praça da Bandeira",
+   "foto": {
+    "src": "/assets/img/mapa-heavy-beer-bar.jpg",
+    "alt": "Balcão vermelho do Heavy Duty com motociclistas",
+    "w": "1086",
+    "h": "652",
+    "legenda": "O balcão no tempo do Heavy Duty. Foto: cena do documentário de Santiago Miqueli / O Globo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "No endereço do antigo Heavy Duty, o bar de Zeca Urubu famoso pelo \"pior atendimento do mundo\". Hoje, sob o comando de Markus Roza, recebe nomes como Black Pantera, Tim \"Ripper\" Owens, Gangrena Gasosa e Cólera. Foi Markus quem criou o Dia do Rock na Rua Ceará: em 2025, 12 palcos e mais de 100 bandas, de graça."
+   ],
+   "instagram": {
+    "handle": "@heavybeerbar",
+    "url": "https://www.instagram.com/heavybeerbar/"
+   },
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025); Diário do Rio (Heavy Duty)"
+  },
+  {
+   "id": "audio-rebel",
+   "nome": "Audio Rebel",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Botafogo",
+   "foto": {
+    "src": "/assets/img/mapa-audio-rebel.jpg",
+    "alt": "Público em silhueta diante do palco da Audio Rebel",
+    "w": "1086",
+    "h": "652",
+    "legenda": "Show na Audio Rebel, em Botafogo. Foto: Pedro Kirilos / Agência O Globo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Estúdio e palco desde 2005, criado por Pedro Azevedo e Daniel Lages, para cerca de 90 pessoas. É a casa do coletivo Quintavant, de música experimental. Ian MacKaye e Joe Lally, do Fugazi, já tocaram lá."
+   ],
+   "instagram": {
+    "handle": "@audiorebel",
+    "url": "https://www.instagram.com/audiorebel/"
+   },
+   "extra": [],
+   "fonte": "O Globo"
+  },
+  {
+   "id": "calabouco",
+   "nome": "Calabouço Rock Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Felipe Camarão, 130, Vila Isabel",
+   "foto": {
+    "src": "/assets/img/mapa-calabouco.jpg",
+    "alt": "Público no térreo do Calabouço, com mezanino ao fundo",
+    "w": "1024",
+    "h": "683",
+    "legenda": "Os dois andares do Calabouço, em Vila Isabel. Foto: JLeo Fotos / Anda Pride",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans."
+   ],
+   "instagram": {
+    "handle": "@calaboucobar",
+    "url": "https://www.instagram.com/calaboucobar/"
+   },
+   "extra": [],
+   "fonte": "Anda Pride"
+  },
+  {
+   "id": "experience-music",
+   "nome": "Experience Music",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Riachuelo, 20, Lapa",
+   "foto": {
+    "src": "/assets/img/mapa-experience-music.jpg",
+    "alt": "Banda de metal no palco da Experience Music com luz vermelha",
+    "w": "1400",
+    "h": "824",
+    "legenda": "Benediction na Experience Music, em novembro. Foto: Cogumelo em Cena",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Centro cultural na Lapa que virou endereço do metal no Centro do Rio. Em 2026, recebeu Nargaroth (março) e Benediction (novembro), e a estreia do Ashen Metal Fest, em outubro."
+   ],
+   "instagram": {
+    "handle": "@experiencemusiclapa_",
+    "url": "https://www.instagram.com/experiencemusiclapa_/"
+   },
+   "extra": [],
+   "fonte": "Cogumelo em Cena (2026)"
+  },
+  {
+   "id": "duck-walk-pub",
+   "nome": "Duck Walk Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 73, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Um dos 12 palcos do Dia do Rock na Rua Ceará."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "kranio-mc",
+   "nome": "Kranio MC",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 76, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Motoclube que monta o palco dos motoclubes no Dia do Rock na Rua Ceará."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "pecado-mora-ao-lado",
+   "nome": "O Pecado Mora ao Lado",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Hilário Ribeiro, 196, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "No Dia do Rock de 2025, fez o palco Rock Girls, com Witch Sisters, Venuz, Fake Honey e Trash No Star."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "abutres-mc",
+   "nome": "Abutres MC",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Hilário Ribeiro, 137, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Motoclube que recebe o palco Rolé Garagista no Dia do Rock."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "deposito-do-iranildo",
+   "nome": "Depósito do Iranildo",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 243, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Recebe o palco da SAS Produções no Dia do Rock."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "espaco-retro",
+   "nome": "Espaço Retrô",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Duque de Caxias",
+   "local": "Duque de Caxias · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock e metal na Baixada."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "o-cla-pub",
+   "nome": "O Clã Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Nilópolis",
+   "local": "Nilópolis · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock em Nilópolis, na Baixada."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "roxx-music-bar",
+   "nome": "Roxx Music Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "São Gonçalo",
+   "local": "São Gonçalo",
+   "foto": null,
+   "texto": [
+    "O rock do outro lado da baía."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "lord-pub",
+   "nome": "Lord Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Campos dos Goytacazes",
+   "local": "Campos dos Goytacazes · Norte Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock no Norte Fluminense."
+   ],
+   "instagram": null,
    "extra": [],
    "fonte": ""
   }
