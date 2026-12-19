@@ -564,7 +564,14 @@
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Rua do Meio, Rio Vermelho",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-discodelia.jpg",
+    "alt": "Banda tocando no meio do público no Discodelia",
+    "w": "770",
+    "h": "506",
+    "legenda": "Show no Discodelia Pub & Records, em Salvador. Foto: reprodução / El Cabong",
+    "pos": "50% 50%"
+   },
    "texto": [
     "Loja de vinil e pub com shows de quinta a domingo."
    ],
