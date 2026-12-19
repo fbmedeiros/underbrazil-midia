@@ -163,7 +163,6 @@ def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=Fa
 <!--TOPO-->
 <header class="dir-topo"><div class="wrap">
 %s
-<p class="dir-serie">Série · Mapa do Rock</p>
 <h1 class="titulo">%s</h1>
 <p class="dir-lede">%s</p>
 %s
@@ -179,7 +178,7 @@ def pagina(arq, titulo, desc, h1, sobre, lede, corpo, migs, filt, cs, noindex=Fa
 </body>
 </html>
 ''' % (e(titulo), e(desc), '\n<meta name="robots" content="noindex">' if noindex else '', e(titulo.split(' · UnderBrazil')[0]), e(desc), og, corpo_cls,
-       migalha(migs), e(h1), lede, (numeros(cs) if cs else '') + extra_topo, '', ATUAL, ('<div class="dir-barra"><div class="wrap">%s</div></div>' % filt) if filt else '', sobre, corpo, FECHA)
+       migalha(migs) if len(migs) > 1 else '<p class="dir-serie">Casas de rock pelo Brasil</p>', e(h1), lede, (numeros(cs) if cs else '') + extra_topo, '', ATUAL, ('<div class="dir-barra"><div class="wrap">%s</div></div>' % filt) if filt else '', sobre, corpo, FECHA)
     p = OUT/arq; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(h)
 
 def gerar():
