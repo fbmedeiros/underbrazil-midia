@@ -54,12 +54,16 @@
      "escuro": true
     }
    ]
+  },
+  "Sudeste": {
+   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e Experience Music (Lapa). Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "botoes": []
   }
  },
  "destaques": [
-  "sao-patricio",
-  "ocidente",
-  "caos-bar"
+  "garage-grindhouse",
+  "heavy-beer-bar",
+  "calabouco"
  ],
  "fila_nota": "Casas citadas nos comentários que ainda estamos checando (se estão ativas e se recebem rock autoral, punk, hardcore ou metal). Quando confirmadas, entram no mapa.",
  "fila_fim": "Casas que fecharam e foram lembradas (Galpão 14, Armazém 14, Burburinho, Apolo 17, Bomber Rock Bar, Buck Porão, Idearium, Quilombo Cecília, Mahalo, Fábrica 86, Acervo Imaginário, Teatro Cilaio Ribeiro, Recanto Universitário) estão sendo apuradas para a parte 3.",
@@ -1902,21 +1906,292 @@
    "fonte": "Imprensa de Porto Alegre (2025)"
   },
   {
-   "id": "garagem-hermetica",
-   "nome": "Garagem Hermética",
+   "id": "garage-grindhouse",
+   "nome": "Garage Grindhouse",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 154, Praça da Bandeira",
+   "foto": {
+    "src": "/assets/img/mapa-garage-grindhouse.jpg",
+    "alt": "Fachada do Garage Grindhouse à noite, com luz verde",
+    "w": "1140",
+    "h": "680",
+    "legenda": "A porta do Garage, na Rua Ceará, 154. Foto: Garage Grindhouse / divulgação",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "De 1991 a 2007, o Garage foi o porão do rock carioca: Planet Hemp, Los Hermanos e Zumbi do Mato começaram ali, e o palco recebeu Exodus, DRI, Buzzcocks e Agnostic Front. A casa fechou e voltou em outubro de 2023 como Garage Grindhouse, com financiamento coletivo dos fãs. No aviso da casa: não toleramos racistas, fascistas, homofóbicos e machistas."
+   ],
+   "instagram": {
+    "handle": "@garagegrindhouserj",
+    "url": "https://www.instagram.com/garagegrindhouserj/"
+   },
+   "extra": [],
+   "fonte": "Portal C3 (out/2023); Diário do Rio; artigo Intercom 2025"
+  },
+  {
+   "id": "heavy-beer-bar",
+   "nome": "Heavy Beer Bar",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 104, Praça da Bandeira",
+   "foto": {
+    "src": "/assets/img/mapa-heavy-beer-bar.jpg",
+    "alt": "Balcão vermelho do Heavy Duty com motociclistas",
+    "w": "1086",
+    "h": "652",
+    "legenda": "O balcão no tempo do Heavy Duty. Foto: cena do documentário de Santiago Miqueli / O Globo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "No endereço do antigo Heavy Duty, o bar de Zeca Urubu famoso pelo \"pior atendimento do mundo\". Hoje, sob o comando de Markus Roza, recebe nomes como Black Pantera, Tim \"Ripper\" Owens, Gangrena Gasosa e Cólera. Foi Markus quem criou o Dia do Rock na Rua Ceará: em 2025, 12 palcos e mais de 100 bandas, de graça."
+   ],
+   "instagram": {
+    "handle": "@heavybeerbar",
+    "url": "https://www.instagram.com/heavybeerbar/"
+   },
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025); Diário do Rio (Heavy Duty)"
+  },
+  {
+   "id": "audio-rebel",
+   "nome": "Audio Rebel",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Botafogo",
+   "foto": {
+    "src": "/assets/img/mapa-audio-rebel.jpg",
+    "alt": "Público em silhueta diante do palco da Audio Rebel",
+    "w": "1086",
+    "h": "652",
+    "legenda": "Show na Audio Rebel, em Botafogo. Foto: Pedro Kirilos / Agência O Globo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Estúdio e palco desde 2005, criado por Pedro Azevedo e Daniel Lages, para cerca de 90 pessoas. É a casa do coletivo Quintavant, de música experimental. Ian MacKaye e Joe Lally, do Fugazi, já tocaram lá."
+   ],
+   "instagram": {
+    "handle": "@audiorebel",
+    "url": "https://www.instagram.com/audiorebel/"
+   },
+   "extra": [],
+   "fonte": "O Globo"
+  },
+  {
+   "id": "calabouco",
+   "nome": "Calabouço Rock Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Felipe Camarão, 130, Vila Isabel",
+   "foto": {
+    "src": "/assets/img/mapa-calabouco.jpg",
+    "alt": "Público no térreo do Calabouço, com mezanino ao fundo",
+    "w": "1024",
+    "h": "683",
+    "legenda": "Os dois andares do Calabouço, em Vila Isabel. Foto: JLeo Fotos / Anda Pride",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans."
+   ],
+   "instagram": {
+    "handle": "@calaboucobar",
+    "url": "https://www.instagram.com/calaboucobar/"
+   },
+   "extra": [],
+   "fonte": "Anda Pride"
+  },
+  {
+   "id": "experience-music",
+   "nome": "Experience Music",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Riachuelo, 20, Lapa",
+   "foto": {
+    "src": "/assets/img/mapa-experience-music.jpg",
+    "alt": "Banda de metal no palco da Experience Music com luz vermelha",
+    "w": "1400",
+    "h": "824",
+    "legenda": "Benediction na Experience Music, em novembro. Foto: Cogumelo em Cena",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Centro cultural na Lapa que virou endereço do metal no Centro do Rio. Em 2026, recebeu Nargaroth (março) e Benediction (novembro), e a estreia do Ashen Metal Fest, em outubro."
+   ],
+   "instagram": {
+    "handle": "@experiencemusiclapa_",
+    "url": "https://www.instagram.com/experiencemusiclapa_/"
+   },
+   "extra": [],
+   "fonte": "Cogumelo em Cena (2026)"
+  },
+  {
+   "id": "duck-walk-pub",
+   "nome": "Duck Walk Pub",
    "tag": "",
-   "status": "fechou",
-   "uf": "RS",
-   "regiao": "Sul",
-   "cidade": "Porto Alegre",
-   "local": "Porto Alegre · até 2013",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 73, Praça da Bandeira",
    "foto": null,
    "texto": [
-    "Casa histórica do rock independente de Porto Alegre, fechada em 2013."
+    "Um dos 12 palcos do Dia do Rock na Rua Ceará."
    ],
    "instagram": null,
    "extra": [],
-   "fonte": "Imprensa de Porto Alegre"
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "kranio-mc",
+   "nome": "Kranio MC",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 76, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Motoclube que monta o palco dos motoclubes no Dia do Rock na Rua Ceará."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "pecado-mora-ao-lado",
+   "nome": "O Pecado Mora ao Lado",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Hilário Ribeiro, 196, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "No Dia do Rock de 2025, fez o palco Rock Girls, com Witch Sisters, Venuz, Fake Honey e Trash No Star."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "abutres-mc",
+   "nome": "Abutres MC",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Hilário Ribeiro, 137, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Motoclube que recebe o palco Rolé Garagista no Dia do Rock."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "deposito-do-iranildo",
+   "nome": "Depósito do Iranildo",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua Ceará, 243, Praça da Bandeira",
+   "foto": null,
+   "texto": [
+    "Recebe o palco da SAS Produções no Dia do Rock."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Rio (03/07/2025)"
+  },
+  {
+   "id": "espaco-retro",
+   "nome": "Espaço Retrô",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Duque de Caxias",
+   "local": "Duque de Caxias · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock e metal na Baixada."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "o-cla-pub",
+   "nome": "O Clã Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Nilópolis",
+   "local": "Nilópolis · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock em Nilópolis, na Baixada."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "roxx-music-bar",
+   "nome": "Roxx Music Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "São Gonçalo",
+   "local": "São Gonçalo",
+   "foto": null,
+   "texto": [
+    "O rock do outro lado da baía."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "lord-pub",
+   "nome": "Lord Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Campos dos Goytacazes",
+   "local": "Campos dos Goytacazes · Norte Fluminense",
+   "foto": null,
+   "texto": [
+    "Rock no Norte Fluminense."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
   }
  ]
 }
