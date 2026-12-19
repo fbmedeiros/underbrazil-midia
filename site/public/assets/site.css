@@ -1106,3 +1106,11 @@ a.dir-card:hover .dir-foto img{transform:scale(1.04)}
 /* Espaço entre linhas de cards: base 80px (Felipe, 19/12); 56px no celular */
 .dir-grade,.dir-dest,.pg-agenda .ag-lista,.materias.lista-materias,.posts.feed-todos{row-gap:80px}
 @media (max-width:700px){.dir-grade,.dir-dest,.pg-agenda .ag-lista,.materias.lista-materias,.posts.feed-todos{row-gap:56px}}
+/* Espaço entre seções do Mapa/Agenda dobrado (Felipe, 19/12): 144px; 112px no celular */
+.dir-sec{margin-top:144px}
+@media (max-width:820px){.dir-sec{margin-top:112px}}
+/* Pílulas lado a lado com 8px entre elas; local/cidade vai para a direita (Felipe, 19/12) */
+.rc-top{justify-content:flex-start;column-gap:8px;row-gap:8px}
+.rc-top>.rc-pill+.rc-pill{margin-left:0}
+.rc-top>.rc-pill{margin-right:0}
+.rc-top>.rc-meta{margin-left:auto;padding-left:4px}
