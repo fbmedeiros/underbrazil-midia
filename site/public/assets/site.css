@@ -1119,3 +1119,24 @@ a.dir-card:hover .dir-foto img{transform:scale(1.04)}
   .menu-btn{width:40px;height:40px;padding:0;border-radius:50%;background:var(--preto);color:var(--creme);align-items:center;margin-left:2px}
   .menu-btn span{width:18px}
 }
+/* Celular: botão "Filtrar" fixo + filtros em painel de baixo (Mapa e Agenda, 19/12) */
+.filtro-fab,.filtro-fundo,.filtro-cab,.filtro-ok{display:none}
+@media (max-width:820px){
+  .filtro-fab{display:inline-flex;align-items:center;gap:8px;position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));z-index:55;transform:translate(-50%,24px);opacity:0;pointer-events:none;background:var(--preto);color:var(--creme);border:0;border-radius:99px;padding:14px 22px;font:700 15px/1 Inter;box-shadow:0 10px 28px rgba(12,12,12,.28);transition:opacity .25s,transform .3s var(--ease)}
+  html.filtro-fab-on .filtro-fab{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  html.filtro-aberto .filtro-fab{opacity:0;pointer-events:none}
+  html.filtro-aberto .dir-barra{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;max-height:85vh;overflow:auto;border-radius:22px 22px 0 0;box-shadow:0 -12px 40px rgba(12,12,12,.22);padding-bottom:env(safe-area-inset-bottom)}
+  html.filtro-aberto .filtro-fundo{display:block;position:fixed;inset:0;z-index:65;background:rgba(12,12,12,.45)}
+  html.filtro-aberto .filtro-cab{display:flex;align-items:center;justify-content:space-between;padding-top:20px}
+  .filtro-cab b{font:800 20px/1 Inter}
+  .filtro-x{background:none;border:0;font:400 32px/1 Inter;color:var(--preto);padding:0 4px;cursor:pointer}
+  html.filtro-aberto .filtro-ok{display:block;width:100%;margin:0 0 24px;background:var(--preto);color:var(--creme);border:0;border-radius:99px;padding:16px;font:700 15px/1 Inter;cursor:pointer}
+  html.filtro-aberto .dir-filtros{padding-top:16px}
+  .filtro-ph{height:0}
+}
+/* Botão do menu sem fundo, separado das redes por uma linha fina (Felipe, 19/12) */
+@media (max-width:820px){
+  .menu-btn{background:none;color:var(--preto);width:30px;height:30px;border-radius:0;margin-left:6px;position:relative}
+  .menu-btn::before{content:"";position:absolute;left:-13px;top:3px;bottom:3px;width:1px;background:#E2DED6}
+  .menu-btn span{width:22px}
+}
