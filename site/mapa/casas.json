@@ -56,7 +56,7 @@
    ]
   },
   "Sudeste": {
-   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e Experience Music (Lapa). Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
    "botoes": []
   }
  },
@@ -1916,10 +1916,10 @@
    "local": "Rio de Janeiro · Rua Ceará, 154, Praça da Bandeira",
    "foto": {
     "src": "/assets/img/mapa-garage-grindhouse.jpg",
-    "alt": "Fachada do Garage Grindhouse à noite, com luz verde",
+    "alt": "Portão do Garage Grindhouse com grafite e arame farpado",
     "w": "1140",
     "h": "680",
-    "legenda": "A porta do Garage, na Rua Ceará, 154. Foto: Garage Grindhouse / divulgação",
+    "legenda": "A entrada do Garage, na Rua Ceará, 154. Foto: Garage Grindhouse / divulgação",
     "pos": "50% 50%"
    },
    "texto": [
@@ -1943,10 +1943,10 @@
    "local": "Rio de Janeiro · Rua Ceará, 104, Praça da Bandeira",
    "foto": {
     "src": "/assets/img/mapa-heavy-beer-bar.jpg",
-    "alt": "Balcão vermelho do Heavy Duty com motociclistas",
-    "w": "1086",
-    "h": "652",
-    "legenda": "O balcão no tempo do Heavy Duty. Foto: cena do documentário de Santiago Miqueli / O Globo",
+    "alt": "Motociclistas com coletes na calçada do Heavy Beer Bar à noite",
+    "w": "1400",
+    "h": "985",
+    "legenda": "Noite de motoclubes na porta do Heavy Beer. Foto: reprodução / Tá Sendo",
     "pos": "50% 50%"
    },
    "texto": [
@@ -2004,19 +2004,20 @@
     "pos": "50% 50%"
    },
    "texto": [
-    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans."
+    "Dois andares com mezanino no meio da boemia de Vila Isabel, com rock e metal, bandas autorais e tributo. O guia Anda Pride aponta o Calabouço como espaço LGBTQIA+ friendly e seguro para pessoas trans.",
+    "Em maio de 2026, o festival Pop Desastre juntou ali Meu Funeral, Melton Sello, Swave, Sudano e Venuz."
    ],
    "instagram": {
     "handle": "@calaboucobar",
     "url": "https://www.instagram.com/calaboucobar/"
    },
    "extra": [],
-   "fonte": "Anda Pride"
+   "fonte": "Anda Pride; flyer do Pop Desastre (30/05)"
   },
   {
    "id": "experience-music",
    "nome": "Experience Music",
-   "tag": "Top 5",
+   "tag": "",
    "status": "aberta",
    "uf": "RJ",
    "regiao": "Sudeste",
@@ -2192,6 +2193,173 @@
    "instagram": null,
    "extra": [],
    "fonte": ""
+  },
+  {
+   "id": "la-esquina",
+   "nome": "La Esquina",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Av. Mem de Sá, 61, Lapa",
+   "foto": {
+    "src": "/assets/img/mapa-la-esquina.jpg",
+    "alt": "Bar do La Esquina com lustre e prateleiras de bebidas",
+    "w": "1200",
+    "h": "628",
+    "legenda": "O salão do La Esquina, na Mem de Sá. Foto: reprodução / Tripadvisor",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Bar da Lapa que se apresenta como lugar para quem foge do padrão, aberto até as 5h. Recebe o Rockarioca Convida e, em 17 de janeiro de 2027, Autoramas, Meu Funeral e Dani Vallejo na mesma noite."
+   ],
+   "instagram": {
+    "handle": "@laesquinalapa",
+    "url": "https://www.instagram.com/laesquinalapa/"
+   },
+   "extra": [],
+   "fonte": "Agenda Rock RJ; Bandsintown (Meu Funeral, 17/01/2027)"
+  },
+  {
+   "id": "coordenadas-bar",
+   "nome": "Coordenadas Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Rua da Passagem, 19, Botafogo",
+   "foto": null,
+   "texto": [
+    "Bar com shows de quinta a sábado. Em 17 de dezembro de 2026, recebeu Melton Sello e Mórulla."
+   ],
+   "instagram": {
+    "handle": "@coordenadasbar",
+    "url": "https://www.instagram.com/coordenadasbar/"
+   },
+   "extra": [],
+   "fonte": "Bandsintown (Melton Sello, 17/12/2026)"
+  },
+  {
+   "id": "casa-33",
+   "nome": "Casa 33",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro",
+   "foto": null,
+   "texto": [
+    "Estúdio de ensaio e gravação, produtora e palco. O Melton Sello tocou lá com Little Room e Love So Deep em julho de 2025."
+   ],
+   "instagram": {
+    "handle": "@casa33.rio",
+    "url": "https://www.instagram.com/casa33.rio/"
+   },
+   "extra": [],
+   "fonte": "Sympla (11/07/2025)"
+  },
+  {
+   "id": "skull-beer-bar",
+   "nome": "Skull Beer Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Maricá",
+   "local": "Maricá",
+   "foto": null,
+   "texto": [
+    "Rock bar e cultura underground em Maricá. Em 23 de janeiro de 2027 recebe o Nexobum Festival, com Meu Funeral, Skore, Grito Urbano e A Última Sessão."
+   ],
+   "instagram": {
+    "handle": "@skullbeerbar",
+    "url": "https://www.instagram.com/skullbeerbar/"
+   },
+   "extra": [],
+   "fonte": "Flyer do Nexobum Festival; Bandsintown (Meu Funeral)"
+  },
+  {
+   "id": "vizinha-123",
+   "nome": "Vizinha 123",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Rio de Janeiro",
+   "local": "Rio de Janeiro · Botafogo",
+   "foto": null,
+   "texto": [
+    "Casa de shows em Botafogo. Foi ali que o Carbona e o Morcegula fizeram o show de lançamento de disco, em abril de 2025."
+   ],
+   "instagram": {
+    "handle": "@_vizinha123_",
+    "url": "https://www.instagram.com/_vizinha123_/"
+   },
+   "extra": [],
+   "fonte": "Flyer do show (abril de 2025)"
+  },
+  {
+   "id": "neu-niteroi",
+   "nome": "NEU!",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Niterói",
+   "local": "Niterói · Rua Dr. Carlos Halfeld, 230, 5º andar, Icaraí",
+   "foto": null,
+   "texto": [
+    "Palco do rock independente em Icaraí, com lista trans free na porta. Recebeu Malvina, Meu Funeral (banda de Niterói) e Margem Livre na mesma noite."
+   ],
+   "instagram": {
+    "handle": "@neu_niteroi",
+    "url": "https://www.instagram.com/neu_niteroi/"
+   },
+   "extra": [],
+   "fonte": "Flyer do show e perfil da casa"
+  },
+  {
+   "id": "taverna-do-troll",
+   "nome": "Taverna do Troll",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Belford Roxo",
+   "local": "Belford Roxo · Baixada Fluminense",
+   "foto": null,
+   "texto": [
+    "Bar da Baixada com agenda variada que abriu espaço para a Pink Punk Party, festa das Undergirls com Korja e Perereca do Brejo."
+   ],
+   "instagram": {
+    "handle": "@tavernadotroll",
+    "url": "https://www.instagram.com/tavernadotroll/"
+   },
+   "extra": [],
+   "fonte": "Flyer da Pink Punk Party (Undergirls)"
+  },
+  {
+   "id": "grua-retifica",
+   "nome": "GRUA Retífica Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "cidade": "Nova Friburgo",
+   "local": "Nova Friburgo · Duas Pedras",
+   "foto": null,
+   "texto": [
+    "Na serra, recebeu o Festival Imaginário, com Malvina, Korja e outras bandas independentes, em junho de 2026."
+   ],
+   "instagram": {
+    "handle": "@gruaretificabar",
+    "url": "https://www.instagram.com/gruaretificabar/"
+   },
+   "extra": [],
+   "fonte": "Flyer do Festival Imaginário (junho de 2026)"
   }
  ]
 }
