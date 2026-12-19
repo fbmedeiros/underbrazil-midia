@@ -39,6 +39,11 @@
       "permanent": false
     },
     {
+      "source": "/kaos",
+      "destination": "/materias/klitores-kaos",
+      "permanent": false
+    },
+    {
       "source": "/3d",
       "destination": "/materias/3d-pioneiras",
       "permanent": false
