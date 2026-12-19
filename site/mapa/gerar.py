@@ -74,7 +74,7 @@ def blocos_status(cs, nivel):
                    '<ul class="dir-mini">%s</ul></section>' % (plural(len(fe), 'casa', 'casas'), ''.join(mini(c, nivel) for c in fe)))
     if fi:
         out.append('<section class="dir-sec" id="fila"><div class="dir-sec-cab"><h2>Na fila: indicadas por vocês</h2><span>%s em apuração</span></div>'
-                   '<p class="dir-sec-nota">%s</p><ul class="dir-mini fila">%s</ul></section>' % (plural(len(fi), 'casa', 'casas'), D['fila_nota'], ''.join(mini(c, nivel) for c in fi)))
+                   '<p class="dir-sec-nota">%s</p><div class="dir-grade">%s</div></section>' % (plural(len(fi), 'casa', 'casas'), D['fila_nota'], ''.join(card(c, nivel) for c in fi)))
     return ''.join(out)
 
 def grupos(cs, chave, titulo, link, nivel):
