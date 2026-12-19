@@ -31,8 +31,13 @@ ORDEM_TAG = lambda c: (0, int(c['tag'].split()[-1])) if c['tag'].startswith('Top
 at = D['atualizado'].split('-'); ATUAL = '%d de %s de %s' % (int(at[2]), MESES[int(at[1]) - 1], at[0])
 
 # ---------- pedaços ----------
-def card(c, nivel):
-    tag = ('<span class="dir-tag%s">%s</span>' % (' top' if c['tag'].startswith('Top') else '', e(c['tag']))) if c['tag'] else ''
+def iniciais(nome):
+    ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
+    return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+
+def card(c, nivel):  # card no visual da Rede UnderBrazil (19/12)
+    pill = c['tag'] or 'Casa aberta'
+    tag = '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', e(pill))
     foto = ''
     if c.get('foto'):
         f = c['foto']
@@ -40,15 +45,23 @@ def card(c, nivel):
                 '<figcaption>%s</figcaption></figure>' % (f['src'], e(f['alt']), (' width="%s" height="%s"' % (f['w'], f['h'])) if f.get('w') else '', f['legenda']))
     onde = c['local'].split(' · ', 1)
     end = e(onde[1]) if len(onde) > 1 else ''
-    cid = '<a href="%s">%s</a>' % (url_cid(c['uf'], c['cidade']), e(c['cidade']))
-    if nivel != 'cidade' and nivel != 'estado': cid += ' · <a href="%s">%s</a>' % (url_uf(c['uf']), c['uf'])
+    meta = '<a href="%s">%s, %s</a>' % (url_cid(c['uf'], c['cidade']), e(c['cidade']), c['uf'])
     texto = ''.join('<p>%s</p>' % t for t in c['texto'])
     extra = ''.join('<p class="dir-extra">%s</p>' % x for x in c['extra'])
-    ig = ('<a class="dir-ig" href="%s" target="_blank" rel="noopener">%s</a>' % (e(c['instagram']['url']), e(c['instagram']['handle']))) if c.get('instagram') else ''
+    if c.get('instagram'):
+        quem, sub, link, alvo = e(c['instagram']['handle']), 'Instagram · %s, %s' % (e(c['cidade']), c['uf']), e(c['instagram']['url']), ' target="_blank" rel="noopener"'
+        rot = 'Abrir o Instagram de ' + e(c['nome'])
+    else:
+        quem, sub, link, alvo = e(c['nome']), 'Mais casas em %s' % e(c['cidade']), url_cid(c['uf'], c['cidade']), ''
+        rot = 'Ver mais casas em ' + e(c['cidade'])
+    pe = ('<a class="rc-pe" href="%s"%s aria-label="%s"><span class="rc-av" aria-hidden="true">%s</span>'
+          '<span class="rc-quem"><b>%s</b><small>%s</small></span><span class="rc-seta" aria-hidden="true">→</span></a>'
+          % (link, alvo, rot, e(iniciais(c['nome'])), quem, sub))
     fonte = ('<p class="dir-fonte">Fonte: %s</p>' % c['fonte']) if c.get('fonte') else ''
-    return ('<article class="dir-card%s" id="casa-%s">%s<div class="dir-corpo"><div class="dir-cab"><h3>%s</h3>%s</div>'
-            '<p class="dir-onde"><span class="dir-pin" aria-hidden="true"></span>%s%s</p>%s%s<div class="dir-pe">%s%s</div></div></article>'
-            % (' com-foto' if foto else '', c['id'], foto, e(c['nome']), tag, cid, (' · ' + end) if end else '', texto, extra, ig, fonte))
+    return ('<article class="dir-card%s" id="casa-%s">%s<div class="dir-corpo"><div class="rc-top">%s<span class="rc-meta">%s</span></div>'
+            '<h3 class="rc-tit">%s</h3>%s%s%s%s%s</div></article>'
+            % (' com-foto' if foto else '', c['id'], foto, tag, meta, e(c['nome']),
+               ('<p class="rc-sub">%s</p>' % end) if end else '', texto, extra, pe, fonte))
 
 def mini(c, nivel):  # fecharam / na fila: linha compacta
     onde = c['local']

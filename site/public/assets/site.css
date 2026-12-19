@@ -973,3 +973,57 @@ html.selo-peel .selo:hover{transform:rotate(-4deg)}
 .ag-foto img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%}
 .ag-foto figcaption{position:absolute;right:0;bottom:0;background:rgba(12,12,12,.72);color:#e7e1d6;font:400 11.5px/1.3 Inter;padding:6px 10px;max-width:90%}
 @media (max-width:520px){.ag-foto{margin:-20px -20px 4px}}
+/* ---------- Visual da Rede UnderBrazil para Mapa do Rock e Agenda (19/12) ---------- */
+.rc-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rc-top>.rc-pill+.rc-pill{margin-left:-4px}
+.rc-top{row-gap:8px}
+.rc-pill{display:inline-flex;align-items:center;font:700 11px/1 Inter;text-transform:uppercase;letter-spacing:.07em;padding:7px 11px 6px;border-radius:99px;background:#EEECE8;color:#4a4740;margin-right:6px}
+.rc-pill.top{background:#FBEFC4;color:#5c4a10}
+.rc-pill.preto{background:var(--preto);color:var(--creme)}
+.rc-meta{margin-left:auto;font:500 13px Inter;color:var(--cinza);white-space:nowrap}
+.rc-meta a{color:inherit;text-decoration:none}.rc-meta a:hover{color:var(--preto);text-decoration:underline}
+.rc-tit{font-family:Hubot,Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.6vw,36px);line-height:1;letter-spacing:.01em;margin-top:6px;text-wrap:balance}
+.rc-sub,.rc-data{font:600 16px/1.4 Inter;color:var(--preto)}
+.rc-pe{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;border-top:1px solid var(--linha);padding-top:18px;margin-top:8px;text-decoration:none;color:var(--preto)}
+.rc-av{width:44px;height:44px;border-radius:50%;background:var(--preto);color:var(--amarelo);display:grid;place-items:center;font:800 15px Inter;letter-spacing:.02em}
+.rc-quem{display:grid;gap:3px;min-width:0}
+.rc-quem b{font:700 15px/1.25 Inter;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc-quem small{font:400 13px/1.35 Inter;color:var(--cinza);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc-seta{font:400 22px/1 Inter;color:var(--preto);transition:transform .2s}
+.rc-pe:hover .rc-seta{transform:translateX(4px)}
+.rc-pe:hover b{text-decoration:underline;text-underline-offset:3px}
+/* Mapa: cards brancos arredondados, 3 colunas */
+.pg-mapa main.dir{background:transparent}
+.dir-grade{columns:3 300px;column-gap:24px}.dir-grade>.dir-card{margin-bottom:24px}
+.dir-card{border:1px solid var(--linha);border-radius:24px;overflow:hidden;background:var(--branco);transition:box-shadow .2s,transform .2s}
+.dir-card:hover{box-shadow:0 10px 30px rgba(12,12,12,.08)}
+.dir-card:target{outline:3px solid var(--amarelo);outline-offset:2px}
+.dir-corpo{padding:26px 26px 24px;gap:12px}
+.dir-corpo>p:not([class]){font:400 15px/1.6 Inter;color:#2b2925}
+.dir-foto figcaption{padding:10px 26px 0}
+.dir-fonte{margin-top:2px}
+.dir-tile{border:1px solid var(--linha);border-radius:20px;padding:22px 22px}
+.dir-tile:hover{background:#FBEFC4;border-color:#efd98a}
+.dir-tile.vazio{border:1px dashed #cfcac2}
+.dir-dest figure{border-radius:20px}
+.dir-mini li{border:1px solid var(--linha);border-radius:20px;padding:22px 24px;background:var(--branco)}
+.dir-mini{gap:16px 24px}
+.dir-nota{border-radius:24px}
+.dir-vazio{border-radius:24px;border-width:1px}
+.dir-f select,.dir-f input{border:1px solid #cfcac2;border-radius:14px}
+.dir-f select:hover,.dir-f input:hover{border-color:var(--preto)}
+/* Agenda */
+.pg-agenda .ag-lista{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pg-agenda .ag-show{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:26px 26px 24px;border:1px solid var(--linha);border-radius:24px;overflow:hidden;background:var(--branco);align-content:start;transition:box-shadow .2s}
+.pg-agenda .ag-show:hover{box-shadow:0 10px 30px rgba(12,12,12,.08)}
+.pg-agenda .ag-bandas{margin-top:0;font-size:15px;line-height:1.55;color:#2b2925}
+.pg-agenda .ag-fonte{font-size:12.5px;color:var(--cinza)}
+.pg-agenda .ag-fonte a{color:inherit}
+.pg-agenda .ag-nota{margin-top:0}
+.pg-agenda .ag-chip{border-radius:99px;border:1px solid #cfcac2}
+.pg-agenda .ag-chip[aria-pressed=true]{border-color:var(--amarelo)}
+.pg-agenda .ag-mes{border-bottom:1px solid var(--linha);padding-bottom:16px}
+.ag-foto{margin:-26px -26px 6px}
+.pg-agenda .ag-vazio{border-radius:24px}
+@media (max-width:1100px){.pg-agenda .ag-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.pg-agenda .ag-lista{grid-template-columns:minmax(0,1fr);gap:16px}.dir-grade{columns:1}.pg-agenda .ag-show,.dir-corpo{padding:22px 20px}.ag-foto{margin:-22px -20px 6px}.dir-foto figcaption{padding:10px 20px 0}}

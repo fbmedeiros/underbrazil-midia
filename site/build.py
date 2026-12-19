@@ -33,19 +33,34 @@ def agenda_html():
         local = ', '.join(x for x in [s.get('casa') or 'Local a confirmar', s.get('endereco')] if x)
         bandas = ', '.join(e(b) for b in s['bandas'])
         tags = []
-        if s.get('gratis'): tags.append('<span class="ag-tag ag-tag-gratis">Grátis</span>')
-        if s.get('mulheres'): tags.append('<span class="ag-tag">Com mulheres</span>')
+        if s.get('gratis'): tags.append('<span class="rc-pill preto">Grátis</span>')
+        if s.get('mulheres'): tags.append('<span class="rc-pill">Com mulheres</span>')
         btns = []
         if s.get('ingresso'): btns.append('<a class="btn escuro" href="%s" target="_blank" rel="noopener">Ingressos</a>' % e(s['ingresso']))
         btns.append('<a class="ag-fonte" href="%s" target="_blank" rel="noopener">Fonte: %s</a>' % (e(s['fonte']), e(s['fonte_nome'])))
         foto = ('<figure class="ag-foto"><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>' % (e(s['foto']), e(s.get('foto_alt')), e(s.get('foto_credito')))) if s.get('foto') else ''
+        # card no visual da Rede UnderBrazil (19/12): pílula com a data, meta com a cidade, título Hubot, rodapé com a casa e a seta
+        dia = '%d de %s' % (dt.day, MESES[dt.month-1])
+        if fim:
+            df = _dt.date.fromisoformat(fim); dia += ' a %d de %s' % (df.day, MESES[df.month-1])
+        else:
+            dia += ' · ' + DIAS[dt.weekday()]
+        if s.get('hora'): dia += ' · ' + e(s['hora'])
+        pilulas = '<span class="rc-pill top">%s %s</span>' % (dt.strftime('%d'), MESES[dt.month-1][:3]) + ''.join(tags)
+        casa = s.get('casa') or 'Local a confirmar'
+        ini = ''.join(w[0] for w in [w for w in casa.replace('-', ' ').split() if w.lower() not in ('de','do','da','dos','das','e','o','a')][:2]).upper() if s.get('casa') else '?'
+        alvo = s.get('ingresso') or s['fonte']
+        pe = ('<a class="rc-pe" href="%s" target="_blank" rel="noopener" aria-label="%s"><span class="rc-av" aria-hidden="true">%s</span>'
+              '<span class="rc-quem"><b>%s</b><small>%s</small></span><span class="rc-seta" aria-hidden="true">→</span></a>'
+              % (e(alvo), 'Comprar ingresso' if s.get('ingresso') else 'Ver a fonte do show', e(ini), e(casa),
+                 e(s.get('endereco') or ('%s, %s' % (s['cidade'], s['uf']))) + (' · Ingressos' if s.get('ingresso') else '')))
         out.append('<li class="ag-show%s" data-data="%s" data-fim="%s" data-uf="%s" data-cidade="%s"%s>%s'
-                   '<div class="ag-data"><b>%s</b><span>%s</span><small>%s</small></div>'
-                   '<div class="ag-info"><h3>%s</h3><p class="ag-bandas">%s</p><p class="ag-onde"><strong>%s (%s)</strong> · %s%s</p>%s%s<div class="ag-acoes">%s</div></div></li>'
+                   '<div class="rc-top">%s<span class="rc-meta">%s, %s</span></div>'
+                   '<h3 class="rc-tit">%s</h3><p class="rc-data">%s</p><p class="ag-bandas">%s</p>%s%s'
+                   '<p class="ag-fonte">Fonte: <a href="%s" target="_blank" rel="noopener">%s</a></p></li>'
                    % (' com-foto' if foto else '', s['data'], fim or s['data'], s['uf'], e(s['cidade']), ' data-mulheres="1"' if s.get('mulheres') else '', foto,
-                      dt.strftime('%d'), MESES[dt.month-1][:3], quando,
-                      e(s['titulo']), bandas, e(s['cidade']), s['uf'], e(local), (' · ' + e(s['hora'])) if s.get('hora') else '',
-                      ('<p class="ag-nota">' + e(s['nota']) + '</p>') if s.get('nota') else '', ('<p class="ag-tags">' + ''.join(tags) + '</p>') if tags else '', ''.join(btns)))
+                      pilulas, e(s['cidade']), s['uf'], e(s['titulo']), dia, bandas,
+                      ('<p class="ag-nota">' + e(s['nota']) + '</p>') if s.get('nota') else '', pe, e(s['fonte']), e(s['fonte_nome'])))
         ev = {'@type':'MusicEvent','name':s['titulo'],'startDate':s['data'] + ('' if not fim else ''),'eventStatus':'https://schema.org/EventScheduled',
               'eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',
               'location':{'@type':'Place','name':s.get('casa') or s['cidade'],'address':{'@type':'PostalAddress','streetAddress':s.get('endereco',''),'addressLocality':s['cidade'],'addressRegion':s['uf'],'addressCountry':'BR'}},
