@@ -745,3 +745,39 @@ document.querySelectorAll('.menu-btn').forEach((b) => {
   b.addEventListener('click', () => { y0 = window.scrollY; });
   window.addEventListener('scroll', () => { if (d.classList.contains('menu-aberto') && Math.abs(window.scrollY - y0) > 60) fecha(); }, { passive: true });
 });
+
+/* Celular: botão "Filtrar" fixo no Mapa e na Agenda, abre os filtros por baixo (Felipe, 19/12) */
+(function () {
+  const bar = document.querySelector('.dir-barra');
+  if (!bar) return;
+  const html = document.documentElement;
+  const mq = window.matchMedia('(max-width:820px)');
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'filtro-fab'; btn.setAttribute('aria-label', 'Abrir filtros');
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filtrar</span>';
+  const fundo = document.createElement('div'); fundo.className = 'filtro-fundo';
+  const ph = document.createElement('div'); ph.className = 'filtro-ph';
+  const cab = document.createElement('div'); cab.className = 'filtro-cab';
+  cab.innerHTML = '<b>Filtrar</b><button type="button" class="filtro-x" aria-label="Fechar filtros">×</button>';
+  const ok = document.createElement('button'); ok.type = 'button'; ok.className = 'filtro-ok'; ok.textContent = 'Ver resultados';
+  const w = bar.querySelector('.wrap') || bar;
+  w.prepend(cab); w.append(ok);
+  bar.before(ph); bar.before(fundo); document.body.append(btn);
+  function abre() { ph.style.height = bar.offsetHeight + 'px'; html.classList.add('filtro-aberto'); }
+  function fecha(rolar) {
+    if (!html.classList.contains('filtro-aberto')) return;
+    html.classList.remove('filtro-aberto'); ph.style.height = '0';
+    if (rolar) { const alvo = document.querySelector('.ag-lista:not([hidden]), .dir'); if (alvo) window.scrollTo({ top: ph.getBoundingClientRect().top + window.scrollY + 1, behavior: 'smooth' }); }
+  }
+  btn.addEventListener('click', abre);
+  fundo.addEventListener('click', () => fecha(false));
+  cab.querySelector('.filtro-x').addEventListener('click', () => fecha(false));
+  ok.addEventListener('click', () => fecha(true));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecha(false); });
+  mq.addEventListener ? mq.addEventListener('change', () => fecha(false)) : 0;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((es) => {
+      es.forEach((e) => { if (!html.classList.contains('filtro-aberto')) html.classList.toggle('filtro-fab-on', !e.isIntersecting && e.boundingClientRect.top < 0); });
+    }).observe(ph.nextElementSibling === bar ? bar : bar);
+  }
+})();
