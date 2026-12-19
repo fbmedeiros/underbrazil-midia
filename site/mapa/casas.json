@@ -1,0 +1,1614 @@
+{
+ "atualizado": "2026-12-18",
+ "ufs_regiao": {
+  "AC": "Norte",
+  "AP": "Norte",
+  "AM": "Norte",
+  "PA": "Norte",
+  "RO": "Norte",
+  "RR": "Norte",
+  "TO": "Norte",
+  "AL": "Nordeste",
+  "BA": "Nordeste",
+  "CE": "Nordeste",
+  "MA": "Nordeste",
+  "PB": "Nordeste",
+  "PE": "Nordeste",
+  "PI": "Nordeste",
+  "RN": "Nordeste",
+  "SE": "Nordeste",
+  "DF": "Centro-Oeste",
+  "GO": "Centro-Oeste",
+  "MT": "Centro-Oeste",
+  "MS": "Centro-Oeste",
+  "ES": "Sudeste",
+  "MG": "Sudeste",
+  "RJ": "Sudeste",
+  "SP": "Sudeste",
+  "PR": "Sul",
+  "RS": "Sul",
+  "SC": "Sul"
+ },
+ "regioes": {
+  "Nordeste": {
+   "nota": "Última atualização: 8 de dezembro de 2026. O mapa cresce com vocês: na parte 1 recebemos 301 comentários, e as casas mais cobradas viraram a <strong>Parte 2 · Vocês pediram</strong> (marcadas com a etiqueta \"Parte 2\"). Entraram Rex Jazz Bar (Maceió) e Metal Beer (Caruaru). No carrossel da parte 2, seis casas ganharam destaque: Darkside (Recife), Backstage (Natal), Rex Jazz Bar (Maceió), Caravela Cultural (João Pessoa), Freedom Discos (Aracaju) e Bueiro do Rock (Teresina).",
+   "botoes": [
+    {
+     "txt": "Ver a parte 2 no Instagram",
+     "url": "https://www.instagram.com/p/Dgrvm3Zl4ga/",
+     "escuro": true
+    },
+    {
+     "txt": "Ver a parte 1",
+     "url": "https://www.instagram.com/p/DggLfdMj8-y/",
+     "escuro": false
+    }
+   ]
+  },
+  "Sul": {
+   "nota": "Última atualização: 18 de dezembro de 2026. O Sul começa por Santa Catarina. As 5 principais: Célula, que pegou fogo em junho e voltou a ter show, Desgosto (Florianópolis), Hangar 7 (Joinville), Meteoro (Criciúma) e Ahoy! (Blumenau). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau).",
+   "botoes": [
+    {
+     "txt": "Ver Santa Catarina no Instagram",
+     "url": "https://www.instagram.com/p/DhGSffOiL8b/",
+     "escuro": true
+    }
+   ]
+  }
+ },
+ "destaques": [
+  "darkside-studio",
+  "backstage",
+  "rex-jazz-bar",
+  "caravela-cultural",
+  "freedom-discos",
+  "bueiro-do-rock"
+ ],
+ "fila_nota": "Casas citadas nos comentários que ainda estamos checando (se estão ativas e se recebem rock autoral, punk, hardcore ou metal). Quando confirmadas, entram no mapa.",
+ "fila_fim": "Casas que fecharam e foram lembradas (Galpão 14, Armazém 14, Burburinho, Apolo 17, Bomber Rock Bar, Buck Porão, Idearium, Quilombo Cecília, Mahalo, Fábrica 86, Acervo Imaginário, Teatro Cilaio Ribeiro, Recanto Universitário) estão sendo apuradas para a parte 3.",
+ "casas": [
+  {
+   "id": "estelita",
+   "nome": "Estelita",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife · Av. Saturnino de Brito, 385, Cabanga",
+   "foto": {
+    "src": "/assets/img/mapa-estelita.jpg",
+    "alt": "Ratos de Porão no palco do Estelita, com a pista cheia",
+    "w": "1400",
+    "h": "788",
+    "legenda": "Ratos de Porão no Estelita, 16/03/2024. Quadro do vídeo de Fabian Oliveira (YouTube)",
+    "pos": "55% 50%"
+   },
+   "texto": [
+    "Casa de festas e shows aberta em janeiro de 2014, para 380 pessoas. A agenda é variada (festas, pop, rock), mas recebe shows punk: em fevereiro de 2018, o Ratos de Porão (com o Matakabra) esgotou e ganhou sessão extra, e a banda voltou à casa em 16/03/2024. Fechou na pandemia e reabriu em dezembro de 2021."
+   ],
+   "instagram": {
+    "handle": "@estelita.recife",
+    "url": "https://www.instagram.com/estelita.recife/"
+   },
+   "extra": [],
+   "fonte": "Agenda Cultural do Recife (13/01/2014); Headbangers News (28/01/2018); Diario de Pernambuco (09/12/2021); vídeo de Fabian Oliveira no YouTube (16/03/2024); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "darkside-studio",
+   "nome": "Darkside Studio",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife · Rua Barão de São Borja, 89, Soledade",
+   "foto": {
+    "src": "/assets/img/mapa-p2-darkside.jpg",
+    "alt": "Travadores no palco do Darkside, Recife",
+    "w": "900",
+    "h": "1200",
+    "legenda": "Travadores no Darkside. Foto: @gabriel.mesgo"
+   },
+   "texto": [
+    "Em 2014 era um estúdio de gravação de uma sala só, na Rua da União (Boa Vista). O dono, Diego DoUrden, recusou um emprego em Suape para bancar a ideia e depois levou a casa para um imóvel cinco vezes maior, na Soledade. No palco, crânios de boi com olhos de LED vermelho, espadas e um caixão com a Morte. Devotos, Cólera, DFC e Terveet Kädet (Finlândia) já tocaram lá. Recebe o Cena Peixinhos, com o Recife Hardcore (em 26/09/2026, a Janete Saiu Para Beber tocou ali o disco inteiro do Sheik Tosado), e o Metal Fest Recife. \"Criamos um ambiente onde as bandas independentes passaram a se encontrar, produzir e apresentar seus trabalhos\", disse Diego ao Diario de Pernambuco. Foi a casa mais cobrada nos comentários da parte 1."
+   ],
+   "instagram": {
+    "handle": "@darksiderecife",
+    "url": "https://www.instagram.com/darksiderecife/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/filipe_f_soares/\" rel=\"noopener\" target=\"_blank\">@filipe_f_soares</a>, <a href=\"https://www.instagram.com/moshcide/\" rel=\"noopener\" target=\"_blank\">@moshcide</a>, <a href=\"https://www.instagram.com/osmanfrazao/\" rel=\"noopener\" target=\"_blank\">@osmanfrazao</a>, <a href=\"https://www.instagram.com/caaiocobaiapunkhc/\" rel=\"noopener\" target=\"_blank\">@caaiocobaiapunkhc</a>, <a href=\"https://www.instagram.com/deox.original/\" rel=\"noopener\" target=\"_blank\">@deox.original</a>, <a href=\"https://www.instagram.com/adeirson_junior/\" rel=\"noopener\" target=\"_blank\">@adeirson_junior</a>, <a href=\"https://www.instagram.com/fernando_skaterock/\" rel=\"noopener\" target=\"_blank\">@fernando_skaterock</a>, <a href=\"https://www.instagram.com/pedroastromar/\" rel=\"noopener\" target=\"_blank\">@pedroastromar</a>, <a href=\"https://www.instagram.com/tucaasantos/\" rel=\"noopener\" target=\"_blank\">@tucaasantos</a>, <a href=\"https://www.instagram.com/sofiamolass/\" rel=\"noopener\" target=\"_blank\">@sofiamolass</a>"
+   ],
+   "fonte": "Diario de Pernambuco (31/10/2026); Brasil de Fato (26/09/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "brilho",
+   "nome": "Brilho",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife · Rua Ulhôa Cintra, 122, Santo Antônio (Centro)",
+   "foto": null,
+   "texto": [
+    "Centro cultural e casa de shows aberto em outubro de 2025, à beira do Capibaribe. A agenda é variada (festas, eletrônica, forró), mas o hardcore tem lugar: o Dead Fish tocou lá em 19/11/2025 e voltou em 20/11/2026, no show dos 25 anos do Afasia."
+   ],
+   "instagram": {
+    "handle": "@brilhocultural",
+    "url": "https://www.instagram.com/brilhocultural/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/pabloravel/\" rel=\"noopener\" target=\"_blank\">@pabloravel</a>, <a href=\"https://www.instagram.com/rodrigovbarradas/\" rel=\"noopener\" target=\"_blank\">@rodrigovbarradas</a>, <a href=\"https://www.instagram.com/carlosvsmf/\" rel=\"noopener\" target=\"_blank\">@carlosvsmf</a>, <a href=\"https://www.instagram.com/adeirson_junior/\" rel=\"noopener\" target=\"_blank\">@adeirson_junior</a>"
+   ],
+   "fonte": "setlist.fm (19/11/2025); Shotgun e perfil do Dead Fish (20/11/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "metal-beer",
+   "nome": "Metal Beer",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Caruaru",
+   "local": "Caruaru (interior) · Centro, perto do Pátio de Eventos Luiz Gonzaga",
+   "foto": null,
+   "texto": [
+    "Bar de rock e metal aberto em 26 de maio de 2011 pelo casal Dominique Oliveira e Thiago Silva, na capital do forró. A ideia era uma lanchonete; virou bar, que passou cerca de um ano sem placa e sem nome. Recebe bandas autorais e covers e pequenos festivais. \"A identidade do Metal, na verdade, é a identidade de Dominique e de Thiago\", diz ela."
+   ],
+   "instagram": {
+    "handle": "@metalbeerbar",
+    "url": "https://www.instagram.com/metalbeerbar/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/pedroastromar/\" rel=\"noopener\" target=\"_blank\">@pedroastromar</a>, <a href=\"https://www.instagram.com/eskrotacs/\" rel=\"noopener\" target=\"_blank\">@eskrotacs</a>, <a href=\"https://www.instagram.com/sofiamolass/\" rel=\"noopener\" target=\"_blank\">@sofiamolass</a>, <a href=\"https://www.instagram.com/michellyferpereira/\" rel=\"noopener\" target=\"_blank\">@michellyferpereira</a>"
+   ],
+   "fonte": "Caroamúsica (24/10/2022); dissertação UFPE \"Metal Beer: quem não bebe não vê o mundo girar\"; perfil da casa (dez/2026)"
+  },
+  {
+   "id": "vila-do-porto",
+   "nome": "Vila do Porto",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa · Praça São Frei Pedro Gonçalves, 8, Varadouro",
+   "foto": {
+    "src": "/assets/img/mapa-vila-do-porto.jpg",
+    "alt": "Fachada da Vila do Porto, em João Pessoa",
+    "w": "1400",
+    "h": "467",
+    "legenda": "Fachada da Vila do Porto. Foto: divulgação / Shotgun",
+    "pos": "45% 50%"
+   },
+   "texto": [
+    "Casa de shows desde 2012 num prédio de 1922, tombado pelo IPHAN. Ratos de Porão, Dead Fish e Garotos Podres já tocaram ali. Sede do Pogo Fest 2025, com a volta do Noskill (hardcore feminino)."
+   ],
+   "instagram": {
+    "handle": "@vila_do_porto",
+    "url": "https://www.instagram.com/vila_do_porto/"
+   },
+   "extra": [],
+   "fonte": "Shotgun; Paraíba Business (11/10/2025); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "beco-underground-evento",
+   "nome": "Beco Underground (evento)",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa · pátio da Música Urbana, Av. Visconde de Pelotas, 138, Centro Histórico",
+   "foto": null,
+   "texto": [
+    "Evento gratuito da Kaos Produções. A 8ª edição (2025) homenageou os 35 anos do Rotten Flies."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Paraíba Business (10/09/2025)"
+  },
+  {
+   "id": "mofado-bar",
+   "nome": "Mofado Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa · Rua João Suassuna, 13, Varadouro (Centro Histórico)",
+   "foto": null,
+   "texto": [
+    "Bar de rock alternativo que fez 14 anos em outubro de 2026. Recebe noites de punk e hardcore: em 17/10/2026 teve Troço, Agromorte, Treva.Hardcore e Arrastão. O Gritando HC também já tocou lá."
+   ],
+   "instagram": {
+    "handle": "@mofadobar",
+    "url": "https://www.instagram.com/mofadobar/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/otimismoproducoes/\" rel=\"noopener\" target=\"_blank\">@otimismoproducoes</a>, <a href=\"https://www.instagram.com/vitorbranco81/\" rel=\"noopener\" target=\"_blank\">@vitorbranco81</a>, <a href=\"https://www.instagram.com/arthurpaivabfc/\" rel=\"noopener\" target=\"_blank\">@arthurpaivabfc</a>"
+   ],
+   "fonte": "TocaOnde (17/10/2026); perfil da casa (out/2026); perfil do Gritando HC"
+  },
+  {
+   "id": "caravela-cultural",
+   "nome": "Caravela Cultural",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa · Av. General Osório, 63, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-p2-caravela.jpg",
+    "alt": "Banda no palco da Caravela Cultural com a pista cheia",
+    "w": "1200",
+    "h": "800",
+    "legenda": "Otimismo Festival na Caravela, 19/11/2026. Foto: @jonathandiaspb"
+   },
+   "texto": [
+    "Espaço cultural aberto em 18 de março de 2023 no Centro Histórico, com agenda variada (reggae, MPB, metal, feiras). Em novembro de 2026 recebeu os 20 anos da Otimismo Produções, em três dias: Dead Fish, Basttardz, Krisiun, MC Taya, Pense, Bullet Bane, Bayside Kings e Zander, entre outros."
+   ],
+   "instagram": {
+    "handle": "@caravelacultural",
+    "url": "https://www.instagram.com/caravelacultural/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/otimismoproducoes/\" rel=\"noopener\" target=\"_blank\">@otimismoproducoes</a>, <a href=\"https://www.instagram.com/vitorbranco81/\" rel=\"noopener\" target=\"_blank\">@vitorbranco81</a>, <a href=\"https://www.instagram.com/arthurpaivabfc/\" rel=\"noopener\" target=\"_blank\">@arthurpaivabfc</a>"
+   ],
+   "fonte": "Paraíba Criativa; otimismoproducoes.com.br/festival (19, 20 e 29/11/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "covil-rockn-bar",
+   "nome": "Covil Rock'n Bar",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Rua Waldery Uchôa, 197, Benfica",
+   "foto": {
+    "src": "/assets/img/mapa-covil-rockn-bar.jpg",
+    "alt": "Público no Covil Rock'n Bar, em Fortaleza",
+    "w": "1280",
+    "h": "1920",
+    "legenda": "Público no Covil. Foto: Aurélio Alves / O Povo",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "Aberto em 2017, se diz o bar mais underground da cidade. Noites Covil dos Punk, BatCovil e Feira Punk. Sócios: Marcelo Victor e Daniel Biffão."
+   ],
+   "instagram": {
+    "handle": "@covilrocknbar",
+    "url": "https://www.instagram.com/covilrocknbar/"
+   },
+   "extra": [],
+   "fonte": "Diário do Nordeste (13/07/2025); O Povo (05/05/2024); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "hard-noise",
+   "nome": "Hard Noise",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Av. Carapinima, 1884, Benfica",
+   "foto": null,
+   "texto": [
+    "Casarão com noites de punk, emo, grunge e gótico, covers e autorais."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Nordeste (2025); O Povo (09/07/2026)"
+  },
+  {
+   "id": "esconderijo-rock-pub",
+   "nome": "Esconderijo Rock Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Av. João Pessoa, 4558, Damas",
+   "foto": {
+    "src": "/assets/img/mapa-esconderijo-rock-pub.jpg",
+    "alt": "Palco e salão do Esconderijo Rock Pub",
+    "w": "1400",
+    "h": "1050",
+    "legenda": "Esconderijo Rock Pub, no bairro Damas. Foto: reprodução / O Povo Mais",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Estúdio e bar com tributos e autorais. Um dos palcos do ForCaos 2025."
+   ],
+   "instagram": {
+    "handle": "@esconderijo.rockpub",
+    "url": "https://www.instagram.com/esconderijo.rockpub/"
+   },
+   "extra": [],
+   "fonte": "O Povo (05/05/2024); Diário do Nordeste (2025)"
+  },
+  {
+   "id": "pirata-bar",
+   "nome": "Pirata Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Rua dos Tabajaras, 325, Praia de Iracema",
+   "foto": null,
+   "texto": [
+    "Recebeu o Levante Fest 2026, com Dead Fish e Matanza Ritual."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Povo (17/03/2026)"
+  },
+  {
+   "id": "snake-bar",
+   "nome": "Snake Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Benfica",
+   "foto": null,
+   "texto": [
+    "Desde 2020, com shows pequenos e o projeto Snake Autoral."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Nordeste (2025)"
+  },
+  {
+   "id": "opera-music-bar",
+   "nome": "Opera Music Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Av. Godofredo Maciel, 470, Parangaba",
+   "foto": {
+    "src": "/assets/img/mapa-opera-music-bar.jpg",
+    "alt": "Ratos de Porão no palco do Opera Music Bar, com a pista cheia",
+    "w": "1280",
+    "h": "853",
+    "legenda": "Show do Ratos de Porão no Opera Music Bar. Foto: divulgação / Diário do Nordeste",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Desde 2024, para 600 pessoas. Recebeu Ratos de Porão. Mais voltado ao metal."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Diário do Nordeste (13/07/2025)"
+  },
+  {
+   "id": "forcaos-festival",
+   "nome": "ForCaos (festival)",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · vários palcos",
+   "foto": {
+    "src": "/assets/img/mapa-forcaos-festival.jpg",
+    "alt": "Guitarrista diante do público do ForCaos",
+    "w": "1280",
+    "h": "853",
+    "legenda": "10ª edição do ForCaos, no antigo Metrópole Shows (2008). Foto: Karen Pedregal / Diário do Nordeste",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Festival de punk e grind desde 1999. Entrada com 1 kg de alimento, doado a cozinhas solidárias do Bom Jardim."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Povo (24/07/2024); Diário do Nordeste (2025)"
+  },
+  {
+   "id": "havana-iracema",
+   "nome": "Havana Iracema",
+   "tag": "",
+   "status": "aberta",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · Rua Almirante Jaceguai, 61, Praia de Iracema",
+   "foto": null,
+   "texto": [
+    "Casa de shows e eventos que virou palco do hardcore da cidade: recebeu Bullet Bane, Backdrop Falls e Volta da Jurema, o Bull Control Hardcore e o Manger Cadavre (29/11/2026)."
+   ],
+   "instagram": {
+    "handle": "@havanairacema",
+    "url": "https://www.instagram.com/havanairacema/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/fernando_skaterock/\" rel=\"noopener\" target=\"_blank\">@fernando_skaterock</a>"
+   ],
+   "fonte": "perfil da casa e das bandas (nov-dez/2026)"
+  },
+  {
+   "id": "dosol",
+   "nome": "DoSol",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Natal",
+   "local": "Natal · sede em Lagoa Nova (antes, 15 anos na Rua Chile, Ribeira)",
+   "foto": {
+    "src": "/assets/img/mapa-dosol.jpg",
+    "alt": "Público num show do DoSol, em Natal",
+    "w": "1400",
+    "h": "933",
+    "legenda": "Público no DoSol. Crédito: desconhecido, via Agora RN",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Criado por Ana Morena e Anderson Foca. Festival desde 2001, Patrimônio Cultural do RN desde 2025. Sede com shows, residências e o Portas Abertas."
+   ],
+   "instagram": {
+    "handle": "@festivaldosol",
+    "url": "https://www.instagram.com/festivaldosol/"
+   },
+   "extra": [],
+   "fonte": "Agora RN (08/01/2022 e 13/04/2026)"
+  },
+  {
+   "id": "ribeira-music",
+   "nome": "Ribeira Music",
+   "tag": "",
+   "status": "aberta",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Natal",
+   "local": "Natal · Rua Chile, 45, Ribeira",
+   "foto": {
+    "src": "/assets/img/mapa-ribeira-music.jpg",
+    "alt": "Fachada de tijolos do galpão do Ribeira Music",
+    "w": "720",
+    "h": "720",
+    "legenda": "Galpão do Ribeira Music, antigo Armazém Hall, na rua Chile. Foto: reprodução / Tribuna do Norte",
+    "pos": "50% 45%"
+   },
+   "texto": [
+    "Casa de shows mais voltada ao metal, com agenda em 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Songkick"
+  },
+  {
+   "id": "backstage",
+   "nome": "Backstage",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Natal",
+   "local": "Natal · Rua Ulisses Caldas, 144, Cidade Alta (esquina do Beco da Lama)",
+   "foto": {
+    "src": "/assets/img/mapa-p2-backstage.jpg",
+    "alt": "Nervosa no palco do Backstage, Natal",
+    "w": "1200",
+    "h": "799",
+    "legenda": "Nervosa no Backstage. Foto: @margynalizado"
+   },
+   "texto": [
+    "Bar do underground potiguar na esquina do Beco da Lama, com punk, hardcore, metal e pós-punk e noites como a Backstage Mosh Sessions. Recebeu os finlandeses do Hero Dishonest e o Basttardz (20/11/2026). Indicado pelo próprio DoSol nos comentários (\"Indicamos forte\") e chamado por um frequentador de \"melhor pior bar\"."
+   ],
+   "instagram": {
+    "handle": "@backstagebar84",
+    "url": "https://www.instagram.com/backstagebar84/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/festivaldosol/\" rel=\"noopener\" target=\"_blank\">@festivaldosol</a>, <a href=\"https://www.instagram.com/nainaholandaaa/\" rel=\"noopener\" target=\"_blank\">@nainaholandaaa</a>, <a href=\"https://www.instagram.com/flaviopioalbuquerque/\" rel=\"noopener\" target=\"_blank\">@flaviopioalbuquerque</a>, <a href=\"https://www.instagram.com/tucaasantos/\" rel=\"noopener\" target=\"_blank\">@tucaasantos</a>, <a href=\"https://www.instagram.com/rustyhc/\" rel=\"noopener\" target=\"_blank\">@rustyhc</a>"
+   ],
+   "fonte": "Roadie Crew (agenda Hero Dishonest); Sympla e Rolebom (20/11/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "hora-do-rock-quadras-bar",
+   "nome": "Hora do Rock / Quadras Bar",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Quadra de São Caetano",
+   "foto": {
+    "src": "/assets/img/mapa-hora-do-rock-quadras-bar.jpg",
+    "alt": "Divinora, cofundadora do Hora do Rock",
+    "w": "1050",
+    "h": "700",
+    "legenda": "Divinora, cofundadora do Hora do Rock. Foto: divulgação",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "Coletivo das bandas Divinora, The Zero e Vernal na periferia de Salvador. Entrada: pague quanto puder."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (02/09/2026 e 25/09/2026)"
+  },
+  {
+   "id": "brothers-of-metal",
+   "nome": "Brothers of Metal",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua Jornalista Marcos Vita, 999, Cajazeiras X",
+   "foto": null,
+   "texto": [
+    "Casa de periferia, aberta por volta de 2021, que acolhe o público LGBTQIAPN+. Fundada por Tonzinho."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (07/07/2024 e 10/07/2026)"
+  },
+  {
+   "id": "discodelia",
+   "nome": "Discodelia",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua do Meio, Rio Vermelho",
+   "foto": {
+    "src": "/assets/img/mapa-discodelia.jpg",
+    "alt": "Banda tocando no meio do público no Discodelia",
+    "w": "770",
+    "h": "506",
+    "legenda": "Show no Discodelia Pub & Records, em Salvador. Foto: reprodução / El Cabong",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Loja de vinil e pub com shows de quinta a domingo."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Correio (30/03/2025)"
+  },
+  {
+   "id": "141",
+   "nome": "Casa 141",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua do Meio, 141, Rio Vermelho",
+   "foto": null,
+   "texto": [
+    "Recebeu o Conchudas Fest II em julho de 2026."
+   ],
+   "instagram": {
+    "handle": "@casa141.ruadomeio",
+    "url": "https://www.instagram.com/casa141.ruadomeio/"
+   },
+   "extra": [],
+   "fonte": "A Tarde (10/07/2026)"
+  },
+  {
+   "id": "taverna-estudio-bar",
+   "nome": "Taverna Estúdio Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua Campinas de Brotas, 96",
+   "foto": null,
+   "texto": [
+    "Shows autorais e tributos."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (10/07/2026)"
+  },
+  {
+   "id": "popfuzz-pub",
+   "nome": "Popfuzz Pub",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "AL",
+   "regiao": "Nordeste",
+   "cidade": "Maceió",
+   "local": "Maceió · Rua Soldado José Guilherme da Silva, 142, Poço",
+   "foto": {
+    "src": "/assets/img/mapa-popfuzz-pub.jpg",
+    "alt": "Show no Popfuzz Pub, em Maceió",
+    "w": "1400",
+    "h": "1071",
+    "legenda": "Popfuzz Pub, Maceió. Foto: @maivi.simulator",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "Pub intimista no Poço, onde o público fica colado no palco. Recebe punk, crust, rock alternativo e jazz: Ação Direta, Pústula (crust alagoano) e, em 05/12/2026, a festa gratuita de 35 anos do Misantropia, com Sentença de Morte e C.O.V.A. Também faz festas como a HallowQueer, voltada ao público LGBTQIAPN+. Foi a casa mais citada de Alagoas nos comentários da parte 1."
+   ],
+   "instagram": {
+    "handle": "@popfuzzpub",
+    "url": "https://www.instagram.com/popfuzzpub/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/rexjazzbar/\" rel=\"noopener\" target=\"_blank\">@rexjazzbar</a>, <a href=\"https://www.instagram.com/quique_brown/\" rel=\"noopener\" target=\"_blank\">@quique_brown</a>, <a href=\"https://www.instagram.com/pedroastromar/\" rel=\"noopener\" target=\"_blank\">@pedroastromar</a>, <a href=\"https://www.instagram.com/olucas_r/\" rel=\"noopener\" target=\"_blank\">@olucas_r</a>, <a href=\"https://www.instagram.com/hugobarrros/\" rel=\"noopener\" target=\"_blank\">@hugobarrros</a>, <a href=\"https://www.instagram.com/082_noni/\" rel=\"noopener\" target=\"_blank\">@082_noni</a>, <a href=\"https://www.instagram.com/liekooficial/\" rel=\"noopener\" target=\"_blank\">@liekooficial</a>, <a href=\"https://www.instagram.com/houlydaniel_/\" rel=\"noopener\" target=\"_blank\">@houlydaniel_</a>, <a href=\"https://www.instagram.com/felipecondolores/\" rel=\"noopener\" target=\"_blank\">@felipecondolores</a>"
+   ],
+   "fonte": "Shotgun; Tribuna do Agreste (17/04/2025); 082 Notícias (30/10/2024); Cada Minuto (04/12/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "rex-jazz-bar",
+   "nome": "Rex Jazz Bar",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "AL",
+   "regiao": "Nordeste",
+   "cidade": "Maceió",
+   "local": "Maceió · Rua Sá e Albuquerque, 674, Jaraguá",
+   "foto": {
+    "src": "/assets/img/mapa-p2-rex.jpg",
+    "alt": "Salão do Rex Jazz Bar lotado, em Jaraguá",
+    "w": "900",
+    "h": "1200",
+    "legenda": "Rex Jazz Bar, Jaraguá. Foto: @pedros4nt / @clicksdocruz"
+   },
+   "texto": [
+    "Nasceu na Pajuçara, na antiga Praça Rex, como bar de jazz de Hélvio Gama. Fechou em 2014 e reabriu em 7 de outubro de 2015 num salão de 400 m², para cerca de 300 pessoas, na Rua Sá e Albuquerque, em Jaraguá, o bairro histórico de Maceió. Fez 10 anos ali em 2025, com festa de graça na rua. O tablado de cimento recebe jazz, rock e psicodelia: em 10/07/2026 teve Mopho, The Baggios e Lugar Algum. \"Muitas histórias foram vividas no Rex\", diz o produtor Filipe Mariz. Comentou no post da parte 1: \"Esqueceu da gente e da @popfuzzpub\"."
+   ],
+   "instagram": {
+    "handle": "@rexjazzbar",
+    "url": "https://www.instagram.com/rexjazzbar/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/rexjazzbar/\" rel=\"noopener\" target=\"_blank\">@rexjazzbar</a>, <a href=\"https://www.instagram.com/felipecondolores/\" rel=\"noopener\" target=\"_blank\">@felipecondolores</a>, <a href=\"https://www.instagram.com/olucas_r/\" rel=\"noopener\" target=\"_blank\">@olucas_r</a>, <a href=\"https://www.instagram.com/thiagoesoppa/\" rel=\"noopener\" target=\"_blank\">@thiagoesoppa</a>, <a href=\"https://www.instagram.com/wagneersantana/\" rel=\"noopener\" target=\"_blank\">@wagneersantana</a>, <a href=\"https://www.instagram.com/febulhoees/\" rel=\"noopener\" target=\"_blank\">@febulhoees</a>, <a href=\"https://www.instagram.com/sou.antoniodarosa/\" rel=\"noopener\" target=\"_blank\">@sou.antoniodarosa</a>"
+   ],
+   "fonte": "Agendaa (07/10/2015); Tribuna do Sertão (08/10/2025 e 08/07/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "reocupa",
+   "nome": "Reocupa",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MA",
+   "regiao": "Nordeste",
+   "cidade": "São Luís",
+   "local": "São Luís · Centro Histórico",
+   "foto": null,
+   "texto": [
+    "Sede do Kolapsso Final (ago/2026), evento gratuito com R.U.A, Última Marcha e Tóxico Zumbi."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Imirante (31/07/2026)"
+  },
+  {
+   "id": "the-rock-pub",
+   "nome": "The Rock Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MA",
+   "regiao": "Nordeste",
+   "cidade": "São Luís",
+   "local": "São Luís · Cohama",
+   "foto": null,
+   "texto": [
+    "Recebeu o Guaxenduba Fest, com o hardcore do MxTxVx (maio/2026)."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Imparcial (19/05/2026)"
+  },
+  {
+   "id": "freedom-discos",
+   "nome": "Freedom Discos",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "SE",
+   "regiao": "Nordeste",
+   "cidade": "Aracaju",
+   "local": "Aracaju · Rua Santa Luzia, 151, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-p2-freedom.jpg",
+    "alt": "Evorto tocando dentro da Freedom Discos",
+    "w": "1200",
+    "h": "1200",
+    "legenda": "Evorto na Freedom Sessions. Foto: @kcau_soul"
+   },
+   "texto": [
+    "Loja aberta em 1987 por Sílvio Campos, vocalista da Karne Krua (hardcore sergipano desde 1985) e único integrante da formação original. Começou vendendo discos punk e metal. Desde julho de 2021, as Freedom Sessions põem bandas para tocar dentro da loja (em 22/08/2026 teve Karne Krua e MAUA). Também abriga um Ponto de Cultura, o Cineclube Lokaos e a exposição mensal Entulhos, de Victória Araújo e Raissa Sampaio."
+   ],
+   "instagram": {
+    "handle": "@freedom.discos",
+    "url": "https://www.instagram.com/freedom.discos/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/pedroastromar/\" rel=\"noopener\" target=\"_blank\">@pedroastromar</a>, <a href=\"https://www.instagram.com/adelvankenobi/\" rel=\"noopener\" target=\"_blank\">@adelvankenobi</a>, <a href=\"https://www.instagram.com/ronaldinvencao/\" rel=\"noopener\" target=\"_blank\">@ronaldinvencao</a>, <a href=\"https://www.instagram.com/gessykellyy/\" rel=\"noopener\" target=\"_blank\">@gessykellyy</a>, <a href=\"https://www.instagram.com/josedavicc_/\" rel=\"noopener\" target=\"_blank\">@josedavicc_</a>"
+   ],
+   "fonte": "Jornal do Dia (12/09/2025); Programa de Rock (06/2015); post do MAUA no Facebook (22/08/2026); YouTube Freedom Discos; perfil da loja (dez/2026)"
+  },
+  {
+   "id": "bueiro-do-rock",
+   "nome": "Bueiro do Rock",
+   "tag": "Parte 2",
+   "status": "aberta",
+   "uf": "PI",
+   "regiao": "Nordeste",
+   "cidade": "Teresina",
+   "local": "Teresina · Av. União, 2731",
+   "foto": {
+    "src": "/assets/img/mapa-p2-bueiro.jpg",
+    "alt": "Luxúria de Lillith e o público no Bueiro do Rock",
+    "w": "1080",
+    "h": "720",
+    "legenda": "Luxúria de Lillith no Bueiro do Rock. Foto: @lucaappertiphotography"
+   },
+   "texto": [
+    "Negócio de família: Seu Nonato abriu a casa com os filhos Driênio e Dieudes, por volta de 2006, no bairro Memorare. Já teve alojamento para bandas de fora e estúdio de ensaio. Completou 20 anos em 5 de dezembro de 2026, com festa de oito bandas (entre elas Vermenoise e Obtus, de hardcore, e Hellpoison, de metal punk) e estrutura nova. Já recebeu Ratos de Porão, Krisiun, Angra, Destruction, Vader, Paul Di'Anno e Blaze Bayley. O lema: \"sangue, suor e resistência\". Dieudes resume a motivação em duas palavras: \"amor e resistência\"."
+   ],
+   "instagram": {
+    "handle": "@bueirodorock",
+    "url": "https://www.instagram.com/bueirodorock/"
+   },
+   "extra": [
+    "Indicada nos comentários por <a href=\"https://www.instagram.com/carlosskilo/\" rel=\"noopener\" target=\"_blank\">@carlosskilo</a>, <a href=\"https://www.instagram.com/o.arthurv/\" rel=\"noopener\" target=\"_blank\">@o.arthurv</a>, <a href=\"https://www.instagram.com/ednardorcleao/\" rel=\"noopener\" target=\"_blank\">@ednardorcleao</a>, <a href=\"https://www.instagram.com/ariadnehc/\" rel=\"noopener\" target=\"_blank\">@ariadnehc</a>, <a href=\"https://www.instagram.com/mendesalex007/\" rel=\"noopener\" target=\"_blank\">@mendesalex007</a>, <a href=\"https://www.instagram.com/pauloguitar_coverlima/\" rel=\"noopener\" target=\"_blank\">@pauloguitar_coverlima</a>"
+   ],
+   "fonte": "Pauta Cultural (05/05/2024); Geleia Total (01/09/2026); Agenda Rock (nov/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "celula",
+   "nome": "Célula Showcase (Célula Cultural)",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Florianópolis",
+   "local": "Florianópolis · Rodovia João Paulo, 75, João Paulo",
+   "foto": {
+    "src": "/assets/img/mapa-sc-celula-show.jpg",
+    "alt": "Show na Célula, com o público colado na vocalista",
+    "w": "1080",
+    "h": "719",
+    "legenda": "Show na Célula, dezembro de 2026. Foto: Rich Martins",
+    "pos": "62% 50%"
+   },
+   "texto": [
+    "A casa \"mais querida\" de Florianópolis tem 18 anos e já esteve perto do fim três vezes. Em 2019 anunciou que ia fechar e foi assumida pelos sócios Geraldo Borges e Caio Jory. Em 2020, atravessou a pandemia com uma vaquinha de R$ 25 mil. Em 13 de junho de 2026, durante a estreia do Brasil na Copa, um incêndio que começou numa fritadeira da cozinha destruiu o forro e o telhado. O público saiu em segurança. Da ambulância, Geraldo resumiu: \"água, fogo, pandemia\". A cena ajudou na reconstrução, com mutirão de limpeza, rifa, bingo e show beneficente \"pague quanto quiser\" (Indieska, Miles Away e Do Your Jumps, no Moochacho). Seis meses depois, a agenda voltou: metal da Noruega e da Suécia no Verão do Caos (04/12) e o Carcasso Fest 4 (18/12), com Julieta Social, Cranqz, Dreamstation, Verde Menta e Left/Leaving. Red Razor é a banda com mais shows registrados na casa."
+   ],
+   "instagram": {
+    "handle": "@celulashowcase",
+    "url": "https://www.instagram.com/celulashowcase/"
+   },
+   "extra": [],
+   "fonte": "NSC Total (14/06/2026); ND+ (15/06/2026; 24/09/2019; 30/01/2021); acontecendoaqui (25/06/2026); destaque \"incêndio\" no perfil da casa; Sympla (04/12/2026); Pensa no Evento (18/12/2026); setlist.fm"
+  },
+  {
+   "id": "desgosto",
+   "nome": "Desgosto",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Florianópolis",
+   "local": "Florianópolis · Rua Padre Roma, 174, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-desgosto.jpg",
+    "alt": "Show do Walfredo em Busca da Simbiose no Desgosto",
+    "w": "1080",
+    "h": "1350",
+    "legenda": "Walfredo em Busca da Simbiose no Desgosto (12/12/2026). Foto: Masiero Santos",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "A bio avisa: \"Nós já sabíamos que ia dar errado.\" Agenda variada (festas, k-pop, funk), mas com hardcore e peso: em 1º de maio de 2026 recebeu a Mantra Tour de Eskröta e MC Taya. Também passaram por lá, segundo agendas de 2026, Facada, Guro e Söödiö."
+   ],
+   "instagram": {
+    "handle": "@desgostobar",
+    "url": "https://www.instagram.com/desgostobar/"
+   },
+   "extra": [],
+   "fonte": "Sympla (01/05/2026); perfil da casa (dez/2026); Rifferama (agenda 2026)"
+  },
+  {
+   "id": "hangar-7",
+   "nome": "Hangar 7 Music Bar",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Joinville",
+   "local": "Joinville · Rua João Ebert, 174, Comasa",
+   "foto": {
+    "src": "/assets/img/mapa-hangar-7.jpg",
+    "alt": "Casa cheia no Hangar 7, em Joinville",
+    "w": "1400",
+    "h": "1050",
+    "legenda": "Casa cheia no Hangar 7 (dez/2026). Foto: divulgação Brianstorm",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "\"11 anos de Resistência Underground\", diz a bio, numa cidade que já perdeu pelo menos 15 casas de rock (OCP News, 2018) e viu a Casa Raul fechar em 2024 por falta de público. Em 7 de novembro de 2026, o Scumfest celebrou os 9 anos dos Scumbags com Algo Errado, End of Pipe, Solid Grind e Bubônica, banda punk de Joinville formada só por mulheres. Foi também no Hangar 7 a estreia do trio feminino Cacofonia."
+   ],
+   "instagram": {
+    "handle": "@hangar7musicbar",
+    "url": "https://www.instagram.com/hangar7musicbar/"
+   },
+   "extra": [],
+   "fonte": "Sympla (07/11/2026; 11/12/2026); OCP News (26/03/2018); ND+ (22/05/2024); Oganpazan (2025); Revi/Ielusc (16/06/2025); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "meteoro",
+   "nome": "Meteoro Estúdio",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Criciúma",
+   "local": "Criciúma · Rua Seis de Janeiro, 111, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-meteoro.jpg",
+    "alt": "Betrayer no palco do Meteoro, em Criciúma",
+    "w": "1066",
+    "h": "1066",
+    "legenda": "Betrayer no palco do Meteoro (dez/2026). Foto: Camila Rosso",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Estúdio de ensaio, pub e palco no Sul do estado. Em 20 de novembro de 2026 recebeu Abraskadabra (Curitiba) e Faintest Idea (Inglaterra), turnê de ska punk."
+   ],
+   "instagram": {
+    "handle": "@meteoroestudio",
+    "url": "https://www.instagram.com/meteoroestudio/"
+   },
+   "extra": [],
+   "fonte": "Meaple (20/11/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "ahoy",
+   "nome": "Ahoy! Tavern Club",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Blumenau",
+   "local": "Blumenau · Rua São Paulo, 2083, Itoupava Seca",
+   "foto": {
+    "src": "/assets/img/mapa-ahoy.jpg",
+    "alt": "Dirty Grills tocando no Ahoy!, em Blumenau",
+    "w": "1400",
+    "h": "1400",
+    "legenda": "Dirty Grills no Schimiafest, no Ahoy! (nov/2026). Foto: PHL Photo",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "De 13 a 15 de novembro de 2026 sediou o Schimiafest, três dias de festa pelos 20 anos do Grupo Barba Ruiva, com bandas de Blumenau, Joinville, Florianópolis, Indaial, Rio do Sul, Brusque e Porto União, entre elas Scumbags, Sorosoro, Budang e Dirty Grills. Em 2 de agosto de 2025, juntou Black Pantera, Eskröta e Surra numa noite só, com Cacofonia e Motim abrindo."
+   ],
+   "instagram": {
+    "handle": "@ahoyblumenau",
+    "url": "https://www.instagram.com/ahoyblumenau/"
+   },
+   "extra": [],
+   "fonte": "Sympla (13 a 15/11/2026); perfil da casa (10/07/2025; dez/2026)"
+  },
+  {
+   "id": "the-bunker-663",
+   "nome": "The Bunker 663",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Balneário Camboriú",
+   "local": "Balneário Camboriú · Rua 1822, 663, Centro",
+   "foto": null,
+   "texto": [
+    "Hardcore na cidade dos arranha-céus: Soco HC e Comuna Sativa em janeiro de 2026 e a \"Fucking Hardcore Night\" (Worst, Panaceia, Rage e Spoils) em outubro."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Sympla (23/01/2026); Articket (23/10)"
+  },
+  {
+   "id": "don-pub",
+   "nome": "Don Under Club (antigo Don Pub)",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Blumenau",
+   "local": "Blumenau · Rua Padre Jacobs, 177, subsolo, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-don-pub.jpg",
+    "alt": "Salão do Don Pub com mesa de sinuca",
+    "w": "686",
+    "h": "386",
+    "legenda": "Salão do Don Pub, em Blumenau. Foto: reprodução / Grupo Dicas de Viagem",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Em 4 de dezembro de 2026, Polara, Sorosoro e Cama de Prego, numa produção de integrantes do Sorosoro. A agenda é variada (samba, hip hop, festas)."
+   ],
+   "instagram": {
+    "handle": "@donunderclub",
+    "url": "https://www.instagram.com/donunderclub/"
+   },
+   "extra": [],
+   "fonte": "Sympla (04/12/2026); perfil da casa (dez/2026)"
+  },
+  {
+   "id": "manga-rock-bar",
+   "nome": "Manga Rock Bar e Camping",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Pomerode",
+   "local": "Pomerode · Rua XV de Novembro, 3090, Centro",
+   "foto": null,
+   "texto": [
+    "Sediou o Sombras do Sul Black Metal Festival (18 e 19/07/2026), com nove bandas e organização feita pelos próprios músicos."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Sympla (18 e 19/07/2026)"
+  },
+  {
+   "id": "raul",
+   "nome": "Casa Raul",
+   "tag": "",
+   "status": "fechou",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Joinville",
+   "local": "Joinville · Atiradores · 2023 a 2024",
+   "foto": null,
+   "texto": [
+    "Fechou depois de 1 ano e 2 meses, por falta de público."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "ND+ (22/05/2024)"
+  },
+  {
+   "id": "joinville-15",
+   "nome": "As 15 de Joinville",
+   "tag": "",
+   "status": "fechou",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Joinville",
+   "local": "Joinville",
+   "foto": null,
+   "texto": [
+    "Casa do Rock, Naipi, Liverpool, Garage, Cais 90, Chaplin, Matchers Bar, Taberna Music Hall, Double Phase, Bar Funil, Don Rock, Mr. Bean e Bar Pixel, entre outras: casas de rock que o tempo levou."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "OCP News (26/03/2018)"
+  },
+  {
+   "id": "dokas-hall",
+   "nome": "Dokas Hall",
+   "tag": "",
+   "status": "fechou",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife · Rua do Brum, 27, Bairro do Recife · 1995 a cerca de 2005",
+   "foto": null,
+   "texto": [
+    "Um dos maiores palcos do rock pesado do Recife, para 800 pessoas. Criado por Ervel Lundgren (Alemão) e João Marinho, da loja Blackout Discos. Recebeu Dead Fish, Fresno (2004, lotado), Dance of Days, Paul Di'Anno, Vader e Korzus."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Bezerra et al., Intercom (2011); RecifeRock (23/07/2004); Som na Caixa (08/04/2015); endereço: Diario de Pernambuco (05/09/2026), Apontador"
+  },
+  {
+   "id": "hey-ho-rock-bar",
+   "nome": "Hey Ho Rock Bar",
+   "tag": "",
+   "status": "fechou",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · abriu em 2003, cerca de 7 anos",
+   "foto": null,
+   "texto": [
+    "Ratos de Porão, Dead Fish, Matanza e Sugar Kane."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Povo (24/11/2024)"
+  },
+  {
+   "id": "noise-3d-club",
+   "nome": "Noise 3D Club",
+   "tag": "",
+   "status": "fechou",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · 2004 a 2007",
+   "foto": null,
+   "texto": [
+    "Primeiro show do Forgotten Boys na cidade."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Povo (24/11/2024)"
+  },
+  {
+   "id": "orbita-bar",
+   "nome": "Órbita Bar",
+   "tag": "",
+   "status": "fechou",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Fortaleza",
+   "local": "Fortaleza · 1999 a 2020",
+   "foto": null,
+   "texto": [
+    "Cofundado por Patrícia Carvalhedo e Sean Bolger, na Praia de Iracema."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Povo (24/11/2024)"
+  },
+  {
+   "id": "pogo-pub",
+   "nome": "Pogo Pub",
+   "tag": "",
+   "status": "fechou",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa · 2011 a 2016",
+   "foto": null,
+   "texto": [
+    "Deu origem ao coletivo Pogo Produções e ao Pogo Fest."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Paraíba Business (11/10/2025)"
+  },
+  {
+   "id": "cafe-calypso",
+   "nome": "Café Calypso",
+   "tag": "",
+   "status": "fechou",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rio Vermelho, quase 10 anos, até 2006",
+   "foto": null,
+   "texto": [
+    "Comandado por Lourdes Oliveira da Silva. Chamado de quartel-general da resistência rocker."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (2006 e 29/03/2025)"
+  },
+  {
+   "id": "groove-bar",
+   "nome": "Groove Bar",
+   "tag": "",
+   "status": "fechou",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Barra, cerca de 2009 a 2020",
+   "foto": {
+    "src": "/assets/img/mapa-groove-bar.jpg",
+    "alt": "Salão do Groove Bar com mesas cheias",
+    "w": "1270",
+    "h": "500",
+    "legenda": "Groove Bar, Salvador. Foto: Fábio Marconi / Salvador da Bahia",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Um dos principais palcos do rock soteropolitano."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (29/03/2025)"
+  },
+  {
+   "id": "portela-cafe",
+   "nome": "Portela Café",
+   "tag": "",
+   "status": "fechou",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · cerca de 2008 a 2021",
+   "foto": {
+    "src": "/assets/img/mapa-portela-cafe.jpg",
+    "alt": "Sofás laranja e piso xadrez do Portela Café",
+    "w": "640",
+    "h": "480",
+    "legenda": "Salão do Portela Café, no Rio Vermelho. Foto: reprodução / Apontador",
+    "pos": "50% 60%"
+   },
+   "texto": [
+    "Um dos poucos espaços de música alternativa da capital."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "A Tarde (29/03/2025)"
+  },
+  {
+   "id": "beco-de-seu-crianca",
+   "nome": "Beco de Seu Criança",
+   "tag": "",
+   "status": "fechou",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Olinda",
+   "local": "Peixinhos, Olinda · fim dos anos 80 e anos 90",
+   "foto": null,
+   "texto": [
+    "Berço da cena punk de Peixinhos (Ataque Suicida, 1993)."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Tese UFRPE (2025)"
+  },
+  {
+   "id": "bro-cave-pub",
+   "nome": "Bro Cave Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Florianópolis",
+   "local": "Florianópolis · Calçadão João Pinto, Centro",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "haoma",
+   "nome": "Haôma Baixo Centro",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Florianópolis",
+   "local": "Florianópolis",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "bugio-centro",
+   "nome": "Bugio Centro",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Florianópolis",
+   "local": "Florianópolis",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "arthouse-bc",
+   "nome": "Arthouse",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Balneário Camboriú",
+   "local": "Balneário Camboriú",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "hawkings-pub",
+   "nome": "Hawking's Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Balneário Camboriú",
+   "local": "Balneário Camboriú",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "dog-house",
+   "nome": "Dog House Som e Imagem",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Blumenau",
+   "local": "Blumenau · sede do Antifa Punk Fest",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "sinners-pub",
+   "nome": "Sinners Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Jaraguá do Sul",
+   "local": "Jaraguá do Sul",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "beco-jaragua",
+   "nome": "Beco",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Jaraguá do Sul",
+   "local": "Jaraguá do Sul",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "beco-sbs",
+   "nome": "Beco o Complexo do Rock",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "São Bento do Sul",
+   "local": "São Bento do Sul",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "riff-room",
+   "nome": "Riff Room Studio",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Brusque",
+   "local": "Brusque",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "trooper-bar",
+   "nome": "Trooper Bar",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Criciúma",
+   "local": "Criciúma",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "galeria-bar",
+   "nome": "Galeria Bar",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Lages",
+   "local": "Lages",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "olds-cool",
+   "nome": "Old's Cool Custom Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "SC",
+   "regiao": "Sul",
+   "cidade": "Lages",
+   "local": "Lages",
+   "foto": null,
+   "texto": [
+    "Aparece nas agendas de 2026. Em apuração."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "metal-mania-rock-bar",
+   "nome": "Metal Mania Rock Bar",
+   "tag": "",
+   "status": "fila",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife (PE)",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários. <a href=\"https://www.instagram.com/metalmaniarockbar/\" rel=\"noopener\" target=\"_blank\">@metalmaniarockbar</a>"
+   ],
+   "instagram": {
+    "handle": "@metalmaniarockbar",
+    "url": "https://www.instagram.com/metalmaniarockbar/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "bar-do-bode",
+   "nome": "Bar do Bode",
+   "tag": "",
+   "status": "fila",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "João Pessoa",
+   "local": "João Pessoa (PB) · Centro Histórico",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários. <a href=\"https://www.instagram.com/bardoboderockbar/\" rel=\"noopener\" target=\"_blank\">@bardoboderockbar</a>"
+   ],
+   "instagram": {
+    "handle": "@bardoboderockbar",
+    "url": "https://www.instagram.com/bardoboderockbar/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "do-rock-666",
+   "nome": "Casa do Rock 666",
+   "tag": "",
+   "status": "fila",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Parnamirim",
+   "local": "Parnamirim (RN)",
+   "foto": null,
+   "texto": [
+    "Citada nos comentários. <a href=\"https://www.instagram.com/casadorock666/\" rel=\"noopener\" target=\"_blank\">@casadorock666</a>"
+   ],
+   "instagram": {
+    "handle": "@casadorock666",
+    "url": "https://www.instagram.com/casadorock666/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "brilho-cultural",
+   "nome": "Brilho Cultural",
+   "tag": "",
+   "status": "fila",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Recife (PE)",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "poesis",
+   "nome": "Poesis",
+   "tag": "",
+   "status": "fila",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Recife",
+   "local": "Alto José do Pinho, Recife (PE)",
+   "foto": null,
+   "texto": [
+    "Casa da periferia citada nos comentários. <a href=\"https://www.instagram.com/poesisoficial/\" rel=\"noopener\" target=\"_blank\">@poesisoficial</a>"
+   ],
+   "instagram": {
+    "handle": "@poesisoficial",
+    "url": "https://www.instagram.com/poesisoficial/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "nos-1-por-2-nos-3",
+   "nome": "Nós 1 por 2 Nós 3",
+   "tag": "",
+   "status": "fila",
+   "uf": "PE",
+   "regiao": "Nordeste",
+   "cidade": "Jaboatão dos Guararapes",
+   "local": "Jaboatão dos Guararapes (PE)",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários. <a href=\"https://www.instagram.com/nos1por2nos3/\" rel=\"noopener\" target=\"_blank\">@nos1por2nos3</a>"
+   ],
+   "instagram": {
+    "handle": "@nos1por2nos3",
+    "url": "https://www.instagram.com/nos1por2nos3/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "valhalla-rock-bar",
+   "nome": "Valhalla Rock Bar",
+   "tag": "",
+   "status": "fila",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Mossoró",
+   "local": "Mossoró (RN, interior)",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários. <a href=\"https://www.instagram.com/barvalhallarock/\" rel=\"noopener\" target=\"_blank\">@barvalhallarock</a>"
+   ],
+   "instagram": {
+    "handle": "@barvalhallarock",
+    "url": "https://www.instagram.com/barvalhallarock/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "clubinho-do-nada",
+   "nome": "Clubinho do Nada",
+   "tag": "",
+   "status": "fila",
+   "uf": "PB",
+   "regiao": "Nordeste",
+   "cidade": "Campina Grande",
+   "local": "Campina Grande (PB, interior)",
+   "foto": null,
+   "texto": [
+    "Citado nos comentários. <a href=\"https://www.instagram.com/clubinhodonada/\" rel=\"noopener\" target=\"_blank\">@clubinhodonada</a>"
+   ],
+   "instagram": {
+    "handle": "@clubinhodonada",
+    "url": "https://www.instagram.com/clubinhodonada/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "noise",
+   "nome": "Casa Noise",
+   "tag": "",
+   "status": "fila",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Feira de Santana",
+   "local": "Feira de Santana (BA, interior)",
+   "foto": null,
+   "texto": [],
+   "instagram": {
+    "handle": "@casanoisefsa",
+    "url": "https://www.instagram.com/casanoisefsa/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "anarchy-pub",
+   "nome": "Anarchy Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "CE",
+   "regiao": "Nordeste",
+   "cidade": "Maracanaú",
+   "local": "Maracanaú (CE)",
+   "foto": null,
+   "texto": [],
+   "instagram": {
+    "handle": "@anarchy.pub",
+    "url": "https://www.instagram.com/anarchy.pub/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "whiskritorio-pub",
+   "nome": "Whiskritório Pub",
+   "tag": "",
+   "status": "fila",
+   "uf": "RN",
+   "regiao": "Nordeste",
+   "cidade": "Natal",
+   "local": "Natal (RN)",
+   "foto": null,
+   "texto": [],
+   "instagram": {
+    "handle": "@whiskritoriopub",
+    "url": "https://www.instagram.com/whiskritoriopub/"
+   },
+   "extra": [],
+   "fonte": ""
+  },
+  {
+   "id": "centro-cultural-do-centro",
+   "nome": "Centro Cultural do Centro",
+   "tag": "",
+   "status": "fila",
+   "uf": "PI",
+   "regiao": "Nordeste",
+   "cidade": "Teresina",
+   "local": "Teresina (PI)",
+   "foto": null,
+   "texto": [],
+   "instagram": {
+    "handle": "@centroculturaldocentro",
+    "url": "https://www.instagram.com/centroculturaldocentro/"
+   },
+   "extra": [],
+   "fonte": ""
+  }
+ ]
+}
