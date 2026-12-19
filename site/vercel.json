@@ -29,6 +29,11 @@
       "permanent": false
     },
     {
+      "source": "/defante",
+      "destination": "/materias/defante-lets-go",
+      "permanent": false
+    },
+    {
       "source": "/juntatribo",
       "destination": "/materias/juntatribo",
       "permanent": false
