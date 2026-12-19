@@ -1098,3 +1098,11 @@ a.dir-card:hover .dir-foto img{transform:scale(1.04)}
 .dir-card .dir-corpo{gap:14px;padding:26px 26px 24px}
 .dir-grade{gap:32px}
 @media (max-width:700px){.pg-agenda .ag-show{padding:24px 22px}.pg-agenda .ag-lista,.dir-grade{gap:20px}.ag-foto{margin:-24px -22px 6px}}
+/* Agenda: cards da mesma linha com a mesma altura; o espaço sobra entre as atrações e o local (19/12) */
+.pg-agenda .ag-lista{align-items:stretch}
+.pg-agenda .ag-show{display:flex;flex-direction:column}
+.pg-agenda .ag-show[hidden]{display:none}
+.pg-agenda .ag-show > .rc-pe{margin-top:auto}
+/* Espaço entre linhas de cards: base 80px (Felipe, 19/12); 56px no celular */
+.dir-grade,.dir-dest,.pg-agenda .ag-lista,.materias.lista-materias,.posts.feed-todos{row-gap:80px}
+@media (max-width:700px){.dir-grade,.dir-dest,.pg-agenda .ag-lista,.materias.lista-materias,.posts.feed-todos{row-gap:56px}}
