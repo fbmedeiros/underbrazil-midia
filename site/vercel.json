@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/capista",
+      "destination": "/materias/designers-da-cena",
+      "permanent": false
+    },
+    {
       "source": "/saobento",
       "destination": "/materias/racionais-punk-e-rap",
       "permanent": false
@@ -31,6 +36,11 @@
     {
       "source": "/monstro",
       "destination": "/materias/monstro-discos",
+      "permanent": false
+    },
+    {
+      "source": "/defante",
+      "destination": "/materias/defante-lets-go",
       "permanent": false
     },
     {
@@ -111,6 +121,21 @@
     {
       "source": "/mulamba",
       "destination": "/materias/mulamba-puta",
+      "permanent": false
+    },
+    {
+      "source": "/syang",
+      "destination": "/materias/syang-volta",
+      "permanent": false
+    },
+    {
+      "source": "/nervosa",
+      "destination": "/materias/nervosa-prika-amaral",
+      "permanent": false
+    },
+    {
+      "source": "/cueio",
+      "destination": "/materias/cueio-limao",
       "permanent": false
     },
     {
