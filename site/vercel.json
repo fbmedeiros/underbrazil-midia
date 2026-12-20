@@ -119,6 +119,11 @@
       "permanent": false
     },
     {
+      "source": "/syang",
+      "destination": "/materias/syang-volta",
+      "permanent": false
+    },
+    {
       "source": "/nervosa",
       "destination": "/materias/nervosa-prika-amaral",
       "permanent": false
