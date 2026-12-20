@@ -119,6 +119,11 @@
       "permanent": false
     },
     {
+      "source": "/nervosa",
+      "destination": "/materias/nervosa-prika-amaral",
+      "permanent": false
+    },
+    {
       "source": "/cueio",
       "destination": "/materias/cueio-limao",
       "permanent": false
