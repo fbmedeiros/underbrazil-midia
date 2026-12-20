@@ -119,6 +119,11 @@
       "permanent": false
     },
     {
+      "source": "/cueio",
+      "destination": "/materias/cueio-limao",
+      "permanent": false
+    },
+    {
       "source": "/cachorro",
       "destination": "/materias/cachorro-grande-volta",
       "permanent": false
