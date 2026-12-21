@@ -8,8 +8,11 @@ const UB = {
   newsletterAction: '',
   // Planilha do Google (Apps Script publicado como app da web; Felipe, 08/12): URL que termina em /exec
   newsletterPlanilha: '',
+  // Formulário de /contato: URL /exec de um Apps Script (vazio = abre o e-mail da pessoa já preenchido)
+  contatoEndpoint: 'https://script.google.com/macros/s/AKfycbwU9g2YbivIkrtKVBChgX6dJrV4MCL1Yfdij0TmgAisrNwQvIBbb228MDCykWchIYiw/exec',
+  contatoEmail: 'underbraziloficial@gmail.com',
   // Google Analytics 4: ID de medição (G-XXXXXXXXXX). Vazio = sem Analytics e sem aviso de cookies.
-  ga: '',
+  ga: 'G-TJF2SXKZJ5', // GA4 da conta underbraziloficial (18/12)
 };
 
 document.querySelectorAll('[data-link]').forEach((el) => {
@@ -52,6 +55,30 @@ document.querySelectorAll('form[data-newsletter]').forEach((form) => {
       if (msg) msg.textContent = 'O Radar Semanal abre em breve. Enquanto isso, segue a gente no Instagram.';
     });
   }
+});
+
+// Formulário de contato (/contato, 18/12)
+document.querySelectorAll('form[data-contato]').forEach((form) => {
+  const msg = form.querySelector('.contato-msg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); if (msg) msg.textContent = 'Falta preencher algum campo (e marcar o assunto).'; return; }
+    if (form.site_url && form.site_url.value) return;
+    const v = (n) => ((form[n] && form[n].value) || '').trim();
+    const assunto = (form.querySelector('input[name=assunto]:checked') || {}).value || 'Outros';
+    if (UB.contatoEndpoint) {
+      const d = new URLSearchParams();
+      ['nome', 'email', 'link', 'mensagem'].forEach((n) => d.set(n, v(n)));
+      d.set('assunto', assunto); d.set('pagina', location.pathname);
+      fetch(UB.contatoEndpoint, { method: 'POST', mode: 'no-cors', body: d }).catch(() => {});
+      if (msg) msg.textContent = 'Valeu! Sua mensagem chegou. A gente responde no seu e-mail.';
+      form.reset();
+    } else {
+      const corpo = 'Nome: ' + v('nome') + '\nE-mail: ' + v('email') + '\nInstagram/link: ' + v('link') + '\n\n' + v('mensagem');
+      location.href = 'mailto:' + UB.contatoEmail + '?subject=' + encodeURIComponent('[' + assunto + '] ' + v('nome')) + '&body=' + encodeURIComponent(corpo);
+      if (msg) msg.textContent = 'Abrimos o seu app de e-mail com a mensagem pronta. É só enviar.';
+    }
+  });
 });
 
 document.querySelectorAll('[data-ano]').forEach((el) => { el.textContent = new Date().getFullYear(); });
@@ -328,8 +355,9 @@ if ('IntersectionObserver' in window && !semMovimento) {
     if (/instagram\.com\/p\//.test(href)) return /comentar/.test(txt) ? 'Comentar' : 'Ver';
     if (k === 'instagram') return a.classList.contains('tile') ? 'Ver' : 'Seguir';
     if (/^\/?#/.test(href)) return 'Ir';
-    if (/cappen\.com/.test(href)) return 'Visitar';
-    if (/^\/(p\/|privacidade|regina|versus)/.test(href) || /^https?:/.test(href)) return 'Ler';
+    if (/cappen\.com|instagram\.com\/[^/]+\/?$|google\.com\/maps/.test(href)) return 'Visitar';
+    if (/sympla|shotgun|eventim|ingresso|pixelticket|101tickets/.test(href) || /ingresso/.test(txt)) return 'Comprar';
+    if (/^\/(p\/|materias\/|privacidade|regina|versus)/.test(href) || /^https?:/.test(href)) return 'Ler';
     return 'Ver';
   };
   document.addEventListener('mousemove', (e) => {
@@ -601,32 +629,29 @@ void main(){
 (function(){var fr=document.getElementById('pl-frame');if(!fr)return;var bs=document.querySelectorAll('.pl-lista button');var ab=document.querySelector('#playlists .cab .link');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var id=b.getAttribute('data-pl');fr.src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';fr.title=b.getAttribute('data-nome')+' no Spotify';if(ab){ab.href='https://open.spotify.com/playlist/'+id;ab.removeAttribute('data-link')}})})})();
 
-// Mapa do Rock: filtro por estado (09/12)
-(() => {
-  const sel = document.getElementById('mapa-uf'); if (!sel) return;
-  const secoes = [...document.querySelectorAll('section.regiao')];
-  const regioes = [...document.querySelectorAll('.mapa-regiao')];
-  const vazio = document.querySelector('.mapa-vazio');
-  const nome = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o ? o.textContent.split(' · ')[0] : uf; };
-  const regDe = (uf) => { const o = sel.querySelector(`option[value="${uf}"]`); return o && o.parentElement.label; };
-  function aplica(uf, rolar) {
-    let achou = 0;
-    secoes.forEach((s) => {
-      if (s.dataset.uf) { const v = !uf || s.dataset.uf === uf; s.hidden = !v; if (v) achou++; return; }
-      let n = 0; s.querySelectorAll('li[data-uf]').forEach((li) => { const v = !uf || li.dataset.uf === uf; li.hidden = !v; if (v) n++; });
-      s.hidden = n === 0;
-    });
-    regioes.forEach((r) => { r.hidden = !!uf && r.dataset.reg !== regDe(uf); });
-    if (vazio) { vazio.hidden = !uf || achou > 0; const e = vazio.querySelector('.mapa-vazio-uf'); if (e) e.textContent = nome(uf); }
-    try { const u = new URL(location.href); if (uf) u.searchParams.set('uf', uf); else u.searchParams.delete('uf'); u.hash = ''; history.replaceState(null, '', u); } catch (e) {}
-    if (rolar) document.getElementById('estados').scrollIntoView({ behavior: 'smooth', block: 'start' });
+// Mapa do Rock em diretório (19/12): os filtros levam para a página da região, do estado ou da cidade
+(function(){
+  var f=document.getElementById('filtros');
+  // link antigo do ManyChat (/mapa?uf=SC) e da página antiga: leva para a página do estado
+  if(document.body.classList.contains('pg-mapa')&&location.pathname.replace(/\/$/,'')==='/mapa'){
+    var q=new URLSearchParams(location.search),uf=(q.get('uf')||'').toUpperCase();
+    if(uf){
+      var nomes={AC:'acre',AL:'alagoas',AP:'amapa',AM:'amazonas',BA:'bahia',CE:'ceara',DF:'distrito-federal',ES:'espirito-santo',GO:'goias',MA:'maranhao',MT:'mato-grosso',MS:'mato-grosso-do-sul',MG:'minas-gerais',PA:'para',PB:'paraiba',PR:'parana',PE:'pernambuco',PI:'piaui',RJ:'rio-de-janeiro',RN:'rio-grande-do-norte',RS:'rio-grande-do-sul',RO:'rondonia',RR:'roraima',SC:'santa-catarina',SP:'sao-paulo',SE:'sergipe',TO:'tocantins'};
+      if(nomes[uf]){location.replace('/mapa/'+nomes[uf]+(location.hash||''));return;}}
   }
-  sel.addEventListener('change', () => aplica(sel.value, true));
-  document.querySelectorAll('.dest[data-ir]').forEach((a) => a.addEventListener('click', () => {
-    if (sel.value && sel.value !== a.dataset.ir) { sel.value = a.dataset.ir; aplica(a.dataset.ir, false); }
-  }));
-  let ini = ''; try { ini = (new URL(location.href).searchParams.get('uf') || '').toUpperCase(); } catch (e) {}
-  if (ini && sel.querySelector(`option[value="${ini}"]`)) { sel.value = ini; aplica(ini, false); }
+  if(!f)return;
+  f.querySelectorAll('select[data-mapa-nav]').forEach(function(s){s.addEventListener('change',function(){if(s.value)location.href=s.value+'#filtros';});});
+  var b=f.querySelector('[data-mapa-busca]');if(!b)return;
+  var tira=function(t){return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();};
+  var nada=document.querySelector('.dir-nada');
+  b.addEventListener('input',function(){
+    var v=tira(b.value.trim()),vis=0;
+    document.querySelectorAll('.dir-card,.dir-mini li').forEach(function(c){var ok=!v||tira(c.textContent).indexOf(v)>=0;c.hidden=!ok;if(ok)vis++;});
+    document.querySelectorAll('main.dir .dir-sec').forEach(function(s){var it=s.querySelectorAll('.dir-card,.dir-mini li');if(!it.length)return;var algum=false;it.forEach(function(c){if(!c.hidden)algum=true;});s.hidden=!!v&&!algum;});
+    document.querySelectorAll('main.dir .dir-sec').forEach(function(s){if(!s.querySelector('.dir-card,.dir-mini li'))s.hidden=!!v;});
+    var n=document.querySelector('main.dir .dir-nota');if(n)n.hidden=!!v;
+    if(nada)nada.hidden=!(v&&!vis);
+  });
 })();
 
 // ---------- Agenda (/agenda): some com o que já passou e filtra por estado, cidade, mulheres e fora do eixo ----------
@@ -701,4 +726,58 @@ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function
   const vai = () => { monta(); window.addEventListener('resize', () => { clearTimeout(vai.t); vai.t = setTimeout(monta, 200); }); };
   if (!espera()) vai();
   else { const mo = new MutationObserver(() => { if (!espera()) { mo.disconnect(); setTimeout(vai, 120); } }); mo.observe(d, { attributes: true, attributeFilter: ['class'] }); }
+})();
+
+// Menu no celular (18/12)
+document.querySelectorAll('.menu-btn').forEach((b) => {
+  const d = document.documentElement;
+  const fecha = () => { d.classList.remove('menu-aberto'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Abrir menu'); };
+  b.addEventListener('click', () => {
+    const t = document.querySelector('.topo');
+    if (t) d.style.setProperty('--menu-top', Math.max(0, t.getBoundingClientRect().bottom) + 'px');
+    const aberto = d.classList.toggle('menu-aberto');
+    b.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    b.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+  });
+  document.querySelectorAll('.topo nav a').forEach((a) => a.addEventListener('click', fecha));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecha(); });
+  let y0 = 0;
+  b.addEventListener('click', () => { y0 = window.scrollY; });
+  window.addEventListener('scroll', () => { if (d.classList.contains('menu-aberto') && Math.abs(window.scrollY - y0) > 60) fecha(); }, { passive: true });
+});
+
+/* Celular: botão "Filtrar" fixo no Mapa e na Agenda, abre os filtros por baixo (Felipe, 19/12) */
+(function () {
+  const bar = document.querySelector('.dir-barra');
+  if (!bar) return;
+  const html = document.documentElement;
+  const mq = window.matchMedia('(max-width:820px)');
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'filtro-fab'; btn.setAttribute('aria-label', 'Abrir filtros');
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Filtrar</span>';
+  const fundo = document.createElement('div'); fundo.className = 'filtro-fundo';
+  const ph = document.createElement('div'); ph.className = 'filtro-ph';
+  const cab = document.createElement('div'); cab.className = 'filtro-cab';
+  cab.innerHTML = '<b>Filtrar</b><button type="button" class="filtro-x" aria-label="Fechar filtros">×</button>';
+  const ok = document.createElement('button'); ok.type = 'button'; ok.className = 'filtro-ok'; ok.textContent = 'Ver resultados';
+  const w = bar.querySelector('.wrap') || bar;
+  w.prepend(cab); w.append(ok);
+  bar.before(ph); bar.before(fundo); document.body.append(btn);
+  function abre() { ph.style.height = bar.offsetHeight + 'px'; html.classList.add('filtro-aberto'); }
+  function fecha(rolar) {
+    if (!html.classList.contains('filtro-aberto')) return;
+    html.classList.remove('filtro-aberto'); ph.style.height = '0';
+    if (rolar) { const alvo = document.querySelector('.ag-lista:not([hidden]), .dir'); if (alvo) window.scrollTo({ top: ph.getBoundingClientRect().top + window.scrollY + 1, behavior: 'smooth' }); }
+  }
+  btn.addEventListener('click', abre);
+  fundo.addEventListener('click', () => fecha(false));
+  cab.querySelector('.filtro-x').addEventListener('click', () => fecha(false));
+  ok.addEventListener('click', () => fecha(true));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecha(false); });
+  mq.addEventListener ? mq.addEventListener('change', () => fecha(false)) : 0;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((es) => {
+      es.forEach((e) => { if (!html.classList.contains('filtro-aberto')) html.classList.toggle('filtro-fab-on', !e.isIntersecting && e.boundingClientRect.top < 0); });
+    }).observe(ph.nextElementSibling === bar ? bar : bar);
+  }
 })();

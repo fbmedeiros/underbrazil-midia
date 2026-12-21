@@ -14,29 +14,33 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="pg-agenda">
 <!--TOPO-->
 
-<section class="secao lista-pag agenda-pag">
-  <div class="wrap">
-    <header class="lista-cab"><h1>Agenda</h1><p>Os próximos shows de punk, hardcore e rock underground no Brasil. Só rock, com fonte em todo show. Antes de ir, confira no perfil da casa ou da banda.</p></header>
-    <div class="ag-filtros" id="filtros">
-      <label><span>Estado</span><select id="ag-uf"><!--AGENDA-UF--></select></label>
-      <label><span>Cidade</span><select id="ag-cidade"><option value="">Todas as cidades</option></select></label>
-      <button type="button" class="ag-chip" id="ag-mulheres" aria-pressed="false">Com mulheres no line-up</button>
-      <button type="button" class="ag-chip" id="ag-eixo" aria-pressed="false">Fora do eixo Rio-SP</button>
-    </div>
-    <p class="ag-conta" aria-live="polite"><span id="ag-n"><!--AGENDA-N--></span> shows · atualizada em <!--AGENDA-DATA--></p>
-    <div class="ag-vazio" hidden><p>Nenhum show com esse filtro por enquanto. Sabe de algum? Manda no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p></div>
-    <div class="agenda">
-<!--AGENDA-->
-    </div>
-    <div class="ag-manda">
-      <h2>Seu show não tá aqui?</h2>
-      <p>Manda o cartaz, a data, a cidade e o link do ingresso no Direct do @underbrazil.com.br. Entra show de rock (punk, hardcore, metal, rock alternativo), de banda pequena ou grande, de qualquer canto do Brasil.</p>
-      <p><a class="btn escuro" href="https://ig.me/m/underbrazil.com.br" target="_blank" rel="noopener">Mandar pelo Direct</a> <a class="btn" href="/mapa">Ver o Mapa do Rock</a></p>
-    </div>
+<header class="dir-topo"><div class="wrap">
+<p class="dir-serie">Shows de rock pelo Brasil</p>
+<h1 class="titulo">Agenda</h1>
+<p class="dir-lede">Os próximos shows de punk, hardcore e rock underground no Brasil. Só rock, com fonte em todo show. Antes de ir, confira no perfil da casa ou da banda.</p>
+<ul class="dir-num"><li><span id="ag-n"><!--AGENDA-N--></span> shows</li><li><a href="/mapa">Ver as casas no Mapa do Rock</a></li></ul>
+<p class="dir-atual">Atualizada em <!--AGENDA-DATA--> · Os shows que já passaram saem sozinhos</p>
+</div></header>
+<div class="dir-barra"><div class="wrap">
+  <div class="dir-filtros ag-filtros" id="filtros">
+    <label class="dir-f"><span>Estado</span><select id="ag-uf"><!--AGENDA-UF--></select></label>
+    <label class="dir-f"><span>Cidade</span><select id="ag-cidade"><option value="">Todas as cidades</option></select></label>
+    <div class="dir-f ag-chips"><span>Destaques</span><div><button type="button" class="ag-chip" id="ag-mulheres" aria-pressed="false">Com mulheres no line-up</button><button type="button" class="ag-chip" id="ag-eixo" aria-pressed="false">Fora do eixo Rio-SP</button></div></div>
   </div>
+</div></div>
+<main class="wrap dir agenda-pag">
+  <div class="ag-vazio" hidden><p>Nenhum show com esse filtro por enquanto. Sabe de algum? Manda no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p></div>
+  <div class="agenda">
+<!--AGENDA-->
+  </div>
+</main>
+<section class="fechamento">
+  <h2>Seu show não tá aqui?</h2>
+  <p>Manda o cartaz, a data, a cidade e o link do ingresso no Direct do @underbrazil.com.br. Entra show de rock (punk, hardcore, metal, rock alternativo), de banda pequena ou grande, de qualquer canto do Brasil.</p>
+  <a class="btn escuro" href="https://ig.me/m/underbrazil.com.br" target="_blank" rel="noopener">Mandar pelo Direct</a>
 </section>
 
 <!--RODAPE-->
