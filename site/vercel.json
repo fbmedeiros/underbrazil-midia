@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/streetbulldogs",
+      "destination": "/materias/street-bulldogs",
+      "permanent": false
+    },
+    {
       "source": "/blindpigs",
       "destination": "/materias/blind-pigs",
       "permanent": false
