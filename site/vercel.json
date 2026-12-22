@@ -1,0 +1,407 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/flicts",
+      "destination": "/materias/flicts",
+      "permanent": false
+    },
+    {
+      "source": "/fitas",
+      "destination": "/materias/gabriel-thomaz",
+      "permanent": false
+    },
+    {
+      "source": "/streetbulldogs",
+      "destination": "/materias/street-bulldogs",
+      "permanent": false
+    },
+    {
+      "source": "/blindpigs",
+      "destination": "/materias/blind-pigs",
+      "permanent": false
+    },
+    {
+      "source": "/capista",
+      "destination": "/materias/designers-da-cena",
+      "permanent": false
+    },
+    {
+      "source": "/saobento",
+      "destination": "/materias/racionais-punk-e-rap",
+      "permanent": false
+    },
+    {
+      "source": "/polifonia",
+      "destination": "/materias/polifonia",
+      "permanent": false
+    },
+    {
+      "source": "/baratos",
+      "destination": "/materias/baratos-afins",
+      "permanent": false
+    },
+    {
+      "source": "/hardcore",
+      "destination": "/materias/o-hardcore-esta-vivo",
+      "permanent": false
+    },
+    {
+      "source": "/recusa",
+      "destination": "/materias/point-of-no-return",
+      "permanent": false
+    },
+    {
+      "source": "/monstro",
+      "destination": "/materias/monstro-discos",
+      "permanent": false
+    },
+    {
+      "source": "/defante",
+      "destination": "/materias/defante-lets-go",
+      "permanent": false
+    },
+    {
+      "source": "/juntatribo",
+      "destination": "/materias/juntatribo",
+      "permanent": false
+    },
+    {
+      "source": "/kaos",
+      "destination": "/materias/klitores-kaos",
+      "permanent": false
+    },
+    {
+      "source": "/3d",
+      "destination": "/materias/3d-pioneiras",
+      "permanent": false
+    },
+    {
+      "source": "/restos",
+      "destination": "/materias/restos-de-nada",
+      "permanent": false
+    },
+    {
+      "source": "/parou",
+      "destination": "/materias/parou-no-tempo-bandas-novas",
+      "permanent": false
+    },
+    {
+      "source": "/acustico",
+      "destination": "/materias/titas-acustico-30",
+      "permanent": false
+    },
+    {
+      "source": "/lona",
+      "destination": "/materias/circo-voador-lona",
+      "permanent": false
+    },
+    {
+      "source": "/caramelas",
+      "destination": "/materias/as-caramelas",
+      "permanent": false
+    },
+    {
+      "source": "/abril",
+      "destination": "/materias/abril-pro-rock",
+      "permanent": false
+    },
+    {
+      "source": "/censor",
+      "destination": "/materias/ratos-de-porao-censura",
+      "permanent": false
+    },
+    {
+      "source": "/drenna",
+      "destination": "/materias/drenna",
+      "permanent": false
+    },
+    {
+      "source": "/pinups",
+      "destination": "/materias/pin-ups-ale-briganti",
+      "permanent": false
+    },
+    {
+      "source": "/grrrl",
+      "destination": "/materias/bulimia-riot-grrrl",
+      "permanent": false
+    },
+    {
+      "source": "/deadfish",
+      "destination": "/materias/dead-fish-natal-hangar-110",
+      "permanent": false
+    },
+    {
+      "source": "/karen",
+      "destination": "/materias/karen-dio-hopeless",
+      "permanent": false
+    },
+    {
+      "source": "/mulamba",
+      "destination": "/materias/mulamba-puta",
+      "permanent": false
+    },
+    {
+      "source": "/syang",
+      "destination": "/materias/syang-volta",
+      "permanent": false
+    },
+    {
+      "source": "/nervosa",
+      "destination": "/materias/nervosa-prika-amaral",
+      "permanent": false
+    },
+    {
+      "source": "/cueio",
+      "destination": "/materias/cueio-limao",
+      "permanent": false
+    },
+    {
+      "source": "/cachorro",
+      "destination": "/materias/cachorro-grande-volta",
+      "permanent": false
+    },
+    {
+      "source": "/posse",
+      "destination": "/materias/rock-na-posse",
+      "permanent": false
+    },
+    {
+      "source": "/horadorock",
+      "destination": "/materias/hora-do-rock-salvador",
+      "permanent": false
+    },
+    {
+      "source": "/1997",
+      "destination": "/materias/discos-1997-30-anos",
+      "permanent": false
+    },
+    {
+      "source": "/fistt",
+      "destination": "/materias/fistt-jundiai",
+      "permanent": false
+    },
+    {
+      "source": "/larissa",
+      "destination": "/materias/larissa-luz",
+      "permanent": false
+    },
+    {
+      "source": "/thrice",
+      "destination": "/materias/thrice-quem-abre",
+      "permanent": false
+    },
+    {
+      "source": "/abertura",
+      "destination": "/materias/alanis-quem-abre",
+      "permanent": false
+    },
+    {
+      "source": "/destrava",
+      "destination": "/materias/paralisia-musical-30-bandas",
+      "permanent": false
+    },
+    {
+      "source": "/fandom",
+      "destination": "/materias/fandom-army-taticas",
+      "permanent": false
+    },
+    {
+      "source": "/vange",
+      "destination": "/materias/vange-leonel",
+      "permanent": false
+    },
+    {
+      "source": "/ocupar",
+      "destination": "/materias/pitty-ativista",
+      "permanent": false
+    },
+    {
+      "source": "/pense",
+      "destination": "/materias/pense-casa-natura",
+      "permanent": false
+    },
+    {
+      "source": "/santos",
+      "destination": "/materias/santos-california",
+      "permanent": false
+    },
+    {
+      "source": "/rancore",
+      "destination": "/materias/rancore-brio",
+      "permanent": false
+    },
+    {
+      "source": "/credito",
+      "destination": "/materias/thiago-calvino-credito",
+      "permanent": false
+    },
+    {
+      "source": "/setlist",
+      "destination": "/materias/nxzero-setlist",
+      "permanent": false
+    },
+    {
+      "source": "/charlie",
+      "destination": "/materias/charlie-brown-jr-demo",
+      "permanent": false
+    },
+    {
+      "source": "/eskrota",
+      "destination": "/materias/eskrota",
+      "permanent": false
+    },
+    {
+      "source": "/insulto",
+      "destination": "/materias/matanza-arte-do-insulto",
+      "permanent": false
+    },
+    {
+      "source": "/gloria",
+      "destination": "/materias/gloria-rock-in-rio-2011",
+      "permanent": false
+    },
+    {
+      "source": "/colera",
+      "destination": "/materias/colera-europa-1987",
+      "permanent": false
+    },
+    {
+      "source": "/egoeris",
+      "destination": "/materias/ego-eris",
+      "permanent": false
+    },
+    {
+      "source": "/pantera",
+      "destination": "/materias/black-pantera",
+      "permanent": false
+    },
+    {
+      "source": "/megazord",
+      "destination": "/materias/megazord",
+      "permanent": false
+    },
+    {
+      "source": "/skeep",
+      "destination": "/materias/the-skeep",
+      "permanent": false
+    },
+    {
+      "source": "/armas",
+      "destination": "/materias/mercenarias",
+      "permanent": false
+    },
+    {
+      "source": "/psica",
+      "destination": "/materias/festival-psica-2026",
+      "permanent": false
+    },
+    {
+      "source": "/regina",
+      "destination": "/materias/cpm22-a-alguns-quilometros",
+      "permanent": false
+    },
+    {
+      "source": "/versus",
+      "destination": "/materias/sugar-kane-vs-zander",
+      "permanent": false
+    },
+    {
+      "source": "/chiclete",
+      "destination": "/materias/bubblegum-punk-brasil",
+      "permanent": false
+    },
+    {
+      "source": "/p/mapa-do-rock",
+      "destination": "/mapa",
+      "permanent": false
+    },
+    {
+      "source": "/mandrake",
+      "destination": "/materias/mc-taya-metal-mandrake",
+      "permanent": false
+    },
+    {
+      "source": "/novageracao",
+      "destination": "/materias/nova-geracao-5-bandas",
+      "permanent": false
+    },
+    {
+      "source": "/sheik",
+      "destination": "/materias/china-devotos-sheik-tosado",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/materias/fresno-o-acaso-do-erro",
+      "permanent": false
+    },
+    {
+      "source": "/hateen",
+      "destination": "/materias/hateen",
+      "permanent": false
+    },
+    {
+      "source": "/clemente",
+      "destination": "/materias/clemente-inocentes",
+      "permanent": false
+    },
+    {
+      "source": "/ggg",
+      "destination": "/materias/giovanna-moraes",
+      "permanent": false
+    },
+    {
+      "source": "/vj",
+      "destination": "/materias/time-de-ouro-mtv-parte-2",
+      "permanent": false
+    },
+    {
+      "source": "/mtv",
+      "destination": "/materias/time-de-ouro-mtv",
+      "permanent": false
+    },
+    {
+      "source": "/skatalites",
+      "destination": "/materias/skatalites",
+      "permanent": false
+    },
+    {
+      "source": "/gritando",
+      "destination": "/materias/gritando-hc",
+      "permanent": false
+    },
+    {
+      "source": "/mangue",
+      "destination": "/materias/manguebeat",
+      "permanent": false
+    },
+    {
+      "source": "/europa",
+      "destination": "/materias/punk-rock-holiday-2027",
+      "permanent": false
+    },
+    {
+      "source": "/p/mapa-punk-nordeste",
+      "destination": "/mapa",
+      "permanent": true
+    },
+    {
+      "source": "/veto",
+      "destination": "/materias/garotos-podres-censura",
+      "permanent": false
+    },
+    {
+      "source": "/crypta",
+      "destination": "/materias/crypta",
+      "permanent": false
+    },
+    {
+      "source": "/p/:slug",
+      "destination": "/materias/:slug",
+      "permanent": true
+    }
+  ]
+}
