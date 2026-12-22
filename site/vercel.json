@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/flicts",
+      "destination": "/materias/flicts",
+      "permanent": false
+    },
+    {
       "source": "/fitas",
       "destination": "/materias/gabriel-thomaz",
       "permanent": false
