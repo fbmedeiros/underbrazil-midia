@@ -144,6 +144,11 @@
       "permanent": false
     },
     {
+      "source": "/charlotte",
+      "destination": "/materias/charlotte-matou-um-cara",
+      "permanent": false
+    },
+    {
       "source": "/syang",
       "destination": "/materias/syang-volta",
       "permanent": false
