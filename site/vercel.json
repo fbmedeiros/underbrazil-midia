@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/fitas",
+      "destination": "/materias/gabriel-thomaz",
+      "permanent": false
+    },
+    {
       "source": "/streetbulldogs",
       "destination": "/materias/street-bulldogs",
       "permanent": false
