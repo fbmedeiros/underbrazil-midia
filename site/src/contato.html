@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato · UnderBrazil</title>
+<meta name="description" content="Fale com a UnderBrazil: assessoria de imprensa e releases, collabs e parcerias, pautas, bandas e histórias da cena.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.contato-form{display:grid;gap:36px;max-width:640px}
+.contato-form label.campo{display:grid;gap:12px;font:600 14px Inter}
+.contato-form input[type=text],.contato-form input[type=email],.contato-form select,.contato-form textarea{font:400 16px Inter;padding:13px 14px;border:2px solid #111;border-radius:0;background:#fff;color:#111;width:100%;box-sizing:border-box}
+.contato-form textarea{min-height:170px;resize:vertical}
+.assuntos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;border:0;padding:0;margin:0}
+.assuntos legend{font:600 14px Inter;margin-bottom:14px}
+.assuntos label{display:flex;gap:10px;align-items:flex-start;border:2px solid #111;padding:16px 18px;cursor:pointer;font:500 14px/1.35 Inter;background:#fff}
+.assuntos label small{display:block;color:#6b665e;font-weight:400;margin-top:2px}
+.assuntos input{accent-color:#111;margin-top:3px;flex:none}
+.assuntos label:has(input:checked){background:var(--amarelo)}
+.contato-form .consent{color:#55504a;max-width:none}
+.contato-form .consent a{color:#111}
+.contato-form button{justify-self:start;font:700 16px Inter;padding:14px 26px;background:#111;color:#fff;border:0;cursor:pointer}
+.contato-msg{font:500 15px Inter;min-height:22px}
+.contato-direto{margin-top:28px;font-size:15px;color:#55504a}
+@media (max-width:620px){.assuntos{grid-template-columns:1fr}}
+</style>
+<style>.mat-cab.pagina{padding-top:120px}@media (max-width:820px){.mat-cab.pagina{padding-top:150px}}</style>
+</head>
+<body>
+<!--TOPO-->
+<header class="mat-cab pagina">
+  <div class="secao-nome">UnderBrazil</div>
+  <h1>Fala com a gente</h1>
+  <p class="fina">Release, collab, pauta ou aquela história que ninguém contou ainda. Escolhe o assunto e manda: a gente lê tudo.</p>
+</header>
+<article class="corpo">
+  <form class="contato-form" data-contato novalidate>
+    <fieldset class="assuntos">
+      <legend>Sobre o que é?</legend>
+      <label><input type="radio" name="assunto" value="Assessoria de imprensa e releases" required><span>Assessoria e releases<small>Lançamento, show, turnê, clipe</small></span></label>
+      <label><input type="radio" name="assunto" value="Collab e parcerias"><span>Collab e parcerias<small>Post em collab, festival, marca, mídia</small></span></label>
+      <label><input type="radio" name="assunto" value="Pauta, banda ou história"><span>Pauta, banda ou história<small>Indique uma banda, uma casa, um fato</small></span></label>
+      <label><input type="radio" name="assunto" value="Outros"><span>Outros<small>Correção, dúvida, qualquer coisa</small></span></label>
+    </fieldset>
+    <label class="campo">Seu nome<input type="text" name="nome" required autocomplete="name"></label>
+    <label class="campo">Seu e-mail<input type="email" name="email" required autocomplete="email"></label>
+    <label class="campo">Instagram ou link (opcional)<input type="text" name="link" placeholder="@suabanda, Spotify, drive com fotos..."></label>
+    <label class="campo">Mensagem<textarea name="mensagem" required></textarea></label>
+    <input type="text" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <label class="consent"><input type="checkbox" name="consentimento" required><span>Autorizo a UnderBrazil a usar meu nome e e-mail só para responder este contato, como explica a <a href="/privacidade">Política de Privacidade</a>.</span></label>
+    <button type="submit">Enviar →</button>
+    <div class="contato-msg" role="status"></div>
+  </form>
+  <p class="contato-direto">Prefere direto? Escreve para <a href="mailto:underbraziloficial@gmail.com">underbraziloficial@gmail.com</a> ou manda DM no <a data-link="instagram">@underbrazil.com.br</a>.</p>
+</article>
+<div style="height:48px"></div>
+<!--RODAPE-->
+</body>
+</html>
