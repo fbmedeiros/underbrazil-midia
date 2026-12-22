@@ -56,8 +56,14 @@
    ]
   },
   "Sudeste": {
-   "nota": "Última atualização: 19 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
-   "botoes": []
+   "nota": "Última atualização: 22 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "botoes": [
+    {
+     "txt": "Ver o Rio de Janeiro no Instagram",
+     "url": "https://www.instagram.com/p/DhQHvLWjT0s/",
+     "escuro": true
+    }
+   ]
   }
  },
  "destaques": [
