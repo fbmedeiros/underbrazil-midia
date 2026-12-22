@@ -124,6 +124,11 @@
       "permanent": false
     },
     {
+      "source": "/camp",
+      "destination": "/materias/flavia-biggs-girls-rock-camp",
+      "permanent": false
+    },
+    {
       "source": "/grrrl",
       "destination": "/materias/bulimia-riot-grrrl",
       "permanent": false
