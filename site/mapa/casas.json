@@ -77,7 +77,7 @@
    }
   },
   "Centro-Oeste": {
-   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon e Shiva (Goiânia) e Black Sabbar (Anápolis), além de palcos de rua, porões e uma casa em Rio Verde. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Catalão, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon, Shiva e Toca da Onça, em Goiânia, além de palcos de rua, porões e uma casa em Catalão. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Anápolis, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
    "botoes": []
   }
  },
@@ -2862,11 +2862,11 @@
    "local": "Goiânia · Rua 83, 471, Setor Sul",
    "foto": {
     "src": "/assets/img/mapa-zona-pub.jpg",
-    "alt": "Hellbenders tocando no meio do público no Zona Pub",
-    "w": "1000",
-    "h": "667",
+    "alt": "Vocalista e guitarrista da Hellbenders no palco do Zona Pub",
+    "w": "1200",
+    "h": "800",
     "legenda": "Hellbenders no Zona Pub, em dezembro de 2026. Foto: Alberto Loiola",
-    "pos": "50% 30%"
+    "pos": "50% 20%"
    },
    "texto": [
     "Era o Júpiter 9. Em março de 2026, a casa reabriu com nome novo e um show de Hellbenders e Despenca, duas bandas goianas.",
@@ -2936,10 +2936,38 @@
    "fonte": "Perfil da casa; perfil da banda"
   },
   {
-   "id": "black-sabbar",
-   "nome": "Black Sabbar",
+   "id": "toca-da-onca",
+   "nome": "Toca da Onça",
    "tag": "Top 5",
    "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Praça José Ximenes, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-toca-da-onca.jpg",
+    "alt": "Abajur Always On ao vivo na Toca da Onça",
+    "w": "1200",
+    "h": "800",
+    "legenda": "Abajur Always On na Toca da Onça, em dezembro de 2026. Foto: Starrk Photos",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "O boteco da Praça José Ximenes se apresenta como \"rango, viola e rock'n'roll\" e abre a porta para o Ocupem as Ruas, evento punk de graça.",
+    "Em 20 de dezembro de 2026, a 20ª edição teve maioria de mulheres nas atrações, com Abajur Always On e Sara Linhares."
+   ],
+   "instagram": {
+    "handle": "@tocadaonca_centro",
+    "url": "https://www.instagram.com/tocadaonca_centro/"
+   },
+   "extra": [],
+   "fonte": "Instagram do Ocupem as Ruas, da Abajur Always On e da casa (dez. de 2026)"
+  },
+  {
+   "id": "black-sabbar",
+   "nome": "Black Sabbar",
+   "tag": "",
+   "status": "fechou",
    "uf": "GO",
    "regiao": "Centro-Oeste",
    "cidade": "Anápolis",
@@ -2953,15 +2981,16 @@
     "pos": "50% 40%"
    },
    "texto": [
-    "O bar do Eneuses tem parede rabiscada, clássico dos anos 80 no som e porão aberto para banda de hardcore e metal.",
-    "Em julho de 2026, o porão recebeu o Empire de Mu, banda de metal que veio do Canadá com a vocalista Arianne Fleury."
+    "O bar do Eneuses tinha parede rabiscada, clássico dos anos 80 no som e porão aberto para banda de hardcore e metal.",
+    "Em julho de 2026, o porão recebeu o Empire de Mu, banda de metal que veio do Canadá com a vocalista Arianne Fleury.",
+    "Em outubro de 2026, a casa se despediu do endereço com um karaokê e avisou que logo haverá outro."
    ],
    "instagram": {
     "handle": "@blacksabbar",
     "url": "https://www.instagram.com/blacksabbar/"
    },
    "extra": [],
-   "fonte": "Portal 6 (22/02/2022); agenda da casa"
+   "fonte": "Portal 6 (22/02/2022); Instagram da casa (06/10/2026)"
   },
   {
    "id": "bolshoi-pub",
@@ -3074,11 +3103,11 @@
    "local": "Goiânia · Centro",
    "foto": null,
    "texto": [
-    "O beco grafitado do Centro recebe o Ocupem as Ruas, com punk de graça."
+    "O beco grafitado do Centro já foi palco do Festival Beco, com música e grafite."
    ],
    "instagram": null,
    "extra": [],
-   "fonte": "Divulgação do evento"
+   "fonte": "Mais Goiás"
   },
   {
    "id": "bar-da-tia",
@@ -3141,15 +3170,18 @@
    "status": "aberta",
    "uf": "GO",
    "regiao": "Centro-Oeste",
-   "cidade": "Rio Verde",
-   "local": "Rio Verde · Rua 29, 756, Alto da Boa Vista",
+   "cidade": "Catalão",
+   "local": "Catalão · Rua 29, 756, Alto da Boa Vista",
    "foto": null,
    "texto": [
-    "O rock do sudoeste goiano, no Alto da Boa Vista."
+    "Palco das bandas de Catalão. Em dezembro de 2026, recebeu a Vortex e a Old Black Capivaras."
    ],
-   "instagram": null,
+   "instagram": {
+    "handle": "@ovelha_negra_rock_bar",
+    "url": "https://www.instagram.com/ovelha_negra_rock_bar/"
+   },
    "extra": [],
-   "fonte": "Agenda da casa"
+   "fonte": "Instagram das bandas Vortex, Old Black Capivaras e Os Guelinhas (nov. e dez. de 2026)"
   },
   {
    "id": "diablo-pub",
