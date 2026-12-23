@@ -14,6 +14,11 @@
       "permanent": false
     },
     {
+      "source": "/dibob",
+      "destination": "/materias/dibob",
+      "permanent": false
+    },
+    {
       "source": "/streetbulldogs",
       "destination": "/materias/street-bulldogs",
       "permanent": false
