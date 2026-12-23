@@ -61,14 +61,20 @@
    ]
   },
   "Sudeste": {
-   "nota": "Última atualização: 22 de dezembro de 2026. O Sudeste começa pelo Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca.",
+   "nota": "Última atualização: 23 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
    "botoes": [
     {
      "txt": "Ver o Rio de Janeiro no Instagram",
      "url": "https://www.instagram.com/p/DhQHvLWjT0s/",
      "escuro": true
     }
-   ]
+   ],
+   "estados": {
+    "MG": {
+     "nota": "São 17 casas em 10 cidades, do Triângulo à Zona da Mata. Para começar: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora). Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
   },
   "Centro-Oeste": {
    "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon e Shiva (Goiânia) e Black Sabbar (Anápolis), além de palcos de rua, porões e uma casa em Rio Verde. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Catalão, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
@@ -2439,6 +2445,383 @@
    },
    "extra": [],
    "fonte": "Flyer do Festival Imaginário (junho de 2026)"
+  },
+  {
+   "id": "garajao",
+   "nome": "Garajão",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Ipatinga",
+   "local": "Ipatinga · Av. Zita de Oliveira, 346, Novo Centro",
+   "foto": {
+    "src": "/assets/img/mapa-garajao.jpg",
+    "alt": "Banda tocando sob luz vermelha, com o público colado no palco do Garajão",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Festa de 19 anos do Garajão, em setembro de 2026. Foto: Angélica Luz",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "São 4 palcos em 3 ambientes, no Vale do Aço, na cidade da Usiminas.",
+    "Em setembro de 2026, a festa de 19 anos teve 12 bandas no cartaz, com o Black Pantera, de Uberaba."
+   ],
+   "instagram": {
+    "handle": "@garajao",
+    "url": "https://www.instagram.com/garajao/"
+   },
+   "extra": [],
+   "fonte": "Socialyte (aniversário do Garajão); perfil da casa"
+  },
+  {
+   "id": "a-obra",
+   "nome": "A Obra",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · R. Rio Grande do Norte, 1168, Savassi",
+   "foto": {
+    "src": "/assets/img/mapa-a-obra.jpg",
+    "alt": "Banda Operação Comdor tocando no palco do porão da Obra",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Operação Comdor na Obra, por volta de 2004. Foto: reprodução / Operação Comdor",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Os sócios tocavam na banda punk Os Meldas e não achavam onde se apresentar. Em 1997, abriram o próprio palco, num porão para 200 pessoas.",
+    "29 anos depois, a casa segue no mesmo porão. Até os japoneses do Guitar Wolf já tocaram lá."
+   ],
+   "instagram": {
+    "handle": "@aobrabh",
+    "url": "https://www.instagram.com/aobrabh/"
+   },
+   "extra": [],
+   "fonte": "O Tempo (29 anos e história da casa); Estado de Minas; Uai"
+  },
+  {
+   "id": "caverna-rock-pub",
+   "nome": "Caverna Rock Pub",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · R. dos Tupis, 1448, Barro Preto",
+   "foto": {
+    "src": "/assets/img/mapa-caverna-rock-pub.jpg",
+    "alt": "Trio tocando no palco da Caverna Rock Pub",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Palco da Caverna, em 2026. Foto: reprodução / No Gods No Master of Puppets",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O endereço era do Stonehenge, que fechou na pandemia depois de 21 anos. Em 2022, a Caverna abriu ali e o som voltou.",
+    "The Casualties e Immolation já passaram pela casa. Em 17 de janeiro de 2027, é a vez do Hellripper, da Escócia."
+   ],
+   "instagram": {
+    "handle": "@cavernarockpub",
+    "url": "https://www.instagram.com/cavernarockpub/"
+   },
+   "extra": [],
+   "fonte": "Bside Map; Travel2Concert; Songkick"
+  },
+  {
+   "id": "laboratorio-96",
+   "nome": "Laboratório 96",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Uberaba",
+   "local": "Uberaba · Praça Comendador Quintino, 144",
+   "foto": {
+    "src": "/assets/img/mapa-laboratorio-96.jpg",
+    "alt": "Público de braços erguidos diante da banda Celulites no Laboratório 96",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Celulites no Laboratório 96, em dezembro de 2026. Imagem: 0vitormota_",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Duas mulheres LGBTQIAPN+, Leticia Rezende e Bruna Buzollo, abriram a casa em 2016. Já são 10 anos e mais de 300 shows.",
+    "Em dezembro de 2026, a banda Celulites lançou o primeiro disco lá."
+   ],
+   "instagram": {
+    "handle": "@espacolaboratorio96",
+    "url": "https://www.instagram.com/espacolaboratorio96/"
+   },
+   "extra": [],
+   "fonte": "Zebu na Rede (10 anos do Lab 96); site da casa"
+  },
+  {
+   "id": "cultural-bar",
+   "nome": "Cultural Bar",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Juiz de Fora",
+   "local": "Juiz de Fora · Av. Eugênio do Nascimento, 815, Aeroporto",
+   "foto": {
+    "src": "/assets/img/mapa-cultural-bar.jpg",
+    "alt": "Pista cheia e palco do Cultural Bar vistos do mezanino",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Cultural Bar, em julho de 2026. Foto: Fabi Andrade",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "A Nervosa tocou lá em setembro de 2026. Antes dela, vieram Crypta, Dead Fish e a turnê de despedida do Sepultura.",
+    "Em 2025, a casa mudou de endereço e o fundador voltou: Marcelo Panisset, do Eminência Parda."
+   ],
+   "instagram": {
+    "handle": "@culturalbar",
+    "url": "https://www.instagram.com/culturalbar/"
+   },
+   "extra": [],
+   "fonte": "Tribuna de Minas; Setlist.fm; Toca Onde"
+  },
+  {
+   "id": "autentica",
+   "nome": "Autêntica",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · R. Álvares Maciel, 312, Santa Efigênia",
+   "foto": null,
+   "texto": [
+    "Ocupa o antigo Cine Santa Efigênia. Já recebeu o Black Flag."
+   ],
+   "instagram": {
+    "handle": "@autentica.bh",
+    "url": "https://www.instagram.com/autentica.bh/"
+   },
+   "extra": [],
+   "fonte": "O Tempo; Songkick"
+  },
+  {
+   "id": "garage-do-neidson",
+   "nome": "Garage do Neidson",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · R. Salvador Pirri, 23, Milionários",
+   "foto": null,
+   "texto": [
+    "Palco do metal na região do Barreiro e casa do Barreiro Metal Fest, que chegou à 5ª edição em agosto de 2026."
+   ],
+   "instagram": {
+    "handle": "@garagedoneidson",
+    "url": "https://www.instagram.com/garagedoneidson/"
+   },
+   "extra": [],
+   "fonte": "War Metal"
+  },
+  {
+   "id": "mister-rock",
+   "nome": "Mister Rock",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · Av. Tereza Cristina, 295, Prado",
+   "foto": null,
+   "texto": [
+    "Recebe Ratos de Porão e Hirax em 30 de janeiro de 2027."
+   ],
+   "instagram": {
+    "handle": "@misterrockbar",
+    "url": "https://www.instagram.com/misterrockbar/"
+   },
+   "extra": [],
+   "fonte": "Travel2Concert"
+  },
+  {
+   "id": "casa-tortuga",
+   "nome": "Casa Tortuga",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · R. Rodrigues Caldas, 714, Santo Agostinho",
+   "foto": null,
+   "texto": [
+    "Abriu em setembro de 2025. Em abril de 2026, The Mönic, Bertha Lutz e Instance tocaram na noite Não Tem Banda com Mina."
+   ],
+   "instagram": {
+    "handle": "@casatortugabh",
+    "url": "https://www.instagram.com/casatortugabh/"
+   },
+   "extra": [],
+   "fonte": "Sympla (abertura da casa); Shotgun"
+  },
+  {
+   "id": "underground-black-pub",
+   "nome": "Underground Black Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Belo Horizonte",
+   "local": "Belo Horizonte · Av. Itaú, 540, Dom Cabral",
+   "foto": null,
+   "texto": [
+    "Rock clássico e sinuca, atrás da PUC Minas."
+   ],
+   "instagram": {
+    "handle": "@undergroundblackpub",
+    "url": "https://www.instagram.com/undergroundblackpub/"
+   },
+   "extra": [],
+   "fonte": "Uai; Itatiaia"
+  },
+  {
+   "id": "hope-music-bar",
+   "nome": "Hope Music Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Betim",
+   "local": "Betim · R. Professor Osvaldo Franco, 12, Centro",
+   "foto": null,
+   "texto": [
+    "Fez 12 anos em agosto de 2026, com palco na rua."
+   ],
+   "instagram": {
+    "handle": "@hopemusicbar.betim",
+    "url": "https://www.instagram.com/hopemusicbar.betim/"
+   },
+   "extra": [],
+   "fonte": "Portal Agita; Sympla"
+  },
+  {
+   "id": "uberbrau",
+   "nome": "Überbräu",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Uberlândia",
+   "local": "Uberlândia · Av. Espanha, 391 (fábrica)",
+   "foto": null,
+   "texto": [
+    "Metal dentro da cervejaria: Aeternus, da Noruega, e Centinex, da Suécia, vieram em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@uberbraucervejaria",
+    "url": "https://www.instagram.com/uberbraucervejaria/"
+   },
+   "extra": [],
+   "fonte": "Sympla; Tumba Productions"
+  },
+  {
+   "id": "kaos-pub",
+   "nome": "Kaos Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Uberlândia",
+   "local": "Uberlândia · Av. Espanha, 572, Tibery",
+   "foto": null,
+   "texto": [
+    "Palco do hardcore: o Pense já passou por lá, em novembro de 2024."
+   ],
+   "instagram": {
+    "handle": "@k4os.pub",
+    "url": "https://www.instagram.com/k4os.pub/"
+   },
+   "extra": [],
+   "fonte": "Sympla; Uberground"
+  },
+  {
+   "id": "woodstock-bar-sete-lagoas",
+   "nome": "Woodstock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Sete Lagoas",
+   "local": "Sete Lagoas · R. Equador, 1500, Progresso",
+   "foto": null,
+   "texto": [
+    "Fez o Rock é Delas na semana do 8 de março de 2026, com a Monazzure."
+   ],
+   "instagram": {
+    "handle": "@woodstockbar7l",
+    "url": "https://www.instagram.com/woodstockbar7l/"
+   },
+   "extra": [],
+   "fonte": "SeteLagoas.com.br"
+  },
+  {
+   "id": "dinos-rock-bar",
+   "nome": "Dinos Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Coronel Fabriciano",
+   "local": "Coronel Fabriciano · R. Angélica, 103",
+   "foto": null,
+   "texto": [
+    "Recebeu os 20 anos do coletivo Sins Underground, em março de 2025."
+   ],
+   "instagram": {
+    "handle": "@dinosrockbar",
+    "url": "https://www.instagram.com/dinosrockbar/"
+   },
+   "extra": [],
+   "fonte": "Sympla (Sins Underground Fest)"
+  },
+  {
+   "id": "seven-beer",
+   "nome": "Seven Beer",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Conselheiro Lafaiete",
+   "local": "Conselheiro Lafaiete · R. Allex Milagre, 17, Galpão 17, Ouro Verde",
+   "foto": null,
+   "texto": [
+    "Casa do 23º Rising Metal Fest, em outubro de 2026."
+   ],
+   "instagram": {
+    "handle": "@sevenbeercl",
+    "url": "https://www.instagram.com/sevenbeercl/"
+   },
+   "extra": [],
+   "fonte": "Evento ON; Guia Bio"
+  },
+  {
+   "id": "war-pigs-rock-bar",
+   "nome": "War Pigs Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "MG",
+   "regiao": "Sudeste",
+   "cidade": "Montes Claros",
+   "local": "Montes Claros · Av. Mestra Fininha, 1054",
+   "foto": null,
+   "texto": [
+    "O bar da Casa do Rock de Moc, no Norte de Minas."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Comida di Buteco; Articket"
   },
   {
    "id": "martim-cerere",
