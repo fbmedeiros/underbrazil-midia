@@ -49,9 +49,14 @@
    "nota": "Última atualização: 23 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz.",
    "botoes": [
     {
+     "txt": "Ver o Rio Grande do Sul no Instagram",
+     "url": "https://www.instagram.com/p/DhS6OgflyKc/",
+     "escuro": true
+    },
+    {
      "txt": "Ver Santa Catarina no Instagram",
      "url": "https://www.instagram.com/p/DhGSffOiL8b/",
-     "escuro": true
+     "escuro": false
     }
    ]
   },
@@ -1659,15 +1664,15 @@
    "cidade": "Sapucaia do Sul",
    "local": "Sapucaia do Sul · Rua Leônidas de Souza, 891",
    "foto": {
-    "src": "/assets/img/mapa-trilha.jpg",
-    "alt": "Banda toca no palco externo da Trilha, com o público na frente",
-    "w": "1400",
-    "h": "933",
-    "legenda": "Show na Trilha Hub Cultural. Foto: Tiago Werner / divulgação",
-    "pos": "60% 50%"
+    "src": "/assets/img/mapa-trilha.jpg?v=2",
+    "alt": "Banda ao vivo no palco da Trilha, embaixo do letreiro da casa",
+    "w": "1200",
+    "h": "1200",
+    "legenda": "Show na Trilha Hub Cultural. Foto: Amanda Martins",
+    "pos": "50% 25%"
    },
    "texto": [
-    "Desde 2018, bandas da região metropolitana ensaiam, gravam e tocam aqui. Em 9 de julho de 2026, um incêndio destruiu o estúdio e o equipamento, sem deixar feridos. A cena se juntou no festival gratuito SOS Trilha, em setembro, com Marcelo Gross, da Cachorro Grande, no line-up. A casa voltou a receber shows: em novembro, tocaram Facada e Punkzilla!."
+    "Desde 2018, bandas da região metropolitana ensaiam, gravam e tocam aqui. Em 9 de julho de 2026, um incêndio destruiu o estúdio e o equipamento, sem deixar feridos. A cena se juntou no festival gratuito SOS Trilha, em setembro, com Marcelo Gross, da Cachorro Grande, no line-up. A casa reabriu em outubro, com quatro dias de shows de graça, e em novembro recebeu Facada e Punkzilla!."
    ],
    "instagram": {
     "handle": "@trilhahubcultural",
@@ -1686,12 +1691,12 @@
    "cidade": "São Leopoldo",
    "local": "São Leopoldo · Rua Saldanha da Gama, 658",
    "foto": {
-    "src": "/assets/img/mapa-rocket-club.jpg",
-    "alt": "Os Horácios tocam no palco do Rocket Club",
-    "w": "1200",
-    "h": "1200",
-    "legenda": "Os Horácios no Rocket Festival, em novembro de 2026. Foto: Rodrigo Rock",
-    "pos": "50% 40%"
+    "src": "/assets/img/mapa-rocket-club.jpg?v=2",
+    "alt": "Vocalista e guitarrista da Ex-Cretines ao vivo no Rocket Club",
+    "w": "1080",
+    "h": "1440",
+    "legenda": "Ex-Cretines no Rocket Club, em setembro de 2026. Foto: reprodução / Bruna Zarth",
+    "pos": "50% 25%"
    },
    "texto": [
     "Fliperama, videogame, karaokê, hambúrguer e palco no mesmo lugar. Tem até festival próprio: em novembro de 2026, o Rocket Festival juntou Os Horácios, Ash Keepers e Celofones."
@@ -1712,12 +1717,12 @@
    "cidade": "Caxias do Sul",
    "local": "Caxias do Sul · Rua Tronca, 2803, Rio Branco",
    "foto": {
-    "src": "/assets/img/mapa-sao-patricio.jpg",
-    "alt": "Banda e público na festa do São Patrício Bar",
-    "w": "1400",
-    "h": "933",
-    "legenda": "Festa do São Patrício Bar com cinco bandas (2023). Foto: divulgação / Pioneiro",
-    "pos": "50% 40%"
+    "src": "/assets/img/mapa-sao-patricio.jpg?v=2",
+    "alt": "The Base Monkeys tocam dentro do São Patrício Bar",
+    "w": "1200",
+    "h": "1600",
+    "legenda": "The Base Monkeys no São Patrício, em 2026. Foto: Instagram da banda",
+    "pos": "50% 45%"
    },
    "texto": [
     "Abriu em 23 de agosto de 2007 como pub irlandês, de Nassib Turelly. Um ano depois ganhou música ao vivo, trocou a MPB pelo rock e virou a casa dos músicos de Caxias, com foco nas bandas locais e entrada gratuita. Já passou de 2.500 shows. Em outubro de 2026, fez o Rock Gol no Estádio Municipal: times formados por bandas da cidade, shows, feirinha de rock e arrecadação de alimentos para famílias em vulnerabilidade."
