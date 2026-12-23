@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/thrashdf",
+      "destination": "/materias/volkana",
+      "permanent": false
+    },
+    {
+      "source": "/volkana",
+      "destination": "/materias/volkana",
+      "permanent": false
+    },
+    {
       "source": "/flicts",
       "destination": "/materias/flicts",
       "permanent": false
