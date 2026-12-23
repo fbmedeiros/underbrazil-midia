@@ -64,6 +64,10 @@
      "escuro": true
     }
    ]
+  },
+  "Centro-Oeste": {
+   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon e Shiva (Goiânia) e Black Sabbar (Anápolis), além de palcos de rua, porões e uma casa em Rio Verde. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Catalão, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "botoes": []
   }
  },
  "destaques": [
@@ -2430,6 +2434,351 @@
    },
    "extra": [],
    "fonte": "Flyer do Festival Imaginário (junho de 2026)"
+  },
+  {
+   "id": "martim-cerere",
+   "nome": "Martim Cererê",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Travessa Bezerra de Menezes, Setor Sul",
+   "foto": {
+    "src": "/assets/img/mapa-martim-cerere.jpg",
+    "alt": "Público diante da cúpula do Martim Cererê durante um show",
+    "w": "750",
+    "h": "440",
+    "legenda": "Show da Carne Doce, em 2025. Foto: Natália Michalzuk / Scream &amp; Yell",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Em 1988, antigos reservatórios de água do Setor Sul viraram teatros. Os palcos se chamam Yguá e Pyguá.",
+    "Dali saíram as primeiras edições do Bananada e do Vaca Amarela. Em novembro de 2026, o Cidade Rock fez ali a 10ª edição."
+   ],
+   "instagram": {
+    "handle": "@martimcerere",
+    "url": "https://www.instagram.com/martimcerere/"
+   },
+   "extra": [],
+   "fonte": "Scream &amp; Yell (Goiânia Noise 2025); agenda da casa"
+  },
+  {
+   "id": "zona-pub",
+   "nome": "Zona Pub",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua 83, 471, Setor Sul",
+   "foto": {
+    "src": "/assets/img/mapa-zona-pub.jpg",
+    "alt": "Hellbenders tocando no meio do público no Zona Pub",
+    "w": "1000",
+    "h": "667",
+    "legenda": "Hellbenders no Zona Pub, em dezembro de 2026. Foto: Alberto Loiola",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "Era o Júpiter 9. Em março de 2026, a casa reabriu com nome novo e um show de Hellbenders e Despenca, duas bandas goianas.",
+    "O Zona Fest trouxe Pense, Sugar Kane e Zander, com palestras, documentários e feira grátis no mesmo programa."
+   ],
+   "instagram": {
+    "handle": "@pub.zona",
+    "url": "https://www.instagram.com/pub.zona/"
+   },
+   "extra": [],
+   "fonte": "Brasil em Folhas (Zona Fest II); perfil da casa"
+  },
+  {
+   "id": "de-leon-music-pub",
+   "nome": "De Leon Music Pub",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua 86, 605, Setor Sul",
+   "foto": {
+    "src": "/assets/img/mapa-de-leon.jpg",
+    "alt": "Banda Mota posando com o público no De Leon",
+    "w": "1000",
+    "h": "562",
+    "legenda": "Banda Mota com o público, em novembro de 2026. Foto: reprodução / Mota",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Aberto em março de 2024, virou parada de turnê pesada em Goiânia. Só em 2026, recebeu Madball, Nervosa e Korzus.",
+    "Em 15 de abril de 2027, é a vez dos ingleses do Cockney Rejects, com a goiana Few Thoughts na abertura."
+   ],
+   "instagram": {
+    "handle": "@deleonmusicpub",
+    "url": "https://www.instagram.com/deleonmusicpub/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa; setlist.fm"
+  },
+  {
+   "id": "shiva-alt-bar",
+   "nome": "Shiva Alt-Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Alameda das Rosas, 1371, Setor Oeste",
+   "foto": {
+    "src": "/assets/img/mapa-shiva.jpg",
+    "alt": "Bella e o Olmo da Bruxa tocando perto do público no Shiva",
+    "w": "1000",
+    "h": "1332",
+    "legenda": "Bella e o Olmo da Bruxa, em novembro de 2026. Foto: reprodução / Bella e o Olmo da Bruxa",
+    "pos": "50% 60%"
+   },
+   "texto": [
+    "Desde 2015 na Alameda das Rosas, com murais do coletivo Bicicleta Sem Freio. Carne Doce, BRVNKS e The Galo Power já tocaram lá.",
+    "Em novembro de 2026, a Bella e o Olmo da Bruxa tocou cercada pelo público e apelidou o palco de \"gaiolinha mágica\"."
+   ],
+   "instagram": {
+    "handle": "@shiva.altbar",
+    "url": "https://www.instagram.com/shiva.altbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa; perfil da banda"
+  },
+  {
+   "id": "black-sabbar",
+   "nome": "Black Sabbar",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Anápolis",
+   "local": "Anápolis · Av. JK, Qd. 71, Lt. 19",
+   "foto": {
+    "src": "/assets/img/mapa-black-sabbar.jpg",
+    "alt": "Público no porão do Black Sabbar em show da Sickers",
+    "w": "1000",
+    "h": "750",
+    "legenda": "Público da Sickers, em maio de 2026. Foto: reprodução / Sickers",
+    "pos": "50% 40%"
+   },
+   "texto": [
+    "O bar do Eneuses tem parede rabiscada, clássico dos anos 80 no som e porão aberto para banda de hardcore e metal.",
+    "Em julho de 2026, o porão recebeu o Empire de Mu, banda de metal que veio do Canadá com a vocalista Arianne Fleury."
+   ],
+   "instagram": {
+    "handle": "@blacksabbar",
+    "url": "https://www.instagram.com/blacksabbar/"
+   },
+   "extra": [],
+   "fonte": "Portal 6 (22/02/2022); agenda da casa"
+  },
+  {
+   "id": "bolshoi-pub",
+   "nome": "Bolshoi Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua T-53, 1140, Setor Bueno",
+   "foto": null,
+   "texto": [
+    "Aberto desde 2004. Tem muito tributo na programação e também traz banda de fora: o Massacration entrou na agenda de dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@bolshoipub",
+    "url": "https://www.instagram.com/bolshoipub/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "capim-pub",
+   "nome": "Capim Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua 5, 71, Norte Ferroviário",
+   "foto": null,
+   "texto": [
+    "Ponto da noite gótica: a Dark Night juntou Amados Mortos e Corja em junho de 2026."
+   ],
+   "instagram": {
+    "handle": "@capimpub",
+    "url": "https://www.instagram.com/capimpub/"
+   },
+   "extra": [],
+   "fonte": "A Redação (agenda de 2026)"
+  },
+  {
+   "id": "woodstock-rock-bar",
+   "nome": "Woodstock Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Av. D, 1064, Setor Oeste",
+   "foto": null,
+   "texto": [
+    "Bar de rock do Setor Oeste. Teve Amados Mortos em novembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@woodstockrockbar",
+    "url": "https://www.instagram.com/woodstockrockbar/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "lowbrow",
+   "nome": "Lowbrow",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Av. Transbrasiliana, 434, Parque Amazônia",
+   "foto": null,
+   "texto": [
+    "Arte e som no Parque Amazônia. Rocco e Teia tocaram lá no Halloween de 2026."
+   ],
+   "instagram": {
+    "handle": "@lowbrow.arte",
+    "url": "https://www.instagram.com/lowbrow.arte/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "mandacaru-rock-bar",
+   "nome": "Mandacaru Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Av. Nerópolis, Qd. 01, Lt. 06",
+   "foto": null,
+   "texto": [
+    "Fez o Subverso Fest, só de rock autoral."
+   ],
+   "instagram": {
+    "handle": "@mandacarurockbar",
+    "url": "https://www.instagram.com/mandacarurockbar/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "beco-da-codorna",
+   "nome": "Beco da Codorna",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Centro",
+   "foto": null,
+   "texto": [
+    "O beco grafitado do Centro recebe o Ocupem as Ruas, com punk de graça."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Divulgação do evento"
+  },
+  {
+   "id": "bar-da-tia",
+   "nome": "Bar da Tia",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Praça Universitária",
+   "foto": null,
+   "texto": [
+    "Teve noite punk com 3x2x1 e RG 2.0 em outubro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Divulgação do show"
+  },
+  {
+   "id": "pub-do-toninho",
+   "nome": "Pub do Toninho",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua R-6, 364, Vila Xavier",
+   "foto": null,
+   "texto": [
+    "Palco de metal extremo, com Corja, Murder e Atrona."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Divulgação dos shows"
+  },
+  {
+   "id": "canevas-pub",
+   "nome": "Canevas Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Alameda Ricardo Paranhos, 568",
+   "foto": null,
+   "texto": [
+    "Agenda variada, com um projeto que interessa ao mapa: o Jardim Elétrico, que só aceita som autoral."
+   ],
+   "instagram": {
+    "handle": "@canevaspub",
+    "url": "https://www.instagram.com/canevaspub/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "ovelha-negra-rock-bar",
+   "nome": "Ovelha Negra Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Rio Verde",
+   "local": "Rio Verde · Rua 29, 756, Alto da Boa Vista",
+   "foto": null,
+   "texto": [
+    "O rock do sudoeste goiano, no Alto da Boa Vista."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "diablo-pub",
+   "nome": "Diablo Pub",
+   "tag": "",
+   "status": "fechou",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Rua 91, 632, Setor Sul · 2012 a 2019",
+   "foto": null,
+   "texto": [
+    "Casa de rock do Setor Sul que funcionou por sete anos e fechou em abril de 2019."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Mais Goiás"
   }
  ]
 }
