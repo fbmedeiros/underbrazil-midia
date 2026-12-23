@@ -133,6 +133,16 @@ def nota_reg(r):
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
     return '<aside class="dir-nota"><h2>A edição %s no Instagram</h2><p>%s</p><p class="dir-nota-bt">%s</p></aside>' % ('do ' + r if r != 'Centro-Oeste' else 'do Centro-Oeste', g['nota'], bt)
 
+def edicao_uf(r, u):
+    # nota e botões próprios do estado, em regioes.<região>.estados.<UF>; sem eles, valem os da região
+    return D['regioes'].get(r, {}).get('estados', {}).get(u)
+
+def nota_uf(r, u):
+    g = edicao_uf(r, u)
+    if not g: return nota_reg(r)
+    bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
+    return '<aside class="dir-nota"><h2>O rock em %s</h2><p>%s</p>%s</aside>' % (UFS[u], g['nota'], ('<p class="dir-nota-bt">%s</p>' % bt) if bt else '')
+
 VAZIO = ('<div class="dir-vazio"><h2>%s ainda não entrou no mapa</h2><p>O Mapa do Rock sai por região no Instagram, uma parte por semana. '
          'Conhece uma casa de lá? Manda o nome, a cidade e o @ no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p>'
          '<a class="btn escuro" href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">Indicar uma casa</a></div>')
@@ -222,7 +232,7 @@ def gerar():
         cids = sorted({c['cidade'] for c in cs}, key=lambda c: (-sum(x['cidade'] == c and x['status'] == 'aberta' for x in cs), c))
         t = tiles([(url_cid(u, c), c, plural(sum(x['cidade'] == c and x['status'] == 'aberta' for x in cs), 'casa', 'casas') if any(x['cidade'] == c and x['status'] == 'aberta' for x in cs)
                     else ('na fila' if any(x['cidade'] == c and x['status'] == 'fila' for x in cs) else 'memória'), True) for c in cids])
-        sobre = nota_reg(r) + (('<section class="dir-sec"><div class="dir-sec-cab"><h2>Cidades</h2></div>%s</section>' % t) if cids else '')
+        sobre = nota_uf(r, u) + (('<section class="dir-sec"><div class="dir-sec-cab"><h2>Cidades</h2></div>%s</section>' % t) if cids else '')
         corpo = (grupos(cs, lambda c: c['cidade'], lambda k, c: k, lambda k, c: url_cid(u, k), 'estado') + blocos_status(cs, 'estado')) if cs else VAZIO % nome
         img = next((c['foto']['src'] for c in cs if c.get('foto')), '/assets/img/mapa-ne-estelita.jpg')
         pagina(slug(nome) + '/index.html', 'Mapa do Rock · %s: casas de rock underground · UnderBrazil' % nome,
@@ -256,7 +266,7 @@ def casa(c, cc, cs):
     bts = ''
     if c.get('instagram'): bts += '<a class="btn escuro" href="%s" target="_blank" rel="noopener">%s no Instagram</a>' % (e(c['instagram']['url']), e(c['instagram']['handle']))
     if c['status'] != 'fechou' and end: bts += '<a class="btn" href="%s" target="_blank" rel="noopener">Ver no mapa</a>' % gmaps
-    ed = D['regioes'].get(r)
+    ed = edicao_uf(r, u) or D['regioes'].get(r)
     edicao = ''.join('<a class="casa-ed" href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">→</span></a>' % (e(b['url']), e(b['txt'])) for b in ed['botoes']) if ed else ''
     aside = ('<aside class="casa-info"><div class="rc-top">%s<span class="rc-meta">%s, %s</span></div><dl>%s</dl><div class="casa-bts">%s</div>'
              '<p class="casa-aviso">Antes de ir, confira a agenda no perfil da casa.</p>%s</aside>'
