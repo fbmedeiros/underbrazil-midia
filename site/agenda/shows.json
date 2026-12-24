@@ -164,6 +164,40 @@
    "fonte": "https://shows.undershows.com.br/?state=MG"
   },
   {
+   "data": "2027-01-10",
+   "hora": "",
+   "titulo": "Rancore e Gloria",
+   "bandas": [
+    "Rancore",
+    "Gloria"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "ABC Paulista",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://metalneverdie.com.br/",
+   "fonte_nome": "Metal Never Die",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "",
+   "titulo": "Rancore e Gloria",
+   "bandas": [
+    "Rancore",
+    "Gloria"
+   ],
+   "casa": "Asteroid Bar",
+   "endereco": "",
+   "cidade": "Sorocaba",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://metalneverdie.com.br/",
+   "fonte_nome": "Metal Never Die",
+   "mulheres": false
+  },
+  {
    "data": "2027-01-16",
    "hora": "",
    "titulo": "Crypta em Franca",
@@ -197,6 +231,23 @@
    "ingresso": "",
    "fonte": "https://shows.undershows.com.br/?state=SP",
    "fonte_nome": "Undershows"
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "",
+   "titulo": "Rancore e Gloria",
+   "bandas": [
+    "Rancore",
+    "Gloria"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Limeira",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://metalneverdie.com.br/",
+   "fonte_nome": "Metal Never Die",
+   "mulheres": false
   },
   {
    "data": "2027-01-17",
@@ -255,6 +306,38 @@
    "fonte": "https://shows.undershows.com.br/?state=SP"
   },
   {
+   "data": "2027-01-24",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Arena Club",
+   "endereco": "",
+   "cidade": "Santos",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-24",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Nova Iguaçu",
+   "uf": "RJ",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
    "data": "2027-01-29",
    "hora": "",
    "titulo": "Bréa Extreme Tour 2027",
@@ -285,6 +368,22 @@
    "ingresso": "",
    "fonte": "https://www.bigrockandroll.com/",
    "fonte_nome": "Big Rock and Roll",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-29",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Planeta Atlântida",
+   "endereco": "",
+   "cidade": "Xangri-lá",
+   "uf": "RS",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
    "mulheres": false
   },
   {
@@ -359,6 +458,54 @@
    "mulheres": false
   },
   {
+   "data": "2027-01-30",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Gran Royal Beach Club",
+   "endereco": "",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Stage Garden",
+   "endereco": "",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Guarulhos",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
    "data": "2027-01-31",
    "hora": "",
    "titulo": "Bréa Extreme Tour 2027",
@@ -394,6 +541,38 @@
    "ingresso": "",
    "fonte": "https://www.bigrockandroll.com/",
    "fonte_nome": "Big Rock and Roll",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "John Bull",
+   "endereco": "",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Festa do Figo",
+   "endereco": "",
+   "cidade": "Valinhos",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
    "mulheres": false
   },
   {
@@ -542,6 +721,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-02-19",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Garden Eventos",
+   "endereco": "",
+   "cidade": "Pato Branco",
+   "uf": "PR",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
    "hora": "",
    "casa": "",
    "endereco": "",
@@ -578,6 +773,38 @@
    "ingresso": "",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
+   "mulheres": false
+  },
+  {
+   "data": "2027-02-20",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Brasuca",
+   "endereco": "",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-02-20",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Black Cap Eventos",
+   "endereco": "",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
    "mulheres": false
   },
   {
@@ -645,6 +872,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-02-26",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Arena Z",
+   "endereco": "",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
    "data": "2027-02-27",
    "hora": "",
    "titulo": "Buffalo Tom",
@@ -658,6 +901,38 @@
    "ingresso": "",
    "fonte": "https://blognroll.com.br/",
    "fonte_nome": "Blog n' Roll",
+   "mulheres": false
+  },
+  {
+   "data": "2027-02-27",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Arena Farma Conde",
+   "endereco": "",
+   "cidade": "São José dos Campos",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-02-27",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Space Maceió Shopping",
+   "endereco": "",
+   "cidade": "Maceió",
+   "uf": "AL",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
    "mulheres": false
   },
   {
@@ -693,6 +968,102 @@
    "mulheres": false
   },
   {
+   "data": "2027-02-28",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Mister Rock",
+   "endereco": "",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-03-05",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Bragança Shopping",
+   "endereco": "",
+   "cidade": "Bragança Paulista",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-03-06",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Expo Dom Pedro",
+   "endereco": "",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-03-06",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Circo Voador",
+   "endereco": "",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-03-07",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Honey Club",
+   "endereco": "",
+   "cidade": "São José dos Campos",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
+   "data": "2027-03-12",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Vivo Rio",
+   "endereco": "",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-03-13",
    "hora": "",
    "titulo": "Gang of Four",
@@ -706,6 +1077,38 @@
    "ingresso": "",
    "fonte": "https://blognroll.com.br/",
    "fonte_nome": "Blog n' Roll",
+   "mulheres": false
+  },
+  {
+   "data": "2027-03-13",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Espaço Unimed",
+   "endereco": "",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-03-13",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Niterói",
+   "uf": "RJ",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
    "mulheres": false
   },
   {
@@ -765,6 +1168,38 @@
    "fonte_nome": "Undershows / Sympla"
   },
   {
+   "data": "2027-03-20",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Araújo Vianna",
+   "endereco": "",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-04-03",
+   "hora": "",
+   "titulo": "Supercombo, Rogério 10 Anos",
+   "bandas": [
+    "Supercombo"
+   ],
+   "casa": "Opinião",
+   "endereco": "",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "ingresso": "",
+   "fonte": "https://okmusicplay.com/",
+   "fonte_nome": "Ok Music Play",
+   "mulheres": false
+  },
+  {
    "data": "2027-04-07",
    "hora": "",
    "titulo": "We Are One Tour: Face to Face, Satanic Surfers, Pulley e Ways Away",
@@ -822,6 +1257,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-04-09",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Arena Hall",
+   "endereco": "",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-04-10",
    "hora": "",
    "titulo": "We Are One Tour: Face to Face, Satanic Surfers, Pulley e Ways Away",
@@ -839,6 +1290,22 @@
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
+  },
+  {
+   "data": "2027-04-10",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Castelli Eventos",
+   "endereco": "",
+   "cidade": "Uberlândia",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
   },
   {
    "data": "2027-04-15",
@@ -890,6 +1357,22 @@
    "fonte_nome": "Pixelticket"
   },
   {
+   "data": "2027-04-17",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Clube Uirapuru",
+   "endereco": "",
+   "cidade": "Jundiaí",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-04-18",
    "hora": "17h",
    "titulo": "Habak (México) em Porto Alegre",
@@ -924,6 +1407,38 @@
    "nota": "Neocrust e screamo de Tijuana"
   },
   {
+   "data": "2027-04-23",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Paraná Expo",
+   "endereco": "",
+   "cidade": "Maringá",
+   "uf": "PR",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-04-24",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Empório Santa Maria/Pier",
+   "endereco": "",
+   "cidade": "Toledo",
+   "uf": "PR",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-05-01",
    "hora": "",
    "titulo": "Matanza Ritual Fest",
@@ -943,6 +1458,22 @@
    "mulheres": true
   },
   {
+   "data": "2027-05-01",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Concha Acústica",
+   "endereco": "",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-05-02",
    "hora": "",
    "titulo": "Matanza Ritual Fest",
@@ -957,6 +1488,54 @@
    "ingresso": "https://articket.com.br/e/7729/matanza-ritual-fest",
    "fonte": "https://articket.com.br/e/7729/matanza-ritual-fest",
    "fonte_nome": "Articket",
+   "mulheres": true
+  },
+  {
+   "data": "2027-05-07",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Terrazzo",
+   "endereco": "",
+   "cidade": "Juiz de Fora",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-05-21",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "Araújo Vianna",
+   "endereco": "",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
+   "data": "2027-05-27",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Festival PiriBier",
+   "endereco": "",
+   "cidade": "Pirenópolis",
+   "uf": "GO",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
    "mulheres": true
   },
   {
@@ -992,6 +1571,38 @@
    "mulheres": false
   },
   {
+   "data": "2027-05-29",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Festival Planeta Ouro Preto",
+   "endereco": "",
+   "cidade": "Ouro Preto",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-05-29",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "STL Festival",
+   "endereco": "",
+   "cidade": "São Thomé das Letras",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
+  },
+  {
    "data": "2027-05-30",
    "hora": "",
    "titulo": "La Dispute",
@@ -1006,6 +1617,22 @@
    "fonte": "https://popfantasma.com.br/",
    "fonte_nome": "Pop Fantasma",
    "mulheres": false
+  },
+  {
+   "data": "2027-06-12",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Recinto de Exposições",
+   "endereco": "",
+   "cidade": "São José do Rio Preto",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
   },
   {
    "data": "2027-06-15",
@@ -1056,6 +1683,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-06-19",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Square Garden",
+   "endereco": "",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
    "data": "2027-06-20",
    "hora": "",
    "titulo": "Hot Water Music",
@@ -1070,6 +1713,38 @@
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
+  },
+  {
+   "data": "2027-07-03",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Festival Rock Uai 3",
+   "endereco": "",
+   "cidade": "Divinópolis",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-07-23",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Unipan",
+   "endereco": "",
+   "cidade": "Patos de Minas",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
   },
   {
    "data": "2027-07-24",
@@ -1124,6 +1799,54 @@
    "foto": "/assets/img/gritando-hero.jpg",
    "foto_alt": "Lê, vocalista do Gritando HC, cantando ao vivo",
    "foto_credito": "Lê com o Gritando HC. Foto: Canibal Vegetariano"
+  },
+  {
+   "data": "2027-08-14",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Desafio Real Trail Running",
+   "endereco": "",
+   "cidade": "Tiradentes",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-08-20",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Bauru Shopping",
+   "endereco": "",
+   "cidade": "Bauru",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
+  },
+  {
+   "data": "2027-08-28",
+   "hora": "",
+   "titulo": "CPM 22",
+   "bandas": [
+    "CPM 22"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Itatiba",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://radiorock.com.br/",
+   "fonte_nome": "89 A Rádio Rock",
+   "mulheres": false
   },
   {
    "data": "2027-09-10",
@@ -1275,6 +1998,22 @@
    "fonte": "https://sonoridadeunderground.com.br/",
    "fonte_nome": "Sonoridade Underground",
    "mulheres": false
+  },
+  {
+   "data": "2027-09-25",
+   "hora": "",
+   "titulo": "Pitty",
+   "bandas": [
+    "Pitty"
+   ],
+   "casa": "Festival Rock Uai",
+   "endereco": "",
+   "cidade": "Lavras",
+   "uf": "MG",
+   "ingresso": "",
+   "fonte": "https://billboard.com.br/",
+   "fonte_nome": "Billboard Brasil",
+   "mulheres": true
   }
  ]
 }

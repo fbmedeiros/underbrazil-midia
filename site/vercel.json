@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/metas2027",
+      "destination": "/materias/metas-2027",
+      "permanent": false
+    },
+    {
       "source": "/reencontro",
       "destination": "/materias/shows-gringos-2027",
       "permanent": false
