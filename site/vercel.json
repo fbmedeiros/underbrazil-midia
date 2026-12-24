@@ -19,6 +19,16 @@
       "permanent": false
     },
     {
+      "source": "/festivais",
+      "destination": "/materias/festivais-de-rock-2027",
+      "permanent": false
+    },
+    {
+      "source": "/rota27",
+      "destination": "/materias/festivais-de-rock-2027",
+      "permanent": false
+    },
+    {
       "source": "/voltas",
       "destination": "/materias/bandas-que-voltaram-2026",
       "permanent": false
