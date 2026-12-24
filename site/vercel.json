@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/merda",
+      "destination": "/materias/merda-volta",
+      "permanent": false
+    },
+    {
+      "source": "/descarga",
+      "destination": "/materias/merda-volta",
+      "permanent": false
+    },
+    {
       "source": "/thrashdf",
       "destination": "/materias/volkana",
       "permanent": false
