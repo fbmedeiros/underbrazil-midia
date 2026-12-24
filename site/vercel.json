@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/reencontro",
+      "destination": "/materias/shows-gringos-2027",
+      "permanent": false
+    },
+    {
       "source": "/voltas",
       "destination": "/materias/bandas-que-voltaram-2026",
       "permanent": false
