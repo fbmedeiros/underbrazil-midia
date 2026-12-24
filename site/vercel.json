@@ -334,6 +334,16 @@
       "permanent": false
     },
     {
+      "source": "/natalunder",
+      "destination": "/materias/natal-under",
+      "permanent": false
+    },
+    {
+      "source": "/rabanada",
+      "destination": "/materias/natal-under",
+      "permanent": false
+    },
+    {
       "source": "/colera",
       "destination": "/materias/colera-europa-1987",
       "permanent": false
