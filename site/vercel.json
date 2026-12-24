@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/voltas",
+      "destination": "/materias/bandas-que-voltaram-2026",
+      "permanent": false
+    },
+    {
+      "source": "/cardio",
+      "destination": "/materias/bandas-que-voltaram-2026",
+      "permanent": false
+    },
+    {
       "source": "/merda",
       "destination": "/materias/merda-volta",
       "permanent": false
