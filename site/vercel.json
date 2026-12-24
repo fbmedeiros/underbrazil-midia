@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/discada",
+      "destination": "/materias/discada-fa-de-rock-2007",
+      "permanent": false
+    },
+    {
       "source": "/metas2027",
       "destination": "/materias/metas-2027",
       "permanent": false
