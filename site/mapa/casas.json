@@ -67,18 +67,29 @@
    }
   },
   "Sudeste": {
-   "nota": "Última atualização: 23 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 25 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
    "botoes": [
+    {
+     "txt": "Ver Minas Gerais no Instagram",
+     "url": "https://www.instagram.com/p/DhYS1pdCGYx/",
+     "escuro": true
+    },
     {
      "txt": "Ver o Rio de Janeiro no Instagram",
      "url": "https://www.instagram.com/p/DhQHvLWjT0s/",
-     "escuro": true
+     "escuro": false
     }
    ],
    "estados": {
     "MG": {
      "nota": "São 17 casas em 10 cidades, do Triângulo à Zona da Mata. Para começar: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora). Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
-     "botoes": []
+     "botoes": [
+      {
+       "txt": "Ver no Instagram",
+       "url": "https://www.instagram.com/p/DhYS1pdCGYx/",
+       "escuro": true
+      }
+     ]
     }
    }
   },
