@@ -13,6 +13,9 @@ D = json.loads((R/'mapa/casas.json').read_text())
 OUT = R/'src/mapa'
 
 UFS = {'AC':'Acre','AL':'Alagoas','AP':'Amapá','AM':'Amazonas','BA':'Bahia','CE':'Ceará','DF':'Distrito Federal','ES':'Espírito Santo','GO':'Goiás','MA':'Maranhão','MT':'Mato Grosso','MS':'Mato Grosso do Sul','MG':'Minas Gerais','PA':'Pará','PB':'Paraíba','PR':'Paraná','PE':'Pernambuco','PI':'Piauí','RJ':'Rio de Janeiro','RN':'Rio Grande do Norte','RS':'Rio Grande do Sul','RO':'Rondônia','RR':'Roraima','SC':'Santa Catarina','SP':'São Paulo','SE':'Sergipe','TO':'Tocantins'}
+# preposição do estado: "na Bahia", "no Paraná"; os demais ficam com "em"
+EM_UF = {'BA':'na','PB':'na', **{u:'no' for u in ('AC','AP','AM','CE','DF','ES','MA','MT','MS','PA','PR','PI','RJ','RN','RS','TO')}}
+def em_uf(u): return '%s %s' % (EM_UF.get(u, 'em'), UFS[u])
 REGS = ['Norte', 'Nordeste', 'Centro-Oeste', 'Sudeste', 'Sul']
 UFREG = D['ufs_regiao']
 MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
@@ -141,7 +144,7 @@ def nota_uf(r, u):
     g = edicao_uf(r, u)
     if not g: return nota_reg(r)
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
-    return '<aside class="dir-nota"><h2>O rock em %s</h2><p>%s</p>%s</aside>' % (UFS[u], g['nota'], ('<p class="dir-nota-bt">%s</p>' % bt) if bt else '')
+    return '<aside class="dir-nota"><h2>O rock %s</h2><p>%s</p>%s</aside>' % (em_uf(u), g['nota'], ('<p class="dir-nota-bt">%s</p>' % bt) if bt else '')
 
 VAZIO = ('<div class="dir-vazio"><h2>%s ainda não entrou no mapa</h2><p>O Mapa do Rock sai por região no Instagram, uma parte por semana. '
          'Conhece uma casa de lá? Manda o nome, a cidade e o @ no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p>'
@@ -236,8 +239,8 @@ def gerar():
         corpo = (grupos(cs, lambda c: c['cidade'], lambda k, c: k, lambda k, c: url_cid(u, k), 'estado') + blocos_status(cs, 'estado')) if cs else VAZIO % nome
         img = next((c['foto']['src'] for c in cs if c.get('foto')), '/assets/img/mapa-ne-estelita.jpg')
         pagina(slug(nome) + '/index.html', 'Mapa do Rock · %s: casas de rock underground · UnderBrazil' % nome,
-               'Onde tem rock underground em %s: casas de show, bares, coletivos e festivais de punk, hardcore e metal, cidade por cidade.' % nome,
-               nome, sobre, 'As casas que mantêm o rock underground vivo em %s (%s).' % (nome, u), corpo,
+               'Onde tem rock underground %s: casas de show, bares, coletivos e festivais de punk, hardcore e metal, cidade por cidade.' % em_uf(u),
+               nome, sobre, 'As casas que mantêm o rock underground vivo %s (%s).' % (em_uf(u), u), corpo,
                [('/mapa', 'Mapa do Rock'), (url_reg(r), r), (None, nome)], filtros(r, u), cs, noindex=not cs, og=img); n += 1
         for cid in cids:
             cc = [c for c in cs if c['cidade'] == cid]

@@ -46,7 +46,7 @@
    ]
   },
   "Sul": {
-   "nota": "Última atualização: 23 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz.",
+   "nota": "Última atualização: 23 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). O Paraná é o terceiro estado: 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz. Da cena paranaense: Capetassauras (Curitiba) e Catïça (Londrina).",
    "botoes": [
     {
      "txt": "Ver o Rio Grande do Sul no Instagram",
@@ -58,26 +58,43 @@
      "url": "https://www.instagram.com/p/DhGSffOiL8b/",
      "escuro": false
     }
-   ]
+   ],
+   "estados": {
+    "PR": {
+     "nota": "Última atualização: 23 de dezembro de 2026. O Paraná começa por 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Mulheres da cena paranaense para ouvir: Capetassauras, trio de punk feminista de Curitiba, e Raquel Carreira. Paranaguá, Umuarama e Paranavaí ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
   },
   "Sudeste": {
-   "nota": "Última atualização: 23 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 25 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
    "botoes": [
+    {
+     "txt": "Ver Minas Gerais no Instagram",
+     "url": "https://www.instagram.com/p/DhYS1pdCGYx/",
+     "escuro": true
+    },
     {
      "txt": "Ver o Rio de Janeiro no Instagram",
      "url": "https://www.instagram.com/p/DhQHvLWjT0s/",
-     "escuro": true
+     "escuro": false
     }
    ],
    "estados": {
     "MG": {
      "nota": "São 17 casas em 10 cidades, do Triângulo à Zona da Mata. Para começar: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora). Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
-     "botoes": []
+     "botoes": [
+      {
+       "txt": "Ver no Instagram",
+       "url": "https://www.instagram.com/p/DhYS1pdCGYx/",
+       "escuro": true
+      }
+     ]
     }
    }
   },
   "Centro-Oeste": {
-   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon e Shiva (Goiânia) e Black Sabbar (Anápolis), além de palcos de rua, porões e uma casa em Rio Verde. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Catalão, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon, Shiva e Toca da Onça, em Goiânia, além de palcos de rua, porões e uma casa em Catalão. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Anápolis, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
    "botoes": []
   }
  },
@@ -2862,11 +2879,11 @@
    "local": "Goiânia · Rua 83, 471, Setor Sul",
    "foto": {
     "src": "/assets/img/mapa-zona-pub.jpg",
-    "alt": "Hellbenders tocando no meio do público no Zona Pub",
-    "w": "1000",
-    "h": "667",
+    "alt": "Vocalista e guitarrista da Hellbenders no palco do Zona Pub",
+    "w": "1200",
+    "h": "800",
     "legenda": "Hellbenders no Zona Pub, em dezembro de 2026. Foto: Alberto Loiola",
-    "pos": "50% 30%"
+    "pos": "50% 20%"
    },
    "texto": [
     "Era o Júpiter 9. Em março de 2026, a casa reabriu com nome novo e um show de Hellbenders e Despenca, duas bandas goianas.",
@@ -2936,10 +2953,38 @@
    "fonte": "Perfil da casa; perfil da banda"
   },
   {
-   "id": "black-sabbar",
-   "nome": "Black Sabbar",
+   "id": "toca-da-onca",
+   "nome": "Toca da Onça",
    "tag": "Top 5",
    "status": "aberta",
+   "uf": "GO",
+   "regiao": "Centro-Oeste",
+   "cidade": "Goiânia",
+   "local": "Goiânia · Praça José Ximenes, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-toca-da-onca.jpg",
+    "alt": "Abajur Always On ao vivo na Toca da Onça",
+    "w": "1200",
+    "h": "800",
+    "legenda": "Abajur Always On na Toca da Onça, em dezembro de 2026. Foto: Starrk Photos",
+    "pos": "50% 30%"
+   },
+   "texto": [
+    "O boteco da Praça José Ximenes se apresenta como \"rango, viola e rock'n'roll\" e abre a porta para o Ocupem as Ruas, evento punk de graça.",
+    "Em 20 de dezembro de 2026, a 20ª edição teve maioria de mulheres nas atrações, com Abajur Always On e Sara Linhares."
+   ],
+   "instagram": {
+    "handle": "@tocadaonca_centro",
+    "url": "https://www.instagram.com/tocadaonca_centro/"
+   },
+   "extra": [],
+   "fonte": "Instagram do Ocupem as Ruas, da Abajur Always On e da casa (dez. de 2026)"
+  },
+  {
+   "id": "black-sabbar",
+   "nome": "Black Sabbar",
+   "tag": "",
+   "status": "fechou",
    "uf": "GO",
    "regiao": "Centro-Oeste",
    "cidade": "Anápolis",
@@ -2953,15 +2998,16 @@
     "pos": "50% 40%"
    },
    "texto": [
-    "O bar do Eneuses tem parede rabiscada, clássico dos anos 80 no som e porão aberto para banda de hardcore e metal.",
-    "Em julho de 2026, o porão recebeu o Empire de Mu, banda de metal que veio do Canadá com a vocalista Arianne Fleury."
+    "O bar do Eneuses tinha parede rabiscada, clássico dos anos 80 no som e porão aberto para banda de hardcore e metal.",
+    "Em julho de 2026, o porão recebeu o Empire de Mu, banda de metal que veio do Canadá com a vocalista Arianne Fleury.",
+    "Em outubro de 2026, a casa se despediu do endereço com um karaokê e avisou que logo haverá outro."
    ],
    "instagram": {
     "handle": "@blacksabbar",
     "url": "https://www.instagram.com/blacksabbar/"
    },
    "extra": [],
-   "fonte": "Portal 6 (22/02/2022); agenda da casa"
+   "fonte": "Portal 6 (22/02/2022); Instagram da casa (06/10/2026)"
   },
   {
    "id": "bolshoi-pub",
@@ -3074,11 +3120,11 @@
    "local": "Goiânia · Centro",
    "foto": null,
    "texto": [
-    "O beco grafitado do Centro recebe o Ocupem as Ruas, com punk de graça."
+    "O beco grafitado do Centro já foi palco do Festival Beco, com música e grafite."
    ],
    "instagram": null,
    "extra": [],
-   "fonte": "Divulgação do evento"
+   "fonte": "Mais Goiás"
   },
   {
    "id": "bar-da-tia",
@@ -3141,15 +3187,18 @@
    "status": "aberta",
    "uf": "GO",
    "regiao": "Centro-Oeste",
-   "cidade": "Rio Verde",
-   "local": "Rio Verde · Rua 29, 756, Alto da Boa Vista",
+   "cidade": "Catalão",
+   "local": "Catalão · Rua 29, 756, Alto da Boa Vista",
    "foto": null,
    "texto": [
-    "O rock do sudoeste goiano, no Alto da Boa Vista."
+    "Palco das bandas de Catalão. Em dezembro de 2026, recebeu a Vortex e a Old Black Capivaras."
    ],
-   "instagram": null,
+   "instagram": {
+    "handle": "@ovelha_negra_rock_bar",
+    "url": "https://www.instagram.com/ovelha_negra_rock_bar/"
+   },
    "extra": [],
-   "fonte": "Agenda da casa"
+   "fonte": "Instagram das bandas Vortex, Old Black Capivaras e Os Guelinhas (nov. e dez. de 2026)"
   },
   {
    "id": "diablo-pub",
@@ -3167,6 +3216,410 @@
    "instagram": null,
    "extra": [],
    "fonte": "Mais Goiás"
+  },
+  {
+   "id": "92-graus",
+   "nome": "92 Graus",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · Av. Manoel Ribas, 108",
+   "foto": {
+    "src": "/assets/img/mapa-92-graus.jpg",
+    "alt": "Banda No Reply e o público juntos no palco do 92 Graus",
+    "w": "1000",
+    "h": "625",
+    "legenda": "No Reply no 92 Graus, em novembro de 2026. Foto: reprodução / No Reply",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Em agosto de 1994, o Fugazi fez três noites seguidas no bar, que na época ficava em outro endereço.",
+    "JR Ferreira abriu a casa em 1991. Em 2023, o fim foi anunciado, porque o imóvel tinha sido vendido. Em 6 de dezembro de 2026, o 92 fez 35 anos com shows."
+   ],
+   "instagram": {
+    "handle": "@92graus",
+    "url": "https://www.instagram.com/92graus/"
+   },
+   "extra": [],
+   "fonte": "Dischord (Fugazi Live Series); Tribuna do Paraná (02/02/2023); TMDQA (07/10/2026); Bem Paraná"
+  },
+  {
+   "id": "tribos-bar",
+   "nome": "Tribo's Bar",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Maringá",
+   "local": "Maringá · Av. Cerro Azul, 628",
+   "foto": {
+    "src": "/assets/img/mapa-tribos-bar.jpg",
+    "alt": "Banda Sulfuric, de macacão vermelho, com o público do Tribo's Bar ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Sulfuric no Tribo's Bar, em dezembro de 2026. Foto: reprodução / Sulfuric",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "De 1996 até hoje, Cólera, Varukers, Dead Fish e Crypta passaram por ali. A despedida foi marcada para dezembro de 2025, mas os shows seguiram.",
+    "Juninho, o dono, morreu em junho de 2026. Em dezembro, Sugar Kane e Zander tocaram na casa que ele criou."
+   ],
+   "instagram": {
+    "handle": "@tribosbarmga",
+    "url": "https://www.instagram.com/tribosbarmga/"
+   },
+   "extra": [],
+   "fonte": "Maringá.com; GMC; Maringá Post (19/06/2026)"
+  },
+  {
+   "id": "cativeiro-bar",
+   "nome": "Cativeiro Bar",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Londrina",
+   "local": "Londrina · Av. Pres. Castelo Branco, 2111",
+   "foto": {
+    "src": "/assets/img/mapa-cativeiro-bar.jpg",
+    "alt": "Músico do Black Pantera de costas, de frente para o público do Cativeiro",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Black Pantera no Cativeiro, no Demo Sul, em agosto de 2026. Foto: El Domingues / Demo Sul",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Em agosto de 2026, foi palco do Demo Sul, festival que existe desde 2001. Na mesma noite tocaram Black Pantera, Jonabug e Catïça.",
+    "A Catïça é de Londrina e toca no Lollapalooza em março de 2027."
+   ],
+   "instagram": {
+    "handle": "@cativeirobar",
+    "url": "https://www.instagram.com/cativeirobar/"
+   },
+   "extra": [],
+   "fonte": "Folha de Londrina; Demo Sul; 89 FM (08/12/2026)"
+  },
+  {
+   "id": "capivaras-rock-bar",
+   "nome": "Capivara's Rock Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Ponta Grossa",
+   "local": "Ponta Grossa · R. Barão do Cerro Azul, 1068, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-capivaras-rock-bar.jpg",
+    "alt": "Público de braços erguidos no show da Crypta no Capivara's Rock Bar",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Crypta no Capivara's, em julho de 2025. Foto: FF Films",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O bar pôs os Campos Gerais na rota das turnês. Ratos de Porão, Dead Fish e Black Pantera já tocaram lá.",
+    "O peso também é delas: Crypta e Eskröta já passaram pelo palco."
+   ],
+   "instagram": {
+    "handle": "@capivarasrockbar",
+    "url": "https://www.instagram.com/capivarasrockbar/"
+   },
+   "extra": [],
+   "fonte": "Wikimetal (08/07/2025); agendas das turnês; perfil da casa"
+  },
+  {
+   "id": "jokers-pub",
+   "nome": "Jokers Pub",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · R. São Francisco, 164",
+   "foto": {
+    "src": "/assets/img/mapa-jokers-pub.jpg",
+    "alt": "Palco vermelho e casa cheia no Jokers Pub, vistos do mezanino",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Psycho Carnival no Jokers, em fevereiro de 2023. Foto: Robson Mafra / Bem Paraná",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Desde 2001 na Rua São Francisco. É a casa principal do Psycho Carnival, festival de psychobilly que faz a 26ª edição de 4 a 9 de fevereiro de 2027, com mais de 40 atrações.",
+    "No dia 5, quem toca lá é a Capetassauras, trio de punk feminista de Curitiba. No dia 20, é a vez do Biohazard."
+   ],
+   "instagram": {
+    "handle": "@jokerspub",
+    "url": "https://www.instagram.com/jokerspub/"
+   },
+   "extra": [],
+   "fonte": "Rock no Pinheiro (23/10/2026); 89 FM; perfil da casa"
+  },
+  {
+   "id": "lado-b-curitiba",
+   "nome": "Lado B",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · R. Inácio Lustosa, 517, São Francisco",
+   "foto": null,
+   "texto": [
+    "Rock, punk e metal underground desde 2010. Regina Walger, que ajudou a fundar o bar, morreu em outubro de 2026. A casa segue com shows, e este mapa também é dela."
+   ],
+   "instagram": {
+    "handle": "@ladobbum",
+    "url": "https://www.instagram.com/ladobbum/"
+   },
+   "extra": [],
+   "fonte": "TocaOnde (agenda de dezembro de 2026); perfil da casa"
+  },
+  {
+   "id": "belvedere",
+   "nome": "Belvedere",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · R. Inácio Lustosa, 496, São Francisco",
+   "foto": null,
+   "texto": [
+    "Casa de cultura que recebeu o H2O em novembro de 2026 e a gravação de um DVD do Meu Funeral."
+   ],
+   "instagram": {
+    "handle": "@belvederecasadecultura",
+    "url": "https://www.instagram.com/belvederecasadecultura/"
+   },
+   "extra": [],
+   "fonte": "Songkick (01/11/2026); perfil da casa"
+  },
+  {
+   "id": "basement-cultural",
+   "nome": "Basement Cultural",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · R. Des. Benvindo Valente, 260, São Francisco",
+   "foto": null,
+   "texto": [
+    "Recebeu os Garotos Podres em novembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@basementcultural",
+    "url": "https://www.instagram.com/basementcultural/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa"
+  },
+  {
+   "id": "crossroads",
+   "nome": "Crossroads",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · Av. Iguaçu, 2310, Água Verde",
+   "foto": null,
+   "texto": [
+    "Aberto em 4 de julho de 1997, fez 29 anos em 2026 com um mês inteiro de shows."
+   ],
+   "instagram": {
+    "handle": "@barcrossroads",
+    "url": "https://www.instagram.com/barcrossroads/"
+   },
+   "extra": [],
+   "fonte": "HojePR (30/06/2026); perfil da casa"
+  },
+  {
+   "id": "blood-rock-bar",
+   "nome": "Blood Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · R. Pres. Carlos Cavalcanti, 1212, São Francisco",
+   "foto": null,
+   "texto": [
+    "Entre as noites de tributo, é palco do Curitiba Metal Reunion, só com bandas autorais."
+   ],
+   "instagram": {
+    "handle": "@bloodrockbar",
+    "url": "https://www.instagram.com/bloodrockbar/"
+   },
+   "extra": [],
+   "fonte": "Clube Gazeta do Povo; perfil da casa"
+  },
+  {
+   "id": "rochas-rock-bar",
+   "nome": "Rocha's Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Londrina",
+   "local": "Londrina · R. João Pessoa, 50A, Jardim Agari",
+   "foto": null,
+   "texto": [
+    "Casa do Londead Metal Fest."
+   ],
+   "instagram": {
+    "handle": "@rochasrock",
+    "url": "https://www.instagram.com/rochasrock/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "barbearia-londrina",
+   "nome": "BarBearia",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Londrina",
+   "local": "Londrina · R. Benjamin Constant, 1614, Centro",
+   "foto": null,
+   "texto": [
+    "Desde 2011, com shows de graça em domingos de programação especial. MC Taya já tocou lá."
+   ],
+   "instagram": {
+    "handle": "@barbearialondrina",
+    "url": "https://www.instagram.com/barbearialondrina/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "espaco-solagasta",
+   "nome": "Espaço Solagasta",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Maringá",
+   "local": "Maringá · R. Prof. Itamar Orlando Soares, 181, Zona 7",
+   "foto": null,
+   "texto": [
+    "Espaço cultural independente que recebe o Nap Nap Fest, de selo independente."
+   ],
+   "instagram": {
+    "handle": "@solagasta_",
+    "url": "https://www.instagram.com/solagasta_/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "casa-urbana",
+   "nome": "Casa Urbana",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Foz do Iguaçu",
+   "local": "Foz do Iguaçu · R. Mandaguari, 461",
+   "foto": {
+    "src": "/assets/img/mapa-casa-urbana.jpg",
+    "alt": "Banda NUA no palco da Casa Urbana, com a vocalista de cabelo rosa de costas",
+    "w": "1000",
+    "h": "625",
+    "legenda": "NUA na Casa Urbana. Foto: reprodução / NUA",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Em 30 de janeiro de 2027, junta bandas de Assunção e de Foz no mesmo palco."
+   ],
+   "instagram": {
+    "handle": "@casaurbanabar",
+    "url": "https://www.instagram.com/casaurbanabar/"
+   },
+   "extra": [],
+   "fonte": "Agenda de Foz; páginas dos eventos"
+  },
+  {
+   "id": "zeppelin-old-bar",
+   "nome": "Zeppelin Old Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Foz do Iguaçu",
+   "local": "Foz do Iguaçu · R. Major Raul de Matos, 222, Vila Yolanda",
+   "foto": null,
+   "texto": [
+    "Completou 18 anos em setembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@zeppelinoldbar",
+    "url": "https://www.instagram.com/zeppelinoldbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "adega-nostra-vamos",
+   "nome": "Adega Nostra Vamos",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Cascavel",
+   "local": "Cascavel · R. Jorge Lacerda, 1587, Claudete",
+   "foto": null,
+   "texto": [
+    "O Dead Fish tocou lá em 2025."
+   ],
+   "instagram": {
+    "handle": "@adeganostravamos",
+    "url": "https://www.instagram.com/adeganostravamos/"
+   },
+   "extra": [],
+   "fonte": "Agenda da turnê do Dead Fish; perfil da casa"
+  },
+  {
+   "id": "anonima-pub",
+   "nome": "Anônima Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Guarapuava",
+   "local": "Guarapuava · R. Andrade Neves, 2459, Santa Cruz",
+   "foto": null,
+   "texto": [
+    "Recebeu o Pinhão RockFest em maio de 2026."
+   ],
+   "instagram": {
+    "handle": "@pubanonima",
+    "url": "https://www.instagram.com/pubanonima/"
+   },
+   "extra": [],
+   "fonte": "Agenda do festival; perfil da casa"
+  },
+  {
+   "id": "bardo-tatara",
+   "nome": "Bardo Tatára",
+   "tag": "",
+   "status": "fechou",
+   "uf": "PR",
+   "regiao": "Sul",
+   "cidade": "Curitiba",
+   "local": "Curitiba · Água Verde · 2004 a 2026",
+   "foto": null,
+   "texto": [
+    "Fechou em 13 de julho de 2026, depois de quase 22 anos, com uma última Segunda Autoral, a noite que abria o palco para músicos da cidade."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Tribuna do Paraná (03/07/2026)"
   }
  ]
 }

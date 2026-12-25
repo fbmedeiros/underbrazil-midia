@@ -4,6 +4,61 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/discada",
+      "destination": "/materias/discada-fa-de-rock-2007",
+      "permanent": false
+    },
+    {
+      "source": "/metas2027",
+      "destination": "/materias/metas-2027",
+      "permanent": false
+    },
+    {
+      "source": "/reencontro",
+      "destination": "/materias/shows-gringos-2027",
+      "permanent": false
+    },
+    {
+      "source": "/festivais",
+      "destination": "/materias/festivais-de-rock-2027",
+      "permanent": false
+    },
+    {
+      "source": "/rota27",
+      "destination": "/materias/festivais-de-rock-2027",
+      "permanent": false
+    },
+    {
+      "source": "/voltas",
+      "destination": "/materias/bandas-que-voltaram-2026",
+      "permanent": false
+    },
+    {
+      "source": "/cardio",
+      "destination": "/materias/bandas-que-voltaram-2026",
+      "permanent": false
+    },
+    {
+      "source": "/merda",
+      "destination": "/materias/merda-volta",
+      "permanent": false
+    },
+    {
+      "source": "/descarga",
+      "destination": "/materias/merda-volta",
+      "permanent": false
+    },
+    {
+      "source": "/thrashdf",
+      "destination": "/materias/volkana",
+      "permanent": false
+    },
+    {
+      "source": "/volkana",
+      "destination": "/materias/volkana",
+      "permanent": false
+    },
+    {
       "source": "/flicts",
       "destination": "/materias/flicts",
       "permanent": false
@@ -276,6 +331,16 @@
     {
       "source": "/gloria",
       "destination": "/materias/gloria-rock-in-rio-2011",
+      "permanent": false
+    },
+    {
+      "source": "/natalunder",
+      "destination": "/materias/natal-under",
+      "permanent": false
+    },
+    {
+      "source": "/rabanada",
+      "destination": "/materias/natal-under",
       "permanent": false
     },
     {

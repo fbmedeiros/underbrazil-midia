@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://underbrazil.com.br/agenda</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://underbrazil.com.br/contato</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://underbrazil.com.br/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/alagoas</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/alagoas/maceio</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/alagoas/maceio/popfuzz-pub</loc><lastmod>2026-12-23</lastmod></url>
@@ -35,6 +35,8 @@
   <url><loc>https://underbrazil.com.br/mapa/centro-oeste</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/anapolis/black-sabbar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/anapolis</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/goias/catalao</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/goias/catalao/ovelha-negra-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/bar-da-tia</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/beco-da-codorna</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/bolshoi-pub</loc><lastmod>2026-12-23</lastmod></url>
@@ -48,44 +50,43 @@
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/martim-cerere</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/pub-do-toninho</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/shiva-alt-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/goias/goiania/toca-da-onca</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/woodstock-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias/goiania/zona-pub</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/goias</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/goias/rio-verde</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/goias/rio-verde/ovelha-negra-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/maranhao</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/maranhao/sao-luis</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/maranhao/sao-luis/reocupa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/maranhao/sao-luis/the-rock-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/a-obra</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/autentica</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/casa-tortuga</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/caverna-rock-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/garage-do-neidson</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/a-obra</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/autentica</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/casa-tortuga</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/caverna-rock-pub</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/garage-do-neidson</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/mister-rock</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/underground-black-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/betim/hope-music-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/mister-rock</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/belo-horizonte/underground-black-pub</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/betim/hope-music-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/betim</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/conselheiro-lafaiete</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/conselheiro-lafaiete/seven-beer</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/coronel-fabriciano/dinos-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/conselheiro-lafaiete/seven-beer</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/coronel-fabriciano/dinos-rock-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/coronel-fabriciano</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/ipatinga/garajao</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/ipatinga/garajao</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/ipatinga</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/juiz-de-fora/cultural-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/juiz-de-fora/cultural-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/juiz-de-fora</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/montes-claros</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/montes-claros/war-pigs-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/montes-claros/war-pigs-rock-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/sete-lagoas</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/sete-lagoas/woodstock-bar-sete-lagoas</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/sete-lagoas/woodstock-bar-sete-lagoas</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberaba</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberaba/laboratorio-96</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberaba/laboratorio-96</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberlandia</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberlandia/kaos-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberlandia/uberbrau</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberlandia/kaos-pub</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/minas-gerais/uberlandia/uberbrau</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/nordeste</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/paraiba/campina-grande</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/paraiba</loc><lastmod>2026-12-23</lastmod></url>
@@ -95,6 +96,32 @@
   <url><loc>https://underbrazil.com.br/mapa/paraiba/joao-pessoa/mofado-bar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/paraiba/joao-pessoa/pogo-pub</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/paraiba/joao-pessoa/vila-do-porto</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/cascavel/adega-nostra-vamos</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/cascavel</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/92-graus</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/bardo-tatara</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/basement-cultural</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/belvedere</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/blood-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/crossroads</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/jokers-pub</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/curitiba/lado-b-curitiba</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/foz-do-iguacu/casa-urbana</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/foz-do-iguacu</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/foz-do-iguacu/zeppelin-old-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/guarapuava/anonima-pub</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/guarapuava</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/londrina/barbearia-londrina</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/londrina/cativeiro-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/londrina</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/londrina/rochas-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/maringa/espaco-solagasta</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/maringa</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/maringa/tribos-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/ponta-grossa/capivaras-rock-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/parana/ponta-grossa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/pernambuco/caruaru</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/pernambuco/caruaru/metal-beer</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/pernambuco</loc><lastmod>2026-12-23</lastmod></url>
@@ -110,37 +137,37 @@
   <url><loc>https://underbrazil.com.br/mapa/piaui/teresina/bueiro-do-rock</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/piaui/teresina</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/belford-roxo</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/belford-roxo/taverna-do-troll</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/belford-roxo/taverna-do-troll</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/campos-dos-goytacazes</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/campos-dos-goytacazes/lord-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/duque-de-caxias/espaco-retro</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/campos-dos-goytacazes/lord-pub</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/duque-de-caxias/espaco-retro</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/duque-de-caxias</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/marica</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/marica/skull-beer-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/marica/skull-beer-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nilopolis</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nilopolis/o-cla-pub</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nilopolis/o-cla-pub</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/niteroi</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/niteroi/neu-niteroi</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nova-friburgo/grua-retifica</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/niteroi/neu-niteroi</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nova-friburgo/grua-retifica</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/nova-friburgo</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/abutres-mc</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/audio-rebel</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/calabouco</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/casa-33</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/coordenadas-bar</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/deposito-do-iranildo</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/duck-walk-pub</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/experience-music</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/garage-grindhouse</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/heavy-beer-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/abutres-mc</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/audio-rebel</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/calabouco</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/casa-33</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/coordenadas-bar</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/deposito-do-iranildo</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/duck-walk-pub</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/experience-music</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/garage-grindhouse</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/heavy-beer-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/kranio-mc</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/la-esquina</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/pecado-mora-ao-lado</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/vizinha-123</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/kranio-mc</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/la-esquina</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/pecado-mora-ao-lado</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/rio-de-janeiro/vizinha-123</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/sao-goncalo</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/sao-goncalo/roxx-music-bar</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/rio-de-janeiro/sao-goncalo/roxx-music-bar</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-grande-do-norte</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-grande-do-norte/mossoro</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/rio-grande-do-norte/natal/backstage</loc><lastmod>2026-12-23</lastmod></url>
@@ -197,9 +224,10 @@
   <url><loc>https://underbrazil.com.br/mapa/sergipe/aracaju/freedom-discos</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/sergipe/aracaju</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/sergipe</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/mapa/sudeste</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/mapa/sudeste</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/mapa/sul</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://underbrazil.com.br/materias</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias/3d-pioneiras</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/abril-pro-rock</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/alanis-quem-abre</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/as-caramelas</loc><lastmod>2026-12-16</lastmod></url>
@@ -210,7 +238,9 @@
   <url><loc>https://underbrazil.com.br/materias/bulimia-riot-grrrl</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/cachorro-grande-volta</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/charlie-brown-jr-demo</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias/charlotte-matou-um-cara</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/china-devotos-sheik-tosado</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias/circo-voador-lona</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/clemente-inocentes</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/colera-europa-1987</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/cpm22-a-alguns-quilometros</loc><lastmod>2026-12-11</lastmod></url>
@@ -227,6 +257,7 @@
   <url><loc>https://underbrazil.com.br/materias/festival-psica-2026</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/fistt-jundiai</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/flavia-biggs-girls-rock-camp</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias/flicts</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/fresno-o-acaso-do-erro</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/gabriel-thomaz</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/garotos-podres-censura</loc><lastmod>2026-12-11</lastmod></url>
@@ -246,6 +277,7 @@
   <url><loc>https://underbrazil.com.br/materias/mercenarias</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/monstro-discos</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/mulamba-puta</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://underbrazil.com.br/materias/natal-under</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/nervosa-prika-amaral</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/nova-geracao-5-bandas</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/nxzero-setlist</loc><lastmod>2026-12-11</lastmod></url>
@@ -274,6 +306,6 @@
   <url><loc>https://underbrazil.com.br/materias/time-de-ouro-mtv</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/titas-acustico-30</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://underbrazil.com.br/materias/vange-leonel</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://underbrazil.com.br/posts</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://underbrazil.com.br/posts</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://underbrazil.com.br/sobre</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
