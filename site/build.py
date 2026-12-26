@@ -99,13 +99,14 @@ for f in (R/'src').rglob('*.html'):
 # A URL direta continua funcionando (ManyChat). O site.js libera os cards sozinho na hora marcada.
 import re as _re
 AGORA = _dt.datetime.now(_dt.timezone.utc)
-_atal = {r['destination'].replace('/p/', '/materias/', 1): r['source'] for r in _j.loads((R/'vercel.json').read_text()).get('redirects', [])}
+_atal = {}  # uma matéria pode ter mais de um atalho (ex.: /festivais e /rota27)
+for r in _j.loads((R/'vercel.json').read_text()).get('redirects', []): _atal.setdefault(r['destination'].replace('/p/', '/materias/', 1), []).append(r['source'])
 EMB = {}
 for f in (R/'src/p').glob('*.html'):
     m = _re.search(r'<meta name="ub-libera" content="([^"]+)"', f.read_text())
     if not m or _dt.datetime.fromisoformat(m.group(1).replace('Z', '+00:00')) <= AGORA: continue
     EMB['/materias/' + f.stem] = m.group(1)
-    if '/materias/' + f.stem in _atal: EMB[_atal['/materias/' + f.stem]] = m.group(1)
+    for c in _atal.get('/materias/' + f.stem, []): EMB[c] = m.group(1)
 CARD = _re.compile(r'<a href="(/[^"]+)"(?: data-libera="[^"]*")?><figure>.*?</a>', _re.S)
 def _marca(h):
     for c, iso in EMB.items(): h = h.replace('<a href="%s"><figure>' % c, '<a href="%s" data-libera="%s"><figure>' % (c, iso))

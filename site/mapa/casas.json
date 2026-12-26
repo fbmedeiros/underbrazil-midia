@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "ufs_regiao": {
   "AC": "Norte",
   "AP": "Norte",
@@ -67,7 +67,7 @@
    }
   },
   "Sudeste": {
-   "nota": "Última atualização: 25 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 27 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente. No Espírito Santo, 12 casas em 8 cidades, do mar à serra: Correria, Oldskull, Casa da Gruta, Drakkar, Red Rock e Planet Rock abrem a lista.",
    "botoes": [
     {
      "txt": "Ver Minas Gerais no Instagram",
@@ -90,6 +90,10 @@
        "escuro": true
       }
      ]
+    },
+    "ES": {
+     "nota": "São 12 casas em 8 cidades, do mar à serra. Para começar: Correria Music Bar e Oldskull Bar (Vila Velha), Casa da Gruta (Vitória), Drakkar Rock Bar (Cachoeiro de Itapemirim), Red Rock Music Pub (Santa Teresa) e Planet Rock Pub (São Mateus). Bandas capixabas com mulheres para ouvir: Not I, Madellena, Julia e as Choronas, Laís Stone e Dona Fran. Linhares, Aracruz e Cariacica ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
     }
    }
   },
@@ -3990,6 +3994,288 @@
    },
    "extra": [],
    "fonte": "Perfil da casa"
+  },
+  {
+   "id": "correria-music-bar",
+   "nome": "Correria Music Bar",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vila Velha",
+   "local": "Vila Velha · Av. Estudante José Júlio de Souza, 740, Praia de Itaparica",
+   "foto": {
+    "src": "/assets/img/mapa-correria.jpg",
+    "alt": "Público do Correria Music Bar com as mãos para cima na festa de 18 anos",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Festa de 18 anos do Correria, em 12 de dezembro de 2026. Foto: reprodução / Vore",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Desde 2008 na orla de Itaparica. Já recebeu Dead Fish, os gregos do Rotting Christ e, na mesma noite, Ratos de Porão e Eskröta.",
+    "A festa de 18 anos foi em 12 de dezembro de 2026. A agenda também tem noites de pagode e forró."
+   ],
+   "instagram": {
+    "handle": "@correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   },
+   "extra": [],
+   "fonte": "ES Brasil (fevereiro de 2025); O Capixaba (outubro de 2025); agenda da casa"
+  },
+  {
+   "id": "oldskull-bar",
+   "nome": "Oldskull Bar",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vila Velha",
+   "local": "Vila Velha · Av. Carlos Lindenberg, 5126, Planalto",
+   "foto": {
+    "src": "/assets/img/mapa-oldskull.jpg",
+    "alt": "Os três integrantes da Guitarria abraçados e sorrindo no Oldskull Bar",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Guitarria no Oldskull, em 12 de dezembro de 2026. Foto: Renato Just",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Punk, hardcore e metal na avenida Carlos Lindenberg. Em novembro de 2026, o festival da Esfirra Crew foi de graça, com a Morcegula.",
+    "Em dezembro, Edax, Feio e Guitarria tocaram na mesma noite."
+   ],
+   "instagram": {
+    "handle": "@oldskull_bar",
+    "url": "https://www.instagram.com/oldskull_bar/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Espírito Santo; posts da casa e das bandas"
+  },
+  {
+   "id": "casa-da-gruta",
+   "nome": "Casa da Gruta",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · Escadaria Cristóvão Colombo, 10, Parque Gruta da Onça, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-casa-da-gruta.jpg",
+    "alt": "Integrantes da Kafemachine posam com o público da Casa da Gruta",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Kafemachine e o público na Casa da Gruta, em 5 de dezembro de 2026. Foto: Kafemachine",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Fica numa escadaria do Centro e abre a porta para o punk do coletivo MatilhaPunx. Em 2025, recebeu as suecas Contorture e Vicious Irene.",
+    "Em dezembro de 2026, o La Venganza Fest teve roda de conversa sobre pessoas trans na cena."
+   ],
+   "instagram": {
+    "handle": "@casadagruta",
+    "url": "https://www.instagram.com/casadagruta/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Espírito Santo; posts do coletivo MatilhaPunx"
+  },
+  {
+   "id": "drakkar-rock-bar",
+   "nome": "Drakkar Rock Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Cachoeiro de Itapemirim",
+   "local": "Cachoeiro de Itapemirim · R. José Viana de Morais, 2, Alto Monte Cristo",
+   "foto": {
+    "src": "/assets/img/mapa-drakkar.jpg",
+    "alt": "A banda Edax no palco do Drakkar Rock Bar, sob luz verde",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Edax no palco do Drakkar, em 10 de outubro de 2026. Foto: reprodução / Edax",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O metal do sul do estado passa por aqui. A Edax, de Vitória, tocou na casa em outubro de 2026 e saiu elogiando o equipamento.",
+    "Em 13 de dezembro, a casa levou o rock para a antiga estação de trem e juntou brinquedos para mais de 300 crianças."
+   ],
+   "instagram": {
+    "handle": "@drakkarrockbar",
+    "url": "https://www.instagram.com/drakkarrockbar/"
+   },
+   "extra": [],
+   "fonte": "Posts da casa e da Edax"
+  },
+  {
+   "id": "red-rock-music-pub",
+   "nome": "Red Rock Music Pub",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Santa Teresa",
+   "local": "Santa Teresa · R. Coronel Bonfim, 77, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-red-rock.jpg",
+    "alt": "A Red Rock Band toca ao ar livre, com o público em volta, no Rock na Praça",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Red Rock Band no Rock na Praça, em 2026. Imagem: reprodução / Red Rock Pub",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Na serra, o pub põe a banda na rua: o Rock na Praça é gratuito e acontece na Praça Primo Sancio."
+   ],
+   "instagram": {
+    "handle": "@redrock_pub",
+    "url": "https://www.instagram.com/redrock_pub/"
+   },
+   "extra": [],
+   "fonte": "A Gazeta (fevereiro de 2023); posts da casa"
+  },
+  {
+   "id": "planet-rock-pub",
+   "nome": "Planet Rock Pub",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "São Mateus",
+   "local": "São Mateus · Av. Esbertalina Barbosa Damiani, 282, Guriri Norte",
+   "foto": {
+    "src": "/assets/img/mapa-planet-rock.jpg",
+    "alt": "Os quatro integrantes da Rastaclone sorriem no Planet Rock Pub",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Rastaclone no Planet Rock, em 2026. Foto: reprodução / Planet Rock Pub",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "No norte do estado, o rock também fica perto do mar. A casa existe desde 2017 e fez em agosto de 2026 a sexta edição do Moto Fest.",
+    "Em 23 de janeiro de 2027, recebe o Fenrir Rock Fest, com entrada gratuita."
+   ],
+   "instagram": {
+    "handle": "@planetrockpubguriri",
+    "url": "https://www.instagram.com/planetrockpubguriri/"
+   },
+   "extra": [],
+   "fonte": "Posts da casa e do Fenrir"
+  },
+  {
+   "id": "garage-pub-serra",
+   "nome": "Garage Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Serra",
+   "local": "Serra · R. Álvares Cabral, 78, Parque Residencial Laranjeiras",
+   "texto": [
+    "Fez em outubro de 2026 uma noite para os 50 anos do punk."
+   ],
+   "instagram": {
+    "handle": "@garagerockpub2",
+    "url": "https://www.instagram.com/garagerockpub2/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "motor-rockers-pub",
+   "nome": "Motor Rockers Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. João da Cruz, 241, Praia do Canto",
+   "texto": [
+    "Rock ao vivo na Praia do Canto."
+   ],
+   "instagram": {
+    "handle": "@motor_rockers",
+    "url": "https://www.instagram.com/motor_rockers/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "pub-426",
+   "nome": "Pub 426",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. João da Cruz, 370, Praia do Canto",
+   "texto": [
+    "Bandas ao vivo na mesma rua do Motor Rockers."
+   ],
+   "instagram": {
+    "handle": "@pub.426",
+    "url": "https://www.instagram.com/pub.426/"
+   },
+   "extra": [],
+   "fonte": "A Gazeta (fevereiro de 2023); agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "casa-caipora",
+   "pilula": "Reabre em janeiro",
+   "nome": "Casa Caipora",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. Nestor Gomes, 168, Centro",
+   "texto": [
+    "Recebeu em 2026 o Festival Hardcore Vitória e o Festival MatilhaPunx. Mudou de gestão e prevê reabrir na segunda quinzena de janeiro de 2027: confira antes de ir."
+   ],
+   "extra": [],
+   "fonte": "A Gazeta (21/12/2026)",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "id": "bunker-music",
+   "nome": "Bunker Music",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Colatina",
+   "local": "Colatina · Av. Fioravante Rossi, 333",
+   "texto": [
+    "Fez em agosto de 2026 a segunda Bunker Fest, de rock. No resto do ano, a agenda é variada."
+   ],
+   "instagram": {
+    "handle": "@bunkermusiccolatina",
+    "url": "https://www.instagram.com/bunkermusiccolatina/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "bells-pub",
+   "nome": "Bells Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Guarapari",
+   "local": "Guarapari · Praia do Morro",
+   "texto": [
+    "Shows de rock na Praia do Morro."
+   ],
+   "extra": [],
+   "fonte": "Agenda de shows de setembro de 2026",
+   "foto": null,
+   "instagram": null
   },
   {
    "id": "ninho-de-caba",

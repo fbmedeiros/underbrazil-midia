@@ -51,6 +51,7 @@ def foto_tag(c, cls='dir-foto', lazy=True):
 def pilula(c):
     if c['status'] == 'fechou': return '<span class="rc-pill">Fechou</span>'
     if c['status'] == 'fila': return '<span class="rc-pill">Em apuração</span>'
+    if c.get('pilula'): return '<span class="rc-pill">%s</span>' % c['pilula']  # casa que vai reabrir, por exemplo
     return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', 'Destaque' if c['tag'] else 'Aberta')
 
 def card(c, nivel):  # card compacto (visual da Rede, 19/12): foto, pílula, nome, endereço; os detalhes ficam na página da casa
@@ -261,6 +262,7 @@ def casa(c, cc, cs):
     onde = c['local'].split(' · ', 1)
     end = onde[1] if len(onde) > 1 else ''
     st = {'aberta': 'Aberta', 'fechou': 'Fechou', 'fila': 'Na fila (em apuração)'}[c['status']]
+    st = c.get('pilula') or st
     texto = ''.join('<p>%s</p>' % t for t in c['texto'])
     extra = ''.join('<p class="casa-extra">%s</p>' % x for x in c['extra'])
     fonte = ('<p class="casa-fonte"><b>Fontes</b> %s</p>' % c['fonte']) if c.get('fonte') else ''
