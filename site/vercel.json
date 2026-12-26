@@ -74,6 +74,16 @@
       "permanent": false
     },
     {
+      "source": "/sessao",
+      "destination": "/materias/zumbis-do-espaco",
+      "permanent": false
+    },
+    {
+      "source": "/zumbis",
+      "destination": "/materias/zumbis-do-espaco",
+      "permanent": false
+    },
+    {
       "source": "/iglesia",
       "destination": "/materias/la-iglesia",
       "permanent": false
