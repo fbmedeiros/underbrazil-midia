@@ -79,6 +79,11 @@
       "permanent": false
     },
     {
+      "source": "/sustenido",
+      "destination": "/materias/maracatu-atomico",
+      "permanent": false
+    },
+    {
       "source": "/punhodemahin",
       "destination": "/materias/punho-de-mahin",
       "permanent": false
