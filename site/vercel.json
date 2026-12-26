@@ -79,6 +79,11 @@
       "permanent": false
     },
     {
+      "source": "/claustro",
+      "destination": "/materias/violeta-de-outono",
+      "permanent": false
+    },
+    {
       "source": "/sustenido",
       "destination": "/materias/maracatu-atomico",
       "permanent": false
