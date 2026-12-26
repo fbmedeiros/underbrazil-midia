@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/gaveta",
+      "destination": "/materias/rita-lee-cilibrinas",
+      "permanent": false
+    },
+    {
       "source": "/gutural",
       "destination": "/materias/baixo-calao",
       "permanent": false
