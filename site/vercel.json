@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/gutural",
+      "destination": "/materias/baixo-calao",
+      "permanent": false
+    },
+    {
       "source": "/arandu",
       "destination": "/materias/arandu-arakuaa",
       "permanent": false
