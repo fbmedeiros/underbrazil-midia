@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/iglesia",
+      "destination": "/materias/la-iglesia",
+      "permanent": false
+    },
+    {
       "source": "/veneno",
       "destination": "/materias/malvada",
       "permanent": false
