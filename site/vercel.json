@@ -69,6 +69,11 @@
       "permanent": false
     },
     {
+      "source": "/arandu",
+      "destination": "/materias/arandu-arakuaa",
+      "permanent": false
+    },
+    {
       "source": "/iglesia",
       "destination": "/materias/la-iglesia",
       "permanent": false
