@@ -102,6 +102,16 @@
      "botoes": []
     }
    }
+  },
+  "Norte": {
+   "nota": "O Norte começa pelo Pará: 12 casas em Belém, Santarém e Castanhal. Ninho de Caba, em Icoaraci, Espaço Arbóreas, em Santarém, Studio Pub, Na Figueredo e Lollo Pub, em Belém, e Empório Central, em Castanhal, abrem a lista. Os outros estados do Norte ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "botoes": [],
+   "estados": {
+    "PA": {
+     "nota": "São 12 casas em 3 cidades: Belém, Santarém e Castanhal. Para começar: Ninho de Caba (Icoaraci), Espaço Arbóreas (Santarém), Studio Pub, Na Figueredo e Lollo Pub (Belém) e Empório Central (Castanhal). Bandas do Pará com mulheres para ouvir: Klitores Kaos, de Belém, e DOP30, de Santarém, com Samara Melo no vocal. Marabá, Parauapebas e Altamira ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
   }
  },
  "destaques": [
@@ -3980,6 +3990,291 @@
    },
    "extra": [],
    "fonte": "Perfil da casa"
+  },
+  {
+   "id": "ninho-de-caba",
+   "nome": "Ninho de Caba",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Padre Júlio Maria, 1494, Ponta Grossa, Icoaraci",
+   "foto": {
+    "src": "/assets/img/mapa-ninho-de-caba.jpg",
+    "alt": "Banda Baixo Calão no palco do Ninho de Caba, com o público colado na frente",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Baixo Calão no Ninho de Caba. Imagem: Nata Nachthexen / YouTube",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "A casa de Icoaraci chegou aos 7 anos em dezembro de 2026, com uma noite punk de graça no cartaz: Escárnio, Akanã e Rebeldes Sem Causa.",
+    "Em 7 de fevereiro de 2027, o palco é da Hero Dishonest, banda finlandesa que toca hardcore desde 1999."
+   ],
+   "instagram": {
+    "handle": "@ninhodecaba",
+    "url": "https://www.instagram.com/ninhodecaba/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026); Agenda Rock e Big Rock and Roll (novembro de 2026)"
+  },
+  {
+   "id": "espaco-arboreas",
+   "nome": "Espaço Arbóreas",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Santarém",
+   "local": "Santarém · R. Pindobal, 10, Maracanã I",
+   "foto": {
+    "src": "/assets/img/mapa-espaco-arboreas.jpg",
+    "alt": "Vocalista canta no palco do Festival Arbóreas, com baterista ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Festival Arbóreas, no Mirante de Santarém, em 14 de novembro de 2026. Foto: Norte Rewind",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Um coletivo de mulheres toca o espaço e oferece ensaio e hospedagem para bandas femininas.",
+    "Em novembro de 2026, o festival delas juntou doações para os brigadistas que enfrentam as queimadas em Alter do Chão."
+   ],
+   "instagram": {
+    "handle": "@arboreas_",
+    "url": "https://www.instagram.com/arboreas_/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Pará; Mídia Ninja (outubro de 2026); perfil do coletivo"
+  },
+  {
+   "id": "studio-pub",
+   "nome": "Studio Pub",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Trav. Presidente Pernambuco, 277, Batista Campos",
+   "foto": {
+    "src": "/assets/img/mapa-studio-pub.jpg",
+    "alt": "Antes do Erro no palco do Studio Pub, sob luz verde, com o público na frente",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Antes do Erro no Studio Pub, em 26 de novembro de 2026. Foto: Duda Santana",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Abriu num antigo estúdio de gravação de vídeo e virou reduto das bandas cover. Só que o autoral também tem noite lá.",
+    "Em novembro de 2026, a Antes do Erro lançou o disco “Piromania” na casa. Três dias depois, foi a vez do Belém Hardcore."
+   ],
+   "instagram": {
+    "handle": "@studiopubbelem",
+    "url": "https://www.instagram.com/studiopubbelem/"
+   },
+   "extra": [],
+   "fonte": "O Liberal (15/04/2023); DOL (2022); perfil da casa"
+  },
+  {
+   "id": "na-figueredo",
+   "nome": "Na Figueredo",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Av. Gentil Bittencourt, 449",
+   "foto": {
+    "src": "/assets/img/mapa-na-figueredo.jpg",
+    "alt": "Vocalista da Molho Negro canta colado ao microfone, sob luz azul",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Molho Negro na Na Figueredo, em 11 de setembro de 2026. Foto: @jotamustdie",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Começou com camisetas pintadas, em 1983. Virou loja, selo e palco.",
+    "Em setembro de 2026, a Molho Negro tocou lá, de volta à cidade onde nasceu. Em outubro, foi a vez dos Delinquentes, recém-chegados de turnê na Europa."
+   ],
+   "instagram": {
+    "handle": "@nafigueredo",
+    "url": "https://www.instagram.com/nafigueredo/"
+   },
+   "extra": [],
+   "fonte": "Entrevista à UFPA (2018); O Liberal (setembro e outubro de 2026)"
+  },
+  {
+   "id": "lollo-pub",
+   "nome": "Lollo Pub",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Arcipreste Manoel Teodoro, 622, Campina",
+   "foto": {
+    "src": "/assets/img/mapa-lollo-pub.jpg",
+    "alt": "Público de braços erguidos no Lollo Pub",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Antes do Erro no meio do público do Lollo Pub, em 18 de dezembro de 2026. Foto: @jotamustdie",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Na última sexta antes do Natal de 2026, a entrada foi “pague quanto quiser”. No palco, Antes do Erro, Youth or Die e Chorume.",
+    "Em outubro, a casa abriu duas sextas para bandas novas no Ciriu’s Rock Fest, a R$ 10."
+   ],
+   "instagram": {
+    "handle": "@lollopub622",
+    "url": "https://www.instagram.com/lollopub622/"
+   },
+   "extra": [],
+   "fonte": "Diário do Pará (outubro de 2026); perfil da casa"
+  },
+  {
+   "id": "emporio-central",
+   "nome": "Empório Central",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal · Tv. Quintino Bocaiúva, 2361, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-emporio-central.jpg",
+    "alt": "Baterista toca no Empório Central, com o letreiro da casa ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Ho Ho’ll Rock Solidário no Empório Central, em dezembro de 2026. Foto: João Franko",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O bar montou um estúdio, ainda em fase de testes, e já fez dois sábados de rock em dezembro de 2026.",
+    "O Ho Ho’ll Rock Solidário pedia alimento na entrada. As cestas foram entregues na véspera de Natal."
+   ],
+   "instagram": {
+    "handle": "@emporio_central1",
+    "url": "https://www.instagram.com/emporio_central1/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "black-dog-rock-bar",
+   "nome": "Black Dog Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Santarém",
+   "local": "Santarém · Trav. Sorriso de Maria, 280, Jardim Santarém",
+   "foto": null,
+   "texto": [
+    "Bar de rock de Santarém, com agenda ativa em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@bar_blackdog",
+    "url": "https://www.instagram.com/bar_blackdog/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "mad-rock-garage",
+   "nome": "Mad Rock Garage",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Tv. Lomas Valentinas, 1687, Marco",
+   "foto": null,
+   "texto": [
+    "Garagem de rock no bairro do Marco, com agenda ativa em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@madrockgarage",
+    "url": "https://www.instagram.com/madrockgarage/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "cafe-com-arte",
+   "nome": "Café com Arte",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Trav. Rui Barbosa, 1437, Nazaré",
+   "foto": null,
+   "texto": [
+    "DJs e bandas dividem a noite na casa de Nazaré."
+   ],
+   "instagram": {
+    "handle": "@cafecomarte",
+    "url": "https://www.instagram.com/cafecomarte/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "cervejaria-uriboca",
+   "nome": "Cervejaria Uriboca",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Bernal do Couto, 579",
+   "foto": null,
+   "texto": [
+    "Cervejaria com bandas ao vivo na agenda de dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@cervejariauriboca",
+    "url": "https://www.instagram.com/cervejariauriboca/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "bar-novos-baianos",
+   "nome": "Bar Novos Baianos",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal",
+   "foto": null,
+   "texto": [
+    "Bar com som ao vivo em Castanhal, com agenda ativa em dezembro de 2026. O endereço está no perfil da casa: confirme antes de ir."
+   ],
+   "instagram": {
+    "handle": "@novosbaianosbar",
+    "url": "https://www.instagram.com/novosbaianosbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "pub-verde-et",
+   "nome": "Pub Verde ET",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal · Perto do Sesc",
+   "foto": null,
+   "texto": [
+    "Recebeu o Rock na Cuia, em 12 de julho de 2026. Ainda não achamos o perfil nem o número da casa: se você conhece, manda para a gente."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Liberal (julho de 2026)"
   }
  ]
 }

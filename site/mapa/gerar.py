@@ -134,6 +134,7 @@ def nota_reg(r):
     if r not in D['regioes']: return ''
     g = D['regioes'][r]
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
+    if not bt: return '<aside class="dir-nota"><h2>O rock no %s</h2><p>%s</p></aside>' % (r, g['nota'])  # edição ainda sem post no Instagram
     return '<aside class="dir-nota"><h2>A edição %s no Instagram</h2><p>%s</p><p class="dir-nota-bt">%s</p></aside>' % ('do ' + r if r != 'Centro-Oeste' else 'do Centro-Oeste', g['nota'], bt)
 
 def edicao_uf(r, u):
