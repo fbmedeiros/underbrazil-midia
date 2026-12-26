@@ -79,6 +79,11 @@
       "permanent": false
     },
     {
+      "source": "/punhodemahin",
+      "destination": "/materias/punho-de-mahin",
+      "permanent": false
+    },
+    {
       "source": "/gutural",
       "destination": "/materias/baixo-calao",
       "permanent": false
