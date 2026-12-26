@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-26",
  "ufs_regiao": {
   "AC": "Norte",
   "AP": "Norte",
@@ -94,8 +94,14 @@
    }
   },
   "Centro-Oeste": {
-   "nota": "Última atualização: 23 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon, Shiva e Toca da Onça, em Goiânia, além de palcos de rua, porões e uma casa em Catalão. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Anápolis, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
-   "botoes": []
+   "nota": "Última atualização: 26 de dezembro de 2026. O Centro-Oeste começa por Goiás: Martim Cererê, Zona Pub, De Leon, Shiva e Toca da Onça, em Goiânia, além de palcos de rua, porões e uma casa em Catalão. Mulheres da cena goiana para ouvir: Salma Jô (Carne Doce), Mariana Barros (Sangra D'Água), Virgínia Perê (Abajur Always On), Thaís Michelone (Ousel) e BRVNKS. Anápolis, Jataí e Itumbiara ainda estão sem casa no mapa: conhece alguma? Manda para a gente. No Distrito Federal, 16 casas em 8 regiões, de Samambaia ao Gama: Toinha Rock Pub, Infinu, Cio das Artes, Raven Hall e Oldschool abrem a lista.",
+   "botoes": [],
+   "estados": {
+    "DF": {
+     "nota": "São 16 casas em 8 regiões, de Samambaia ao Gama. Para começar: Toinha Rock Pub (Samambaia), Infinu (Asa Sul), Cio das Artes (Ceilândia), Raven Hall (Guará) e Oldschool Rock Bar (Taguatinga). Bandas do DF com mulheres para ouvir: Kaos Klitoriano, Haynna e Os Verdes, Mitsein e Arguerom. Sobradinho, Planaltina e Recanto das Emas ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
   }
  },
  "destaques": [
@@ -3620,6 +3626,360 @@
    "instagram": null,
    "extra": [],
    "fonte": "Tribuna do Paraná (03/07/2026)"
+  },
+  {
+   "id": "toinha-rock-pub",
+   "nome": "Toinha Rock Pub",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Samambaia",
+   "local": "Samambaia · QN 208, Conj. C, Lote 3, Samambaia Norte",
+   "foto": {
+    "src": "/assets/img/mapa-toinha.jpg",
+    "alt": "Três músicos da Corvus tocando no palco do Toinha Rock Pub, com o letreiro da casa ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Corvus no Toinha Rock Pub, em 18 de dezembro de 2026. Imagem: reprodução / Corvus",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Demitida em 2009, Antônia Francisca, a Toinha, abriu uma distribuidora de bebidas dois meses depois, com o filho Fábio. Virou ponto do rock.",
+    "“Eu sempre fui apaixonada por rock n’roll, mas na cidade não tinha opções de lazer com esse tema”, contou ela ao Correio Braziliense em 2025."
+   ],
+   "instagram": {
+    "handle": "@toinharockpub",
+    "url": "https://www.instagram.com/toinharockpub/"
+   },
+   "extra": [],
+   "fonte": "Correio Braziliense (25/10/2025); perfil da casa"
+  },
+  {
+   "id": "infinu",
+   "nome": "Infinu",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Plano Piloto",
+   "local": "Plano Piloto · CRS 506, Bloco A, Loja 67, Asa Sul",
+   "foto": {
+    "src": "/assets/img/mapa-infinu.jpg",
+    "alt": "A banda Nightwölf posa diante do público lotado da Infinu",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Nightwölf e o público da Infinu, em 6 de dezembro de 2026. Foto: Albert Araújo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Quem abriu a casa foi a turma do festival PicniK. Só no primeiro ano, foram cerca de 400 shows.",
+    "The Varukers, Garotos Podres e o BSB Punk Fest passaram por lá em 2026."
+   ],
+   "instagram": {
+    "handle": "@infinubsb",
+    "url": "https://www.instagram.com/infinubsb/"
+   },
+   "extra": [],
+   "fonte": "Correio Braziliense (abril de 2025 e abril de 2026); agenda da casa"
+  },
+  {
+   "id": "cio-das-artes",
+   "nome": "Cio das Artes",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Ceilândia",
+   "local": "Ceilândia · EQNP 10/14, P Sul",
+   "foto": {
+    "src": "/assets/img/mapa-cio-das-artes.jpg",
+    "alt": "Dois guitarristas da Axion no palco do Cio das Artes, sob luz roxa",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Axion no Cio das Artes, em 5 de dezembro de 2026. Foto: Primelo Photo",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O espaço do professor aposentado Reginaldo Dias existe há mais de 40 anos no P Sul. Foi lá que o Violator festejou os 20 anos do “Chemical Assault”.",
+    "Em dezembro de 2026, a Axion lançou o primeiro EP na casa: cinco bandas de metal, de graça."
+   ],
+   "instagram": {
+    "handle": "@ciodasartes",
+    "url": "https://www.instagram.com/ciodasartes/"
+   },
+   "extra": [],
+   "fonte": "Agência de Notícias CEUB (maio de 2022); posts da Axion e do público"
+  },
+  {
+   "id": "raven-hall",
+   "nome": "Raven Hall",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Guará",
+   "local": "Guará · SOF Sul, Quadra 9, Conj. A",
+   "foto": {
+    "src": "/assets/img/mapa-raven-hall.jpg",
+    "alt": "The White Buffalo tocando violão no palco da Raven Hall",
+    "w": "1000",
+    "h": "625",
+    "legenda": "The White Buffalo na Raven Hall, em 18 de novembro de 2026. Foto: Erika Meier / Cult 22",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "A casa abriu em 12 de setembro de 2026, com a Nervosa.",
+    "Em menos de três meses, recebeu também o After Forever, da Holanda, o Korzus e o The White Buffalo."
+   ],
+   "instagram": {
+    "handle": "@ravenhall.bsb",
+    "url": "https://www.instagram.com/ravenhall.bsb/"
+   },
+   "extra": [],
+   "fonte": "Cogumelo Media; agenda da casa"
+  },
+  {
+   "id": "oldschool-rock-bar",
+   "nome": "Oldschool Rock Bar",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Taguatinga",
+   "local": "Taguatinga · QNJ 18, Área Especial, Lote 4, Loja 11, Taguatinga Norte",
+   "foto": {
+    "src": "/assets/img/mapa-oldschool.jpg",
+    "alt": "Dois homens apontam para a câmera no palco do Oldschool Rock Bar, sob luz azul",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Noite do Pumpkins Tribute, em 4 de dezembro de 2026. Foto: Edson Geovaks",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "É a mais nova do mapa: abriu em 6 de novembro de 2026, com três dias de metal.",
+    "Fica no endereço do antigo Moto Rock & Cia, que em setembro recebeu o Sinta a Liga, festival só com bandas lideradas por mulheres."
+   ],
+   "instagram": {
+    "handle": "@oldschoolrock_bar",
+    "url": "https://www.instagram.com/oldschoolrock_bar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa; Circuito Underground de Festivais"
+  },
+  {
+   "id": "culto-rock-bar",
+   "nome": "Culto Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Plano Piloto",
+   "local": "Plano Piloto · SDS, Conic, subsolo, Asa Sul",
+   "foto": null,
+   "texto": [
+    "Punk, pós-punk e gótico no subsolo do Conic, para onde o bar se mudou depois de sair da Asa Norte."
+   ],
+   "instagram": {
+    "handle": "@cultorockbar",
+    "url": "https://www.instagram.com/cultorockbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "zepelim",
+   "nome": "Zepelim",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Plano Piloto",
+   "local": "Plano Piloto · SHCGN 713, Loja 27, Asa Norte",
+   "foto": null,
+   "texto": [
+    "Rock autoral no subsolo da 713 Norte."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Post da banda Illinois (dezembro de 2026)"
+  },
+  {
+   "id": "uk-music-hall",
+   "nome": "UK Music Hall",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Plano Piloto",
+   "local": "Plano Piloto · CLS 411, Asa Sul",
+   "foto": null,
+   "texto": [
+    "Pop rock e clássicos na 411 Sul."
+   ],
+   "instagram": {
+    "handle": "@ukmusichall",
+    "url": "https://www.instagram.com/ukmusichall/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "galpao-17-df",
+   "nome": "Galpão 17",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Guará",
+   "local": "Guará · SMAS, Área Especial G, Conj. A, Lotes 16/17",
+   "foto": null,
+   "texto": [
+    "Fez 8 anos em setembro de 2026, com o Detrito Federal."
+   ],
+   "instagram": {
+    "handle": "@galpao17df",
+    "url": "https://www.instagram.com/galpao17df/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "aruc",
+   "nome": "Aruc",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Cruzeiro",
+   "local": "Cruzeiro · SRES, Área Especial 8, Cruzeiro Velho",
+   "foto": null,
+   "texto": [
+    "A escola de samba que recebe o Headbangers Attack, em 22ª edição em 2026."
+   ],
+   "instagram": {
+    "handle": "@aruc.oficial",
+    "url": "https://www.instagram.com/aruc.oficial/"
+   },
+   "extra": [],
+   "fonte": "Shotgun; Alô Brasília"
+  },
+  {
+   "id": "london-music-bar",
+   "nome": "London Music Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Águas Claras",
+   "local": "Águas Claras · Av. Jacarandá, 22",
+   "foto": null,
+   "texto": [
+    "Bandas de rock na Avenida Jacarandá. A casa também tem um endereço na 409 Sul."
+   ],
+   "instagram": {
+    "handle": "@londonmusicbar",
+    "url": "https://www.instagram.com/londonmusicbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "shot-rock-bar",
+   "nome": "Shot Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Taguatinga",
+   "local": "Taguatinga · QNF 23, Lote 39, Taguatinga Norte",
+   "foto": null,
+   "texto": [
+    "Marcou show até para a noite de Natal de 2026."
+   ],
+   "instagram": {
+    "handle": "@shotrockbar",
+    "url": "https://www.instagram.com/shotrockbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "palco-pro",
+   "nome": "Palco Pró",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Taguatinga",
+   "local": "Taguatinga · CND 4, Lote 4, Loja 3, Praça do Bicalho, Taguatinga Norte",
+   "foto": null,
+   "texto": [
+    "Estúdio que vira casa de metal, para 60 pessoas. Recebeu o Cookies Metal Party em dezembro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "War Metal"
+  },
+  {
+   "id": "bar-do-kareka",
+   "nome": "Bar do Kareka",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Taguatinga",
+   "local": "Taguatinga · CNF 2, Taguatinga Norte",
+   "foto": null,
+   "texto": [
+    "O bar de rock da CNF 2."
+   ],
+   "instagram": {
+    "handle": "@kareka_bar",
+    "url": "https://www.instagram.com/kareka_bar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "casa-do-cantador",
+   "nome": "Casa do Cantador",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Ceilândia",
+   "local": "Ceilândia · QNN 32, Área Especial G",
+   "foto": null,
+   "texto": [
+    "A casa do repente também é do rock: em abril de 2026, fez os 10 anos do Rockcei, com Inocentes e The Mönic."
+   ],
+   "instagram": {
+    "handle": "@casadocantador",
+    "url": "https://www.instagram.com/casadocantador/"
+   },
+   "extra": [],
+   "fonte": "Divulgação do Rockcei (abril de 2026)"
+  },
+  {
+   "id": "coreto",
+   "nome": "Coreto",
+   "tag": "",
+   "status": "aberta",
+   "uf": "DF",
+   "regiao": "Centro-Oeste",
+   "cidade": "Gama",
+   "local": "Gama · Setor Leste",
+   "foto": null,
+   "texto": [
+    "Recebeu o 4º Casa1221 Fest, em julho de 2026."
+   ],
+   "instagram": {
+    "handle": "@coretobarecultura",
+    "url": "https://www.instagram.com/coretobarecultura/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
   }
  ]
 }
