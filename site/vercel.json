@@ -104,6 +104,11 @@
       "permanent": false
     },
     {
+      "source": "/limbo",
+      "destination": "/materias/fsnipes-limbo-jogo",
+      "permanent": false
+    },
+    {
       "source": "/iglesia",
       "destination": "/materias/la-iglesia",
       "permanent": false
