@@ -37,7 +37,8 @@ at = D['atualizado'].split('-'); ATUAL = '%d de %s de %s' % (int(at[2]), MESES[i
 # ---------- pedaços ----------
 def iniciais(nome):
     ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
-    return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    i = ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    return ps[1][:2].upper() if i in ('CU',) else i  # evita sigla que vira palavrão
 
 def foto_tag(c, cls='dir-foto', lazy=True):
     if not c.get('foto'):
