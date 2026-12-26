@@ -2014,6 +2014,24 @@
    "fonte": "https://billboard.com.br/",
    "fonte_nome": "Billboard Brasil",
    "mulheres": true
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "",
+   "titulo": "Zumbis do Espaço na La Iglesia",
+   "bandas": [
+    "Zumbis do Espaço",
+    "Mullets Contra o Tédio",
+    "Revolta77"
+   ],
+   "casa": "La Iglesia",
+   "endereco": "R. João Moura, 515, Pinheiros",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://shows.undershows.com.br/",
+   "fonte_nome": "Undershows",
+   "mulheres": false
   }
  ]
 }
