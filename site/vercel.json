@@ -49,6 +49,11 @@
       "permanent": false
     },
     {
+      "source": "/adolescentes",
+      "destination": "/materias/nova-geracao-do-rock-7-bandas",
+      "permanent": false
+    },
+    {
       "source": "/thrashdf",
       "destination": "/materias/volkana",
       "permanent": false
