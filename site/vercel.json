@@ -69,8 +69,28 @@
       "permanent": false
     },
     {
+      "source": "/pedido",
+      "destination": "/materias/cassia-eller-25-anos",
+      "permanent": false
+    },
+    {
       "source": "/gaveta",
       "destination": "/materias/rita-lee-cilibrinas",
+      "permanent": false
+    },
+    {
+      "source": "/claustro",
+      "destination": "/materias/violeta-de-outono",
+      "permanent": false
+    },
+    {
+      "source": "/sustenido",
+      "destination": "/materias/maracatu-atomico",
+      "permanent": false
+    },
+    {
+      "source": "/punhodemahin",
+      "destination": "/materias/punho-de-mahin",
       "permanent": false
     },
     {
@@ -91,6 +111,11 @@
     {
       "source": "/zumbis",
       "destination": "/materias/zumbis-do-espaco",
+      "permanent": false
+    },
+    {
+      "source": "/limbo",
+      "destination": "/materias/fsnipes-limbo-jogo",
       "permanent": false
     },
     {

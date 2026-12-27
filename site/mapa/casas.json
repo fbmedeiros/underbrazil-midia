@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "ufs_regiao": {
   "AC": "Norte",
   "AP": "Norte",
@@ -67,7 +67,7 @@
    }
   },
   "Sudeste": {
-   "nota": "Última atualização: 25 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "nota": "Última atualização: 27 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente. No Espírito Santo, 12 casas em 8 cidades, do mar à serra: Correria, Oldskull, Casa da Gruta, Drakkar, Red Rock e Planet Rock abrem a lista. Em São Paulo, 22 casas em 13 cidades: Hangar 110 e Veganaassoo (capital), 74 Club (Santo André), Mucha Breja (Santos), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos) abrem a lista.",
    "botoes": [
     {
      "txt": "Ver Minas Gerais no Instagram",
@@ -90,6 +90,14 @@
        "escuro": true
       }
      ]
+    },
+    "ES": {
+     "nota": "São 12 casas em 8 cidades, do mar à serra. Para começar: Correria Music Bar e Oldskull Bar (Vila Velha), Casa da Gruta (Vitória), Drakkar Rock Bar (Cachoeiro de Itapemirim), Red Rock Music Pub (Santa Teresa) e Planet Rock Pub (São Mateus). Bandas capixabas com mulheres para ouvir: Not I, Madellena, Julia e as Choronas, Laís Stone e Dona Fran. Linhares, Aracruz e Cariacica ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    },
+    "SP": {
+     "nota": "São 22 casas em 13 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), 74 Club (Santo André), Mucha Breja (Santos), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Piracicaba, Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
     }
    }
   },
@@ -99,6 +107,16 @@
    "estados": {
     "DF": {
      "nota": "São 16 casas em 8 regiões, de Samambaia ao Gama. Para começar: Toinha Rock Pub (Samambaia), Infinu (Asa Sul), Cio das Artes (Ceilândia), Raven Hall (Guará) e Oldschool Rock Bar (Taguatinga). Bandas do DF com mulheres para ouvir: Kaos Klitoriano, Haynna e Os Verdes, Mitsein e Arguerom. Sobradinho, Planaltina e Recanto das Emas ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
+  },
+  "Norte": {
+   "nota": "O Norte começa pelo Pará: 12 casas em Belém, Santarém e Castanhal. Ninho de Caba, em Icoaraci, Espaço Arbóreas, em Santarém, Studio Pub, Na Figueredo e Lollo Pub, em Belém, e Empório Central, em Castanhal, abrem a lista. Os outros estados do Norte ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+   "botoes": [],
+   "estados": {
+    "PA": {
+     "nota": "São 12 casas em 3 cidades: Belém, Santarém e Castanhal. Para começar: Ninho de Caba (Icoaraci), Espaço Arbóreas (Santarém), Studio Pub, Na Figueredo e Lollo Pub (Belém) e Empório Central (Castanhal). Bandas do Pará com mulheres para ouvir: Klitores Kaos, de Belém, e DOP30, de Santarém, com Samara Melo no vocal. Marabá, Parauapebas e Altamira ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
      "botoes": []
     }
    }
@@ -3980,6 +3998,1052 @@
    },
    "extra": [],
    "fonte": "Perfil da casa"
+  },
+  {
+   "id": "correria-music-bar",
+   "nome": "Correria Music Bar",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vila Velha",
+   "local": "Vila Velha · Av. Estudante José Júlio de Souza, 740, Praia de Itaparica",
+   "foto": {
+    "src": "/assets/img/mapa-correria.jpg",
+    "alt": "Público do Correria Music Bar com as mãos para cima na festa de 18 anos",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Festa de 18 anos do Correria, em 12 de dezembro de 2026. Foto: reprodução / Vore",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Desde 2008 na orla de Itaparica. Já recebeu Dead Fish, os gregos do Rotting Christ e, na mesma noite, Ratos de Porão e Eskröta.",
+    "A festa de 18 anos foi em 12 de dezembro de 2026. A agenda também tem noites de pagode e forró."
+   ],
+   "instagram": {
+    "handle": "@correriamusicbar",
+    "url": "https://www.instagram.com/correriamusicbar/"
+   },
+   "extra": [],
+   "fonte": "ES Brasil (fevereiro de 2025); O Capixaba (outubro de 2025); agenda da casa"
+  },
+  {
+   "id": "oldskull-bar",
+   "nome": "Oldskull Bar",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vila Velha",
+   "local": "Vila Velha · Av. Carlos Lindenberg, 5126, Planalto",
+   "foto": {
+    "src": "/assets/img/mapa-oldskull.jpg",
+    "alt": "Os três integrantes da Guitarria abraçados e sorrindo no Oldskull Bar",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Guitarria no Oldskull, em 12 de dezembro de 2026. Foto: Renato Just",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Punk, hardcore e metal na avenida Carlos Lindenberg. Em novembro de 2026, o festival da Esfirra Crew foi de graça, com a Morcegula.",
+    "Em dezembro, Edax, Feio e Guitarria tocaram na mesma noite."
+   ],
+   "instagram": {
+    "handle": "@oldskull_bar",
+    "url": "https://www.instagram.com/oldskull_bar/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Espírito Santo; posts da casa e das bandas"
+  },
+  {
+   "id": "casa-da-gruta",
+   "nome": "Casa da Gruta",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · Escadaria Cristóvão Colombo, 10, Parque Gruta da Onça, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-casa-da-gruta.jpg",
+    "alt": "Integrantes da Kafemachine posam com o público da Casa da Gruta",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Kafemachine e o público na Casa da Gruta, em 5 de dezembro de 2026. Foto: Kafemachine",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Fica numa escadaria do Centro e abre a porta para o punk do coletivo MatilhaPunx. Em 2025, recebeu as suecas Contorture e Vicious Irene.",
+    "Em dezembro de 2026, o La Venganza Fest teve roda de conversa sobre pessoas trans na cena."
+   ],
+   "instagram": {
+    "handle": "@casadagruta",
+    "url": "https://www.instagram.com/casadagruta/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Espírito Santo; posts do coletivo MatilhaPunx"
+  },
+  {
+   "id": "drakkar-rock-bar",
+   "nome": "Drakkar Rock Bar",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Cachoeiro de Itapemirim",
+   "local": "Cachoeiro de Itapemirim · R. José Viana de Morais, 2, Alto Monte Cristo",
+   "foto": {
+    "src": "/assets/img/mapa-drakkar.jpg",
+    "alt": "A banda Edax no palco do Drakkar Rock Bar, sob luz verde",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Edax no palco do Drakkar, em 10 de outubro de 2026. Foto: reprodução / Edax",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O metal do sul do estado passa por aqui. A Edax, de Vitória, tocou na casa em outubro de 2026 e saiu elogiando o equipamento.",
+    "Em 13 de dezembro, a casa levou o rock para a antiga estação de trem e juntou brinquedos para mais de 300 crianças."
+   ],
+   "instagram": {
+    "handle": "@drakkarrockbar",
+    "url": "https://www.instagram.com/drakkarrockbar/"
+   },
+   "extra": [],
+   "fonte": "Posts da casa e da Edax"
+  },
+  {
+   "id": "red-rock-music-pub",
+   "nome": "Red Rock Music Pub",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Santa Teresa",
+   "local": "Santa Teresa · R. Coronel Bonfim, 77, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-red-rock.jpg",
+    "alt": "A Red Rock Band toca ao ar livre, com o público em volta, no Rock na Praça",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Red Rock Band no Rock na Praça, em 2026. Imagem: reprodução / Red Rock Pub",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Na serra, o pub põe a banda na rua: o Rock na Praça é gratuito e acontece na Praça Primo Sancio."
+   ],
+   "instagram": {
+    "handle": "@redrock_pub",
+    "url": "https://www.instagram.com/redrock_pub/"
+   },
+   "extra": [],
+   "fonte": "A Gazeta (fevereiro de 2023); posts da casa"
+  },
+  {
+   "id": "planet-rock-pub",
+   "nome": "Planet Rock Pub",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "São Mateus",
+   "local": "São Mateus · Av. Esbertalina Barbosa Damiani, 282, Guriri Norte",
+   "foto": {
+    "src": "/assets/img/mapa-planet-rock.jpg",
+    "alt": "Os quatro integrantes da Rastaclone sorriem no Planet Rock Pub",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Rastaclone no Planet Rock, em 2026. Foto: reprodução / Planet Rock Pub",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "No norte do estado, o rock também fica perto do mar. A casa existe desde 2017 e fez em agosto de 2026 a sexta edição do Moto Fest.",
+    "Em 23 de janeiro de 2027, recebe o Fenrir Rock Fest, com entrada gratuita."
+   ],
+   "instagram": {
+    "handle": "@planetrockpubguriri",
+    "url": "https://www.instagram.com/planetrockpubguriri/"
+   },
+   "extra": [],
+   "fonte": "Posts da casa e do Fenrir"
+  },
+  {
+   "id": "garage-pub-serra",
+   "nome": "Garage Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Serra",
+   "local": "Serra · R. Álvares Cabral, 78, Parque Residencial Laranjeiras",
+   "texto": [
+    "Fez em outubro de 2026 uma noite para os 50 anos do punk."
+   ],
+   "instagram": {
+    "handle": "@garagerockpub2",
+    "url": "https://www.instagram.com/garagerockpub2/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "motor-rockers-pub",
+   "nome": "Motor Rockers Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. João da Cruz, 241, Praia do Canto",
+   "texto": [
+    "Rock ao vivo na Praia do Canto."
+   ],
+   "instagram": {
+    "handle": "@motor_rockers",
+    "url": "https://www.instagram.com/motor_rockers/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "pub-426",
+   "nome": "Pub 426",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. João da Cruz, 370, Praia do Canto",
+   "texto": [
+    "Bandas ao vivo na mesma rua do Motor Rockers."
+   ],
+   "instagram": {
+    "handle": "@pub.426",
+    "url": "https://www.instagram.com/pub.426/"
+   },
+   "extra": [],
+   "fonte": "A Gazeta (fevereiro de 2023); agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "casa-caipora",
+   "pilula": "Reabre em janeiro",
+   "nome": "Casa Caipora",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Vitória",
+   "local": "Vitória · R. Nestor Gomes, 168, Centro",
+   "texto": [
+    "Recebeu em 2026 o Festival Hardcore Vitória e o Festival MatilhaPunx. Mudou de gestão e prevê reabrir na segunda quinzena de janeiro de 2027: confira antes de ir."
+   ],
+   "extra": [],
+   "fonte": "A Gazeta (21/12/2026)",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "id": "bunker-music",
+   "nome": "Bunker Music",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Colatina",
+   "local": "Colatina · Av. Fioravante Rossi, 333",
+   "texto": [
+    "Fez em agosto de 2026 a segunda Bunker Fest, de rock. No resto do ano, a agenda é variada."
+   ],
+   "instagram": {
+    "handle": "@bunkermusiccolatina",
+    "url": "https://www.instagram.com/bunkermusiccolatina/"
+   },
+   "extra": [],
+   "fonte": "Agenda da casa",
+   "foto": null
+  },
+  {
+   "id": "bells-pub",
+   "nome": "Bells Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "ES",
+   "regiao": "Sudeste",
+   "cidade": "Guarapari",
+   "local": "Guarapari · Praia do Morro",
+   "texto": [
+    "Shows de rock na Praia do Morro."
+   ],
+   "extra": [],
+   "fonte": "Agenda de shows de setembro de 2026",
+   "foto": null,
+   "instagram": null
+  },
+  {
+   "id": "hangar-110",
+   "nome": "Hangar 110",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Rodolfo Miranda, 110, Bom Retiro",
+   "foto": {
+    "src": "/assets/img/mapa-sp-hangar.jpg",
+    "alt": "Bullet Bane tocando no palco do Hangar 110, visto do meio do público",
+    "w": "1000",
+    "h": "800",
+    "legenda": "Bullet Bane no Hangar 110, em dezembro de 2026. Foto: Piruka Photos",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Abriu em outubro de 1998, com o Gritando HC de atração principal e o CPM 22 na abertura.",
+    "Fechou no fim de 2017 e voltou em março de 2020, no mês em que a pandemia parou os shows. Em abril de 2027, recebe o Cockney Rejects."
+   ],
+   "instagram": {
+    "handle": "@hangar110",
+    "url": "https://www.instagram.com/hangar110/"
+   },
+   "extra": [],
+   "fonte": "Folha Vitória (fechamento em 2017); perfil da casa"
+  },
+  {
+   "id": "veganaassoo",
+   "nome": "Veganaassoo",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · Av. Dr. Assis Ribeiro, 8012, Ermelino Matarazzo",
+   "foto": {
+    "src": "/assets/img/mapa-sp-veganaassoo.jpg",
+    "alt": "Vocalista canta ao microfone diante de um mural colorido no Veganaassoo",
+    "w": "958",
+    "h": "766",
+    "legenda": "Noite da Funerea.x no Veganaassoo, em 18 de dezembro de 2026. Foto: reprodução / Funerea.x",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Pizzaria vegana, espaço cultural e palco na periferia da zona leste.",
+    "Para o show de 9 de janeiro de 2027, com quatro bandas, a casa anunciou entrada por um item de higiene, como sabonete, xampu ou absorvente, com doação para a Associação Transbordamos."
+   ],
+   "instagram": {
+    "handle": "@veganaassoo",
+    "url": "https://www.instagram.com/veganaassoo/"
+   },
+   "extra": [],
+   "fonte": "Site e perfil da casa"
+  },
+  {
+   "id": "74-club",
+   "nome": "74 Club",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Santo André",
+   "local": "Santo André · R. Itobi, 325, Vila Alpina",
+   "foto": {
+    "src": "/assets/img/mapa-sp-74-club.jpg",
+    "alt": "Dois vocalistas e um baixista da Paura cantando no 74 Club, com o público ao lado",
+    "w": "1000",
+    "h": "666",
+    "legenda": "Paura no 74 Club, em dezembro de 2026. Crédito: desconhecido",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "“17 anos dessa espelunca”: foi assim que a casa chamou a própria festa, em dezembro de 2026, com Garage Fuzz, Paura e Statues on Fire.",
+    "Banda e público dividem o mesmo tapete. Em 29 de janeiro de 2027, é a vez do Hero Dishonest, da Finlândia."
+   ],
+   "instagram": {
+    "handle": "@74club",
+    "url": "https://www.instagram.com/74club/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "mucha-breja",
+   "nome": "Mucha Breja",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Santos",
+   "local": "Santos · Av. Rei Alberto I, 161, Ponta da Praia",
+   "foto": {
+    "src": "/assets/img/mapa-sp-mucha-breja.jpg",
+    "alt": "Guitarrista e baixista da The Black Mutts cantando no palco do Mucha Breja",
+    "w": "1000",
+    "h": "563",
+    "legenda": "The Black Mutts no Mucha Breja, em 27 de setembro de 2026. Imagem: reprodução / rrb1088",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O rock pub da Ponta da Praia fez 11 anos em dezembro de 2026. Tem noite de cover, mas também Bayside Kings, de Santos, e Jonabug, de Marília.",
+    "No anúncio do show do Bayside Kings, o aviso: racismo, homofobia e xenofobia não entram."
+   ],
+   "instagram": {
+    "handle": "@muchabreja",
+    "url": "https://www.instagram.com/muchabreja/"
+   },
+   "extra": [],
+   "fonte": "Diário do Litoral (31/08/2026); perfil da casa"
+  },
+  {
+   "id": "asteroid",
+   "nome": "Asteroid",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Sorocaba",
+   "local": "Sorocaba · R. Aparecida, 737, Vila Santana",
+   "foto": {
+    "src": "/assets/img/mapa-sp-asteroid.jpg",
+    "alt": "Sugar Kane tocando no palco do Asteroid, com o logotipo da casa ao fundo",
+    "w": "1000",
+    "h": "563",
+    "legenda": "Sugar Kane no Asteroid, em 23 de outubro de 2026. Imagem: reprodução / Inside A5",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Quem abriu o bar, em dezembro de 2009, foi gente do Wry, banda da cidade. A casa tomou tanto tempo que a banda anunciou o fim no ano seguinte.",
+    "O Wry voltou, lançou disco em 2026, e o bar segue. Em 16 de janeiro de 2027 tem Garage Fuzz."
+   ],
+   "instagram": {
+    "handle": "@asteroid.bar",
+    "url": "https://www.instagram.com/asteroid.bar/"
+   },
+   "extra": [],
+   "fonte": "Sympla (página da casa); Sesc; perfil da casa"
+  },
+  {
+   "id": "hocus-pocus",
+   "nome": "Hocus Pocus",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São José dos Campos",
+   "local": "São José dos Campos · R. Paraibuna, 838, Jardim São Dimas",
+   "foto": {
+    "src": "/assets/img/mapa-sp-hocus-pocus.jpg",
+    "alt": "De Carne e Flor tocando no Hocus Pocus, com o público em volta do palco",
+    "w": "1000",
+    "h": "667",
+    "legenda": "De Carne e Flor no Hocus Pocus, em 15 de novembro de 2026. Foto: MTD Prod",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Estúdio e casa de shows desde 1994, quatro anos antes de o Hangar 110 abrir as portas na capital.",
+    "Em 2026, recebeu os ingleses do The Varukers e a primeira vez do De Carne e Flor na cidade."
+   ],
+   "instagram": {
+    "handle": "@hocuspocusstudiocafe",
+    "url": "https://www.instagram.com/hocuspocusstudiocafe/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "la-iglesia",
+   "nome": "La Iglesia",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. João Moura, 515, Pinheiros",
+   "foto": null,
+   "texto": [
+    "A casa faz os últimos shows em janeiro de 2027. A despedida está marcada para o dia 30."
+   ],
+   "instagram": {
+    "handle": "@laiglesia.sp",
+    "url": "https://www.instagram.com/laiglesia.sp/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "fofinho-rock-club",
+   "nome": "Fofinho Rock Club",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · Av. Celso Garcia, 2728, Belém",
+   "foto": null,
+   "texto": [
+    "Mais de 50 anos de rock na zona leste."
+   ],
+   "instagram": {
+    "handle": "@fofinhorockclub",
+    "url": "https://www.instagram.com/fofinhorockclub/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "burning-house",
+   "nome": "Burning House",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · Av. Santa Marina, 247, Água Branca",
+   "foto": null,
+   "texto": [
+    "Palco do metal: recebe o Hellripper, da Escócia, em 16 de janeiro de 2027."
+   ],
+   "instagram": {
+    "handle": "@burninghousesp",
+    "url": "https://www.instagram.com/burninghousesp/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "fffront",
+   "nome": "FFFront",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Purpurina, 199, Sumarezinho",
+   "foto": null,
+   "texto": [
+    "Do Hurtmold ao sludge, a programação é de música independente."
+   ],
+   "instagram": {
+    "handle": "@seufffront",
+    "url": "https://www.instagram.com/seufffront/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "a-porta-maldita",
+   "nome": "A Porta Maldita",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Luis Murat, 400, Pinheiros",
+   "foto": null,
+   "texto": [
+    "Palco para som independente e experimental."
+   ],
+   "instagram": {
+    "handle": "@aportamaldita",
+    "url": "https://www.instagram.com/aportamaldita/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "jai-club",
+   "nome": "Jai Club",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Vergueiro, 2676, Vila Mariana",
+   "foto": null,
+   "texto": [
+    "Recebe o Evergreen Terrace em 30 de janeiro de 2027."
+   ],
+   "instagram": {
+    "handle": "@jaiclub",
+    "url": "https://www.instagram.com/jaiclub/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "sweet-mogi",
+   "nome": "Sweet Mogi",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Mogi das Cruzes",
+   "local": "Mogi das Cruzes · Av. Voluntário Fernando Pinheiro Franco, 01, Centro",
+   "foto": null,
+   "texto": [
+    "O Bullet Bane já lotou a casa. Em 31 de janeiro de 2027 tem Dance of Days."
+   ],
+   "instagram": {
+    "handle": "@sweetmogi_",
+    "url": "https://www.instagram.com/sweetmogi_/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "estudio-warzone",
+   "nome": "Estúdio Warzone",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Santos",
+   "local": "Santos · R. Braz Cubas, 372A, Vila Mathias",
+   "foto": null,
+   "texto": [
+    "Hardcore dentro do estúdio."
+   ],
+   "instagram": {
+    "handle": "@estudiowarzone",
+    "url": "https://www.instagram.com/estudiowarzone/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "hangar-111",
+   "nome": "Hangar 111",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Jundiaí",
+   "local": "Jundiaí",
+   "foto": null,
+   "texto": [
+    "Tem show de graça em sábado à tarde."
+   ],
+   "instagram": {
+    "handle": "@hangar_111_musicbar",
+    "url": "https://www.instagram.com/hangar_111_musicbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "devils-pub",
+   "nome": "Devils Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Sorocaba",
+   "local": "Sorocaba · R. João Mendes Gomes, 31",
+   "foto": null,
+   "texto": [
+    "Recebe o Hero Dishonest, da Finlândia, em 30 de janeiro de 2027."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Agenda da turnê do Hero Dishonest"
+  },
+  {
+   "id": "lola-bar",
+   "nome": "Lola Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Campinas",
+   "local": "Campinas",
+   "foto": null,
+   "texto": [
+    "Indie e emo ao vivo."
+   ],
+   "instagram": {
+    "handle": "@lolabar.cps",
+    "url": "https://www.instagram.com/lolabar.cps/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "hup-sounds",
+   "nome": "HUP Sounds",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Americana",
+   "local": "Americana",
+   "foto": null,
+   "texto": [
+    "Esgotou com o Bayside Kings."
+   ],
+   "instagram": {
+    "handle": "@hup.sounds",
+    "url": "https://www.instagram.com/hup.sounds/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "studio-mirage",
+   "nome": "Studio Mirage",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Limeira",
+   "local": "Limeira · Av. Prof. Joaquim de Michieli, 755",
+   "foto": null,
+   "texto": [
+    "Já teve Rancore e Gloria. Em 4 de fevereiro de 2027, recebe o Hero Dishonest."
+   ],
+   "instagram": {
+    "handle": "@miragelimeira",
+    "url": "https://www.instagram.com/miragelimeira/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "mess",
+   "nome": "Mess",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Carlos",
+   "local": "São Carlos · Av. São Carlos, 2493",
+   "foto": null,
+   "texto": [
+    "Recebeu o Rancore em novembro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Agenda da turnê do Rancore"
+  },
+  {
+   "id": "toca-pub",
+   "nome": "Toca Pub",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Ribeirão Preto",
+   "local": "Ribeirão Preto · R. Marquês de Pombal, 124",
+   "foto": null,
+   "texto": [
+    "Metal: Aeternus, da Noruega, e Centinex, da Suécia, tocaram lá em dezembro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Sympla"
+  },
+  {
+   "id": "the-other-place",
+   "nome": "The Other Place",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Bauru",
+   "local": "Bauru · R. Basílio Stringheta, 6-40",
+   "foto": null,
+   "texto": [
+    "Faz open house com entrada grátis."
+   ],
+   "instagram": {
+    "handle": "@theotherplacebauru",
+    "url": "https://www.instagram.com/theotherplacebauru/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa"
+  },
+  {
+   "id": "ninho-de-caba",
+   "nome": "Ninho de Caba",
+   "tag": "Top 1",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Padre Júlio Maria, 1494, Ponta Grossa, Icoaraci",
+   "foto": {
+    "src": "/assets/img/mapa-ninho-de-caba.jpg",
+    "alt": "Banda Baixo Calão no palco do Ninho de Caba, com o público colado na frente",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Baixo Calão no Ninho de Caba. Imagem: Nata Nachthexen / YouTube",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "A casa de Icoaraci chegou aos 7 anos em dezembro de 2026, com uma noite punk de graça no cartaz: Escárnio, Akanã e Rebeldes Sem Causa.",
+    "Em 7 de fevereiro de 2027, o palco é da Hero Dishonest, banda finlandesa que toca hardcore desde 1999."
+   ],
+   "instagram": {
+    "handle": "@ninhodecaba",
+    "url": "https://www.instagram.com/ninhodecaba/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026); Agenda Rock e Big Rock and Roll (novembro de 2026)"
+  },
+  {
+   "id": "espaco-arboreas",
+   "nome": "Espaço Arbóreas",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Santarém",
+   "local": "Santarém · R. Pindobal, 10, Maracanã I",
+   "foto": {
+    "src": "/assets/img/mapa-espaco-arboreas.jpg",
+    "alt": "Vocalista canta no palco do Festival Arbóreas, com baterista ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Festival Arbóreas, no Mirante de Santarém, em 14 de novembro de 2026. Foto: Norte Rewind",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Um coletivo de mulheres toca o espaço e oferece ensaio e hospedagem para bandas femininas.",
+    "Em novembro de 2026, o festival delas juntou doações para os brigadistas que enfrentam as queimadas em Alter do Chão."
+   ],
+   "instagram": {
+    "handle": "@arboreas_",
+    "url": "https://www.instagram.com/arboreas_/"
+   },
+   "extra": [],
+   "fonte": "Mapa Cultural do Pará; Mídia Ninja (outubro de 2026); perfil do coletivo"
+  },
+  {
+   "id": "studio-pub",
+   "nome": "Studio Pub",
+   "tag": "Top 3",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Trav. Presidente Pernambuco, 277, Batista Campos",
+   "foto": {
+    "src": "/assets/img/mapa-studio-pub.jpg",
+    "alt": "Antes do Erro no palco do Studio Pub, sob luz verde, com o público na frente",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Antes do Erro no Studio Pub, em 26 de novembro de 2026. Foto: Duda Santana",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Abriu num antigo estúdio de gravação de vídeo e virou reduto das bandas cover. Só que o autoral também tem noite lá.",
+    "Em novembro de 2026, a Antes do Erro lançou o disco “Piromania” na casa. Três dias depois, foi a vez do Belém Hardcore."
+   ],
+   "instagram": {
+    "handle": "@studiopubbelem",
+    "url": "https://www.instagram.com/studiopubbelem/"
+   },
+   "extra": [],
+   "fonte": "O Liberal (15/04/2023); DOL (2022); perfil da casa"
+  },
+  {
+   "id": "na-figueredo",
+   "nome": "Na Figueredo",
+   "tag": "Top 4",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Av. Gentil Bittencourt, 449",
+   "foto": {
+    "src": "/assets/img/mapa-na-figueredo.jpg",
+    "alt": "Vocalista da Molho Negro canta colado ao microfone, sob luz azul",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Molho Negro na Na Figueredo, em 11 de setembro de 2026. Foto: @jotamustdie",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Começou com camisetas pintadas, em 1983. Virou loja, selo e palco.",
+    "Em setembro de 2026, a Molho Negro tocou lá, de volta à cidade onde nasceu. Em outubro, foi a vez dos Delinquentes, recém-chegados de turnê na Europa."
+   ],
+   "instagram": {
+    "handle": "@nafigueredo",
+    "url": "https://www.instagram.com/nafigueredo/"
+   },
+   "extra": [],
+   "fonte": "Entrevista à UFPA (2018); O Liberal (setembro e outubro de 2026)"
+  },
+  {
+   "id": "lollo-pub",
+   "nome": "Lollo Pub",
+   "tag": "Top 5",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Arcipreste Manoel Teodoro, 622, Campina",
+   "foto": {
+    "src": "/assets/img/mapa-lollo-pub.jpg",
+    "alt": "Público de braços erguidos no Lollo Pub",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Antes do Erro no meio do público do Lollo Pub, em 18 de dezembro de 2026. Foto: @jotamustdie",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Na última sexta antes do Natal de 2026, a entrada foi “pague quanto quiser”. No palco, Antes do Erro, Youth or Die e Chorume.",
+    "Em outubro, a casa abriu duas sextas para bandas novas no Ciriu’s Rock Fest, a R$ 10."
+   ],
+   "instagram": {
+    "handle": "@lollopub622",
+    "url": "https://www.instagram.com/lollopub622/"
+   },
+   "extra": [],
+   "fonte": "Diário do Pará (outubro de 2026); perfil da casa"
+  },
+  {
+   "id": "emporio-central",
+   "nome": "Empório Central",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal · Tv. Quintino Bocaiúva, 2361, Centro",
+   "foto": {
+    "src": "/assets/img/mapa-emporio-central.jpg",
+    "alt": "Baterista toca no Empório Central, com o letreiro da casa ao fundo",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Ho Ho’ll Rock Solidário no Empório Central, em dezembro de 2026. Foto: João Franko",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "O bar montou um estúdio, ainda em fase de testes, e já fez dois sábados de rock em dezembro de 2026.",
+    "O Ho Ho’ll Rock Solidário pedia alimento na entrada. As cestas foram entregues na véspera de Natal."
+   ],
+   "instagram": {
+    "handle": "@emporio_central1",
+    "url": "https://www.instagram.com/emporio_central1/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "black-dog-rock-bar",
+   "nome": "Black Dog Rock Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Santarém",
+   "local": "Santarém · Trav. Sorriso de Maria, 280, Jardim Santarém",
+   "foto": null,
+   "texto": [
+    "Bar de rock de Santarém, com agenda ativa em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@bar_blackdog",
+    "url": "https://www.instagram.com/bar_blackdog/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "mad-rock-garage",
+   "nome": "Mad Rock Garage",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Tv. Lomas Valentinas, 1687, Marco",
+   "foto": null,
+   "texto": [
+    "Garagem de rock no bairro do Marco, com agenda ativa em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@madrockgarage",
+    "url": "https://www.instagram.com/madrockgarage/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "cafe-com-arte",
+   "nome": "Café com Arte",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · Trav. Rui Barbosa, 1437, Nazaré",
+   "foto": null,
+   "texto": [
+    "DJs e bandas dividem a noite na casa de Nazaré."
+   ],
+   "instagram": {
+    "handle": "@cafecomarte",
+    "url": "https://www.instagram.com/cafecomarte/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "cervejaria-uriboca",
+   "nome": "Cervejaria Uriboca",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Belém",
+   "local": "Belém · R. Bernal do Couto, 579",
+   "foto": null,
+   "texto": [
+    "Cervejaria com bandas ao vivo na agenda de dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@cervejariauriboca",
+    "url": "https://www.instagram.com/cervejariauriboca/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "bar-novos-baianos",
+   "nome": "Bar Novos Baianos",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal",
+   "foto": null,
+   "texto": [
+    "Bar com som ao vivo em Castanhal, com agenda ativa em dezembro de 2026. Ainda não confirmamos o endereço: consulte o perfil da casa antes de ir."
+   ],
+   "instagram": {
+    "handle": "@novosbaianosbar",
+    "url": "https://www.instagram.com/novosbaianosbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (dezembro de 2026)"
+  },
+  {
+   "id": "pub-verde-et",
+   "nome": "Pub Verde ET",
+   "tag": "",
+   "status": "aberta",
+   "uf": "PA",
+   "regiao": "Norte",
+   "cidade": "Castanhal",
+   "local": "Castanhal · Perto do Sesc",
+   "foto": null,
+   "texto": [
+    "Recebeu o Rock na Cuia, em 12 de julho de 2026. Ainda não achamos o perfil nem o número da casa: se você conhece, manda para a gente."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "O Liberal (julho de 2026)"
   }
  ]
 }

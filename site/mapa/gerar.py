@@ -37,7 +37,8 @@ at = D['atualizado'].split('-'); ATUAL = '%d de %s de %s' % (int(at[2]), MESES[i
 # ---------- pedaços ----------
 def iniciais(nome):
     ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
-    return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    i = ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    return ps[1][:2].upper() if i in ('CU',) else i  # evita sigla que vira palavrão
 
 def foto_tag(c, cls='dir-foto', lazy=True):
     if not c.get('foto'):
@@ -50,6 +51,7 @@ def foto_tag(c, cls='dir-foto', lazy=True):
 def pilula(c):
     if c['status'] == 'fechou': return '<span class="rc-pill">Fechou</span>'
     if c['status'] == 'fila': return '<span class="rc-pill">Em apuração</span>'
+    if c.get('pilula'): return '<span class="rc-pill">%s</span>' % c['pilula']  # casa que vai reabrir, por exemplo
     return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', 'Destaque' if c['tag'] else 'Aberta')
 
 def card(c, nivel):  # card compacto (visual da Rede, 19/12): foto, pílula, nome, endereço; os detalhes ficam na página da casa
@@ -134,6 +136,7 @@ def nota_reg(r):
     if r not in D['regioes']: return ''
     g = D['regioes'][r]
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
+    if not bt: return '<aside class="dir-nota"><h2>O rock no %s</h2><p>%s</p></aside>' % (r, g['nota'])  # edição ainda sem post no Instagram
     return '<aside class="dir-nota"><h2>A edição %s no Instagram</h2><p>%s</p><p class="dir-nota-bt">%s</p></aside>' % ('do ' + r if r != 'Centro-Oeste' else 'do Centro-Oeste', g['nota'], bt)
 
 def edicao_uf(r, u):
@@ -259,6 +262,7 @@ def casa(c, cc, cs):
     onde = c['local'].split(' · ', 1)
     end = onde[1] if len(onde) > 1 else ''
     st = {'aberta': 'Aberta', 'fechou': 'Fechou', 'fila': 'Na fila (em apuração)'}[c['status']]
+    st = c.get('pilula') or st
     texto = ''.join('<p>%s</p>' % t for t in c['texto'])
     extra = ''.join('<p class="casa-extra">%s</p>' % x for x in c['extra'])
     fonte = ('<p class="casa-fonte"><b>Fontes</b> %s</p>' % c['fonte']) if c.get('fonte') else ''
