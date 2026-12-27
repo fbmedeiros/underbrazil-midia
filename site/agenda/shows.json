@@ -146,6 +146,24 @@
    "fonte_nome": "Undershows"
   },
   {
+   "data": "2027-01-09",
+   "hora": "19h",
+   "titulo": "Zumbis do Espaço na La Iglesia",
+   "bandas": [
+    "Zumbis do Espaço",
+    "Mullets Contra o Tédio",
+    "Revolta 77"
+   ],
+   "casa": "La Iglesia",
+   "endereco": "R. João Moura, 515, Pinheiros",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://www.instagram.com/p/DhO2ODaIQMv/",
+   "fonte_nome": "La Iglesia",
+   "mulheres": false
+  },
+  {
    "hora": "",
    "casa": "",
    "endereco": "",
@@ -181,6 +199,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-01-14",
+   "hora": "",
+   "titulo": "Hellripper",
+   "bandas": [
+    "Hellripper"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "ingresso": "https://101tickets.com.br/events/details/Hellripper-no-Rio-de-Janerio-14-01-2027",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": false
+  },
+  {
    "data": "2027-01-15",
    "hora": "",
    "titulo": "Rancore e Gloria",
@@ -195,6 +229,22 @@
    "ingresso": "",
    "fonte": "https://metalneverdie.com.br/",
    "fonte_nome": "Metal Never Die",
+   "mulheres": false
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "",
+   "titulo": "Hellripper",
+   "bandas": [
+    "Hellripper"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "ingresso": "https://101tickets.com.br/events/details/Hellripper-em-Curitiba-15-01-2027",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
    "mulheres": false
   },
   {
@@ -250,6 +300,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-01-16",
+   "hora": "",
+   "titulo": "Hellripper",
+   "bandas": [
+    "Hellripper"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "https://101tickets.com.br/events/details/Hellripper-em-Sao-Paulo-16-01-2027",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": false
+  },
+  {
    "data": "2027-01-17",
    "hora": "17h",
    "titulo": "Crypta em São Paulo",
@@ -271,6 +337,22 @@
    "foto": "/assets/img/crypta-hoje.jpg",
    "foto_alt": "As quatro integrantes da Crypta em foto promocional",
    "foto_credito": "Crypta. Foto: @rkarelisky / divulgação"
+  },
+  {
+   "data": "2027-01-17",
+   "hora": "",
+   "titulo": "Hellripper",
+   "bandas": [
+    "Hellripper"
+   ],
+   "casa": "",
+   "endereco": "",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "ingresso": "https://101tickets.com.br/events/details/Hellripper-em-Belo-Horizonte-17-01-2027",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": false
   },
   {
    "data": "2027-01-23",
@@ -770,7 +852,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://zig.tickets/evento/biohazard-curitiba",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -818,7 +900,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://zig.tickets/evento/biohazard-sao-paulo",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -834,7 +916,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://bileto.sympla.com.br/event/131163/d/433937",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": true
@@ -850,7 +932,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/buffalo-tom-em-curitiba",
    "fonte": "https://blognroll.com.br/",
    "fonte_nome": "Blog n' Roll",
    "mulheres": false
@@ -866,7 +948,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/Social-Distortion-SP-2027-02-26-x",
    "fonte": "https://www.portaldoinferno.com.br/",
    "fonte_nome": "Portal do Inferno",
    "mulheres": false
@@ -898,7 +980,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/buffalo-tom-em-sao-paulo",
    "fonte": "https://blognroll.com.br/",
    "fonte_nome": "Blog n' Roll",
    "mulheres": false
@@ -962,7 +1044,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/Social-Distortion-CWB-2027-02-28-x",
    "fonte": "https://www.portaldoinferno.com.br/",
    "fonte_nome": "Portal do Inferno",
    "mulheres": false
@@ -1074,7 +1156,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/gang-of-four-em-sao-paulo",
    "fonte": "https://blognroll.com.br/",
    "fonte_nome": "Blog n' Roll",
    "mulheres": false
@@ -1184,6 +1266,38 @@
    "mulheres": true
   },
   {
+   "data": "2027-03-26",
+   "hora": "",
+   "titulo": "Acid King",
+   "bandas": [
+    "Acid King"
+   ],
+   "casa": "Caverna Rock Pub",
+   "endereco": "",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "ingresso": "https://101tickets.com.br/events/details/Acid-King-em-Belo-Horizonte",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": false
+  },
+  {
+   "data": "2027-03-27",
+   "hora": "",
+   "titulo": "Acid King",
+   "bandas": [
+    "Acid King"
+   ],
+   "casa": "Burning House",
+   "endereco": "",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "https://101tickets.com.br/events/details/Acid-King-em-Sao-Paulo",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": false
+  },
+  {
    "data": "2027-04-03",
    "hora": "",
    "titulo": "Supercombo, Rogério 10 Anos",
@@ -1213,7 +1327,7 @@
    "endereco": "",
    "cidade": "Porto Alegre",
    "uf": "RS",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/We-x-Are-x-One-x-Tour-x-2027-x-Porto-x-Alegre",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -1232,7 +1346,7 @@
    "endereco": "",
    "cidade": "Florianópolis",
    "uf": "SC",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/We-x-Are-x-One-x-Tour-x-2027-x-Florianopolis",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -1251,7 +1365,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/We-x-Are-x-One-x-Tour-x-2027-x-Curitiba",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -1286,7 +1400,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/We-x-Are-x-One-x-Tour-x-2027-x-Sao-Paulo",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -1523,6 +1637,22 @@
    "mulheres": false
   },
   {
+   "data": "2027-05-22",
+   "hora": "",
+   "titulo": "Mass of the Fermenting Dregs",
+   "bandas": [
+    "Mass of the Fermenting Dregs"
+   ],
+   "casa": "VIP Station",
+   "endereco": "",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://www.instagram.com/solidmusice/",
+   "fonte_nome": "Solid Music Entertainment",
+   "mulheres": true
+  },
+  {
    "data": "2027-05-27",
    "hora": "",
    "titulo": "Pitty",
@@ -1549,7 +1679,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/la-dispute-curitiba",
    "fonte": "https://popfantasma.com.br/",
    "fonte_nome": "Pop Fantasma",
    "mulheres": false
@@ -1565,7 +1695,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/la-dispute-sao-paulo",
    "fonte": "https://popfantasma.com.br/",
    "fonte_nome": "Pop Fantasma",
    "mulheres": false
@@ -1613,7 +1743,7 @@
    "endereco": "",
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/la-dispute-rio-janeiro",
    "fonte": "https://popfantasma.com.br/",
    "fonte_nome": "Pop Fantasma",
    "mulheres": false
@@ -1645,7 +1775,7 @@
    "endereco": "",
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/HOT-WATER-MUSIC-NO-RIO-DE-JANEIRO",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1661,7 +1791,7 @@
    "endereco": "",
    "cidade": "Florianópolis",
    "uf": "SC",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/HOT-WATER-MUSIC-EM-FLORIANOPOLIS",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1677,7 +1807,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/HOT-WATER-MUSIC-EM-CURITIBA",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1709,7 +1839,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/HOT-WATER-MUSIC-EM-SAO-PAULO-DATA-EXTRA",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1757,7 +1887,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/Thrice-Sao-Paulo",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1773,7 +1903,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://101tickets.com.br/events/details/Thrice-Curitiba",
    "fonte": "https://www.rockonboard.com.br/",
    "fonte_nome": "Rock On Board",
    "mulheres": false
@@ -1859,7 +1989,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/hatebreed-em-sao-paulo",
    "fonte": "https://igormiranda.com.br/",
    "fonte_nome": "Igor Miranda",
    "mulheres": false
@@ -1895,7 +2025,7 @@
    "endereco": "",
    "cidade": "Porto Alegre",
    "uf": "RS",
-   "ingresso": "",
+   "ingresso": "https://bileto.sympla.com.br/event/127893",
    "fonte": "https://sonoridadeunderground.com.br/",
    "fonte_nome": "Sonoridade Underground",
    "mulheres": false
@@ -1928,7 +2058,7 @@
    "endereco": "",
    "cidade": "Curitiba",
    "uf": "PR",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/toy-dolls-em-curitiba",
    "fonte": "https://sonoridadeunderground.com.br/",
    "fonte_nome": "Sonoridade Underground",
    "mulheres": false
@@ -1961,7 +2091,7 @@
    "endereco": "",
    "cidade": "São Paulo",
    "uf": "SP",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/toy-dolls-em-sao-paulo",
    "fonte": "https://sonoridadeunderground.com.br/",
    "fonte_nome": "Sonoridade Underground",
    "mulheres": false
@@ -1994,7 +2124,7 @@
    "endereco": "",
    "cidade": "Belo Horizonte",
    "uf": "MG",
-   "ingresso": "",
+   "ingresso": "https://fastix.com.br/events/toy-dolls-em-belo-horizonte",
    "fonte": "https://sonoridadeunderground.com.br/",
    "fonte_nome": "Sonoridade Underground",
    "mulheres": false
@@ -2014,24 +2144,6 @@
    "fonte": "https://billboard.com.br/",
    "fonte_nome": "Billboard Brasil",
    "mulheres": true
-  },
-  {
-   "data": "2027-01-09",
-   "hora": "19h",
-   "titulo": "Zumbis do Espaço na La Iglesia",
-   "bandas": [
-    "Zumbis do Espaço",
-    "Mullets Contra o Tédio",
-    "Revolta 77"
-   ],
-   "casa": "La Iglesia",
-   "endereco": "R. João Moura, 515, Pinheiros",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "ingresso": "",
-   "fonte": "https://www.instagram.com/p/DhO2ODaIQMv/",
-   "fonte_nome": "La Iglesia",
-   "mulheres": false
   }
  ]
 }
