@@ -49,6 +49,7 @@ def agenda_html():
         pilulas = '<span class="rc-pill top">%s %s</span>' % (dt.strftime('%d'), MESES[dt.month-1][:3]) + ''.join(tags)
         casa = s.get('casa') or 'Local a confirmar'
         ini = ''.join(w[0] for w in [w for w in casa.replace('-', ' ').split() if w.lower() not in ('de','do','da','dos','das','e','o','a')][:2]).upper() if s.get('casa') else '?'
+        if ini == 'CU': ini = casa.replace('-', ' ').split()[-1][:2].upper()  # evita sigla que vira palavrão
         alvo = s.get('ingresso') or s['fonte']
         pe = ('<a class="rc-pe" href="%s" target="_blank" rel="noopener" aria-label="%s"><span class="rc-av" aria-hidden="true">%s</span>'
               '<span class="rc-quem"><b>%s</b><small>%s</small></span><span class="rc-seta" aria-hidden="true">→</span></a>'
@@ -99,13 +100,14 @@ for f in (R/'src').rglob('*.html'):
 # A URL direta continua funcionando (ManyChat). O site.js libera os cards sozinho na hora marcada.
 import re as _re
 AGORA = _dt.datetime.now(_dt.timezone.utc)
-_atal = {r['destination'].replace('/p/', '/materias/', 1): r['source'] for r in _j.loads((R/'vercel.json').read_text()).get('redirects', [])}
+_atal = {}  # uma matéria pode ter mais de um atalho (ex.: /festivais e /rota27)
+for r in _j.loads((R/'vercel.json').read_text()).get('redirects', []): _atal.setdefault(r['destination'].replace('/p/', '/materias/', 1), []).append(r['source'])
 EMB = {}
 for f in (R/'src/p').glob('*.html'):
     m = _re.search(r'<meta name="ub-libera" content="([^"]+)"', f.read_text())
     if not m or _dt.datetime.fromisoformat(m.group(1).replace('Z', '+00:00')) <= AGORA: continue
     EMB['/materias/' + f.stem] = m.group(1)
-    if '/materias/' + f.stem in _atal: EMB[_atal['/materias/' + f.stem]] = m.group(1)
+    for c in _atal.get('/materias/' + f.stem, []): EMB[c] = m.group(1)
 CARD = _re.compile(r'<a href="(/[^"]+)"(?: data-libera="[^"]*")?><figure>.*?</a>', _re.S)
 def _marca(h):
     for c, iso in EMB.items(): h = h.replace('<a href="%s"><figure>' % c, '<a href="%s" data-libera="%s"><figure>' % (c, iso))

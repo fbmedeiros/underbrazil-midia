@@ -13,6 +13,9 @@ D = json.loads((R/'mapa/casas.json').read_text())
 OUT = R/'src/mapa'
 
 UFS = {'AC':'Acre','AL':'Alagoas','AP':'Amapá','AM':'Amazonas','BA':'Bahia','CE':'Ceará','DF':'Distrito Federal','ES':'Espírito Santo','GO':'Goiás','MA':'Maranhão','MT':'Mato Grosso','MS':'Mato Grosso do Sul','MG':'Minas Gerais','PA':'Pará','PB':'Paraíba','PR':'Paraná','PE':'Pernambuco','PI':'Piauí','RJ':'Rio de Janeiro','RN':'Rio Grande do Norte','RS':'Rio Grande do Sul','RO':'Rondônia','RR':'Roraima','SC':'Santa Catarina','SP':'São Paulo','SE':'Sergipe','TO':'Tocantins'}
+# preposição do estado: "na Bahia", "no Paraná"; os demais ficam com "em"
+EM_UF = {'BA':'na','PB':'na', **{u:'no' for u in ('AC','AP','AM','CE','DF','ES','MA','MT','MS','PA','PR','PI','RJ','RN','RS','TO')}}
+def em_uf(u): return '%s %s' % (EM_UF.get(u, 'em'), UFS[u])
 REGS = ['Norte', 'Nordeste', 'Centro-Oeste', 'Sudeste', 'Sul']
 UFREG = D['ufs_regiao']
 MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
@@ -34,7 +37,8 @@ at = D['atualizado'].split('-'); ATUAL = '%d de %s de %s' % (int(at[2]), MESES[i
 # ---------- pedaços ----------
 def iniciais(nome):
     ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
-    return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    i = ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    return ps[1][:2].upper() if i in ('CU',) else i  # evita sigla que vira palavrão
 
 def foto_tag(c, cls='dir-foto', lazy=True):
     if not c.get('foto'):
@@ -47,6 +51,7 @@ def foto_tag(c, cls='dir-foto', lazy=True):
 def pilula(c):
     if c['status'] == 'fechou': return '<span class="rc-pill">Fechou</span>'
     if c['status'] == 'fila': return '<span class="rc-pill">Em apuração</span>'
+    if c.get('pilula'): return '<span class="rc-pill">%s</span>' % c['pilula']  # casa que vai reabrir, por exemplo
     return '<span class="rc-pill%s">%s</span>' % (' top' if c['tag'] else '', 'Destaque' if c['tag'] else 'Aberta')
 
 def card(c, nivel):  # card compacto (visual da Rede, 19/12): foto, pílula, nome, endereço; os detalhes ficam na página da casa
@@ -131,6 +136,7 @@ def nota_reg(r):
     if r not in D['regioes']: return ''
     g = D['regioes'][r]
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
+    if not bt: return '<aside class="dir-nota"><h2>O rock no %s</h2><p>%s</p></aside>' % (r, g['nota'])  # edição ainda sem post no Instagram
     return '<aside class="dir-nota"><h2>A edição %s no Instagram</h2><p>%s</p><p class="dir-nota-bt">%s</p></aside>' % ('do ' + r if r != 'Centro-Oeste' else 'do Centro-Oeste', g['nota'], bt)
 
 def edicao_uf(r, u):
@@ -141,7 +147,7 @@ def nota_uf(r, u):
     g = edicao_uf(r, u)
     if not g: return nota_reg(r)
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
-    return '<aside class="dir-nota"><h2>O rock em %s</h2><p>%s</p>%s</aside>' % (UFS[u], g['nota'], ('<p class="dir-nota-bt">%s</p>' % bt) if bt else '')
+    return '<aside class="dir-nota"><h2>O rock %s</h2><p>%s</p>%s</aside>' % (em_uf(u), g['nota'], ('<p class="dir-nota-bt">%s</p>' % bt) if bt else '')
 
 VAZIO = ('<div class="dir-vazio"><h2>%s ainda não entrou no mapa</h2><p>O Mapa do Rock sai por região no Instagram, uma parte por semana. '
          'Conhece uma casa de lá? Manda o nome, a cidade e o @ no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p>'
@@ -236,8 +242,8 @@ def gerar():
         corpo = (grupos(cs, lambda c: c['cidade'], lambda k, c: k, lambda k, c: url_cid(u, k), 'estado') + blocos_status(cs, 'estado')) if cs else VAZIO % nome
         img = next((c['foto']['src'] for c in cs if c.get('foto')), '/assets/img/mapa-ne-estelita.jpg')
         pagina(slug(nome) + '/index.html', 'Mapa do Rock · %s: casas de rock underground · UnderBrazil' % nome,
-               'Onde tem rock underground em %s: casas de show, bares, coletivos e festivais de punk, hardcore e metal, cidade por cidade.' % nome,
-               nome, sobre, 'As casas que mantêm o rock underground vivo em %s (%s).' % (nome, u), corpo,
+               'Onde tem rock underground %s: casas de show, bares, coletivos e festivais de punk, hardcore e metal, cidade por cidade.' % em_uf(u),
+               nome, sobre, 'As casas que mantêm o rock underground vivo %s (%s).' % (em_uf(u), u), corpo,
                [('/mapa', 'Mapa do Rock'), (url_reg(r), r), (None, nome)], filtros(r, u), cs, noindex=not cs, og=img); n += 1
         for cid in cids:
             cc = [c for c in cs if c['cidade'] == cid]
@@ -256,6 +262,7 @@ def casa(c, cc, cs):
     onde = c['local'].split(' · ', 1)
     end = onde[1] if len(onde) > 1 else ''
     st = {'aberta': 'Aberta', 'fechou': 'Fechou', 'fila': 'Na fila (em apuração)'}[c['status']]
+    st = c.get('pilula') or st
     texto = ''.join('<p>%s</p>' % t for t in c['texto'])
     extra = ''.join('<p class="casa-extra">%s</p>' % x for x in c['extra'])
     fonte = ('<p class="casa-fonte"><b>Fontes</b> %s</p>' % c['fonte']) if c.get('fonte') else ''
