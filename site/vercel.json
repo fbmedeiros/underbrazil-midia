@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/metaleiras",
+      "destination": "/materias/deb-babilonia",
+      "permanent": false
+    },
+    {
+      "source": "/deb",
+      "destination": "/materias/deb-babilonia",
+      "permanent": false
+    },
+    {
       "source": "/discada",
       "destination": "/materias/discada-fa-de-rock-2007",
       "permanent": false
