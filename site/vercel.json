@@ -149,6 +149,16 @@
       "permanent": false
     },
     {
+      "source": "/maguerbes",
+      "destination": "/materias/maguerbes",
+      "permanent": false
+    },
+    {
+      "source": "/obrigadovida",
+      "destination": "/materias/maguerbes",
+      "permanent": false
+    },
+    {
       "source": "/dibob",
       "destination": "/materias/dibob",
       "permanent": false
