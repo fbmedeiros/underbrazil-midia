@@ -562,6 +562,11 @@
       "source": "/p/:slug",
       "destination": "/materias/:slug",
       "permanent": true
+    },
+    {
+      "source": "/moicano",
+      "destination": "/materias/tributo-gritando-hc",
+      "permanent": false
     }
   ]
 }
