@@ -149,6 +149,16 @@
       "permanent": false
     },
     {
+      "source": "/css",
+      "destination": "/materias/cansei-de-ser-sexy",
+      "permanent": false
+    },
+    {
+      "source": "/gravacd",
+      "destination": "/materias/cansei-de-ser-sexy",
+      "permanent": false
+    },
+    {
       "source": "/maguerbes",
       "destination": "/materias/maguerbes",
       "permanent": false
