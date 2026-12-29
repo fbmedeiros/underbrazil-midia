@@ -587,6 +587,11 @@
       "source": "/moicano",
       "destination": "/materias/tributo-gritando-hc",
       "permanent": false
+    },
+    {
+      "source": "/regrava",
+      "destination": "/materias/kerplunk-tributo",
+      "permanent": false
     }
   ]
 }
