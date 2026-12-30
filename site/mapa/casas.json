@@ -3137,26 +3137,6 @@
    "fonte": "Agenda da casa"
   },
   {
-   "id": "mandacaru-rock-bar",
-   "nome": "Mandacaru Rock Bar",
-   "tag": "",
-   "status": "aberta",
-   "uf": "GO",
-   "regiao": "Centro-Oeste",
-   "cidade": "Goiânia",
-   "local": "Goiânia · Av. Nerópolis, Qd. 01, Lt. 06",
-   "foto": null,
-   "texto": [
-    "Fez o Subverso Fest, só de rock autoral."
-   ],
-   "instagram": {
-    "handle": "@mandacarurockbar",
-    "url": "https://www.instagram.com/mandacarurockbar/"
-   },
-   "extra": [],
-   "fonte": "Agenda da casa"
-  },
-  {
    "id": "beco-da-codorna",
    "nome": "Beco da Codorna",
    "tag": "",
