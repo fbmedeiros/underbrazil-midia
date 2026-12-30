@@ -46,12 +46,17 @@
    ]
   },
   "Sul": {
-   "nota": "Última atualização: 29 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). O Paraná é o terceiro estado: 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz. Da cena paranaense: Capetassauras (Curitiba) e Catïça (Londrina).",
+   "nota": "Última atualização: 30 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). O Paraná é o terceiro estado: 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz. Da cena paranaense: Capetassauras (Curitiba) e Catïça (Londrina).",
    "botoes": [
+    {
+     "txt": "Ver o Paraná no Instagram",
+     "url": "https://www.instagram.com/p/Dhk8U5SlwiI/",
+     "escuro": true
+    },
     {
      "txt": "Ver o Rio Grande do Sul no Instagram",
      "url": "https://www.instagram.com/p/DhS6OgflyKc/",
-     "escuro": true
+     "escuro": false
     },
     {
      "txt": "Ver Santa Catarina no Instagram",
@@ -61,8 +66,14 @@
    ],
    "estados": {
     "PR": {
-     "nota": "Última atualização: 23 de dezembro de 2026. O Paraná começa por 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Mulheres da cena paranaense para ouvir: Capetassauras, trio de punk feminista de Curitiba, e Raquel Carreira. Paranaguá, Umuarama e Paranavaí ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
-     "botoes": []
+     "nota": "Última atualização: 30 de dezembro de 2026. O Paraná começa por 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Mulheres da cena paranaense para ouvir: Capetassauras, trio de punk feminista de Curitiba, e Raquel Carreira. Paranaguá, Umuarama e Paranavaí ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": [
+      {
+       "txt": "Ver no Instagram",
+       "url": "https://www.instagram.com/p/Dhk8U5SlwiI/",
+       "escuro": true
+      }
+     ]
     }
    }
   },
