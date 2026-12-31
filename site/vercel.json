@@ -4,6 +4,11 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/switch-stance",
+      "destination": "/materias/switch-stance",
+      "permanent": false
+    },
+    {
       "source": "/metaleiras",
       "destination": "/materias/deb-babilonia",
       "permanent": false
