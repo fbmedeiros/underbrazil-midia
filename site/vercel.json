@@ -4,26 +4,6 @@
   "outputDirectory": "public",
   "redirects": [
     {
-      "source": "/repertorio",
-      "destination": "/materias/black-pantera-escola",
-      "permanent": false
-    },
-    {
-      "source": "/panteranaescola",
-      "destination": "/materias/black-pantera-escola",
-      "permanent": false
-    },
-    {
-      "source": "/bronze",
-      "destination": "/materias/mundo-livre-sa",
-      "permanent": false
-    },
-    {
-      "source": "/mundo-livre",
-      "destination": "/materias/mundo-livre-sa",
-      "permanent": false
-    },
-    {
       "source": "/switch-stance",
       "destination": "/materias/switch-stance",
       "permanent": false
@@ -181,6 +161,36 @@
     {
       "source": "/gravacd",
       "destination": "/materias/cansei-de-ser-sexy",
+      "permanent": false
+    },
+    {
+      "source": "/repertorio",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
+      "source": "/panteranaescola",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
+      "source": "/janela",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
+      "source": "/killi",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
+      "source": "/bronze",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
+      "source": "/mundo-livre",
+      "destination": "/materias/mundo-livre-sa",
       "permanent": false
     },
     {
