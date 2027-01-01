@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/bronze",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
+      "source": "/mundo-livre",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
       "source": "/switch-stance",
       "destination": "/materias/switch-stance",
       "permanent": false
