@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/confete",
+      "destination": "/materias/bloco-77",
+      "permanent": false
+    },
+    {
+      "source": "/bloco77",
+      "destination": "/materias/bloco-77",
+      "permanent": false
+    },
+    {
       "source": "/switch-stance",
       "destination": "/materias/switch-stance",
       "permanent": false
