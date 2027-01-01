@@ -164,6 +164,16 @@
       "permanent": false
     },
     {
+      "source": "/janela",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
+      "source": "/killi",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
       "source": "/maguerbes",
       "destination": "/materias/maguerbes",
       "permanent": false
