@@ -164,6 +164,11 @@
       "permanent": false
     },
     {
+      "source": "/sankara",
+      "destination": "/materias/sankara",
+      "permanent": false
+    },
+    {
       "source": "/maguerbes",
       "destination": "/materias/maguerbes",
       "permanent": false
