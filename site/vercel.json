@@ -184,6 +184,16 @@
       "permanent": false
     },
     {
+      "source": "/bronze",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
+      "source": "/mundo-livre",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
       "source": "/maguerbes",
       "destination": "/materias/maguerbes",
       "permanent": false
