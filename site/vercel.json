@@ -174,13 +174,8 @@
       "permanent": false
     },
     {
-      "source": "/repertorio",
-      "destination": "/materias/black-pantera-escola",
-      "permanent": false
-    },
-    {
-      "source": "/panteranaescola",
-      "destination": "/materias/black-pantera-escola",
+      "source": "/sankara",
+      "destination": "/materias/sankara",
       "permanent": false
     },
     {
