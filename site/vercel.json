@@ -429,6 +429,16 @@
       "permanent": false
     },
     {
+      "source": "/skamoondongos",
+      "destination": "/materias/skamoondongos",
+      "permanent": false
+    },
+    {
+      "source": "/bufalo",
+      "destination": "/materias/skamoondongos",
+      "permanent": false
+    },
+    {
       "source": "/emoponto",
       "destination": "/materias/emoponto",
       "permanent": false

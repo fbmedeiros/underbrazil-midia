@@ -2244,6 +2244,23 @@
    "fonte": "https://billboard.com.br/",
    "fonte_nome": "Billboard Brasil",
    "mulheres": true
+  },
+  {
+   "data": "2027-01-24",
+   "hora": "18h",
+   "titulo": "Skamoondongos, lançamento do vinil de “Segundo”",
+   "bandas": [
+    "Skamoondongos",
+    "Drenna"
+   ],
+   "casa": "Burning House",
+   "endereco": "Av. Santa Marina, 247, Água Branca",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "ingresso": "",
+   "fonte": "https://www.instagram.com/skamoondongos/",
+   "fonte_nome": "Skamoondongos",
+   "mulheres": true
   }
  ]
 }
