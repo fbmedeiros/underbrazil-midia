@@ -164,6 +164,16 @@
       "permanent": false
     },
     {
+      "source": "/repertorio",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
+      "source": "/panteranaescola",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
       "source": "/maguerbes",
       "destination": "/materias/maguerbes",
       "permanent": false
