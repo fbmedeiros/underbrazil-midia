@@ -394,6 +394,16 @@
       "permanent": false
     },
     {
+      "source": "/emoponto",
+      "destination": "/materias/emoponto",
+      "permanent": false
+    },
+    {
+      "source": "/tiragem",
+      "destination": "/materias/emoponto",
+      "permanent": false
+    },
+    {
       "source": "/pense",
       "destination": "/materias/pense-casa-natura",
       "permanent": false
