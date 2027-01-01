@@ -184,6 +184,16 @@
       "permanent": false
     },
     {
+      "source": "/forgottenboys",
+      "destination": "/materias/forgotten-boys",
+      "permanent": false
+    },
+    {
+      "source": "/canivete",
+      "destination": "/materias/forgotten-boys",
+      "permanent": false
+    },
+    {
       "source": "/bronze",
       "destination": "/materias/mundo-livre-sa",
       "permanent": false
