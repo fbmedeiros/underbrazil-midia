@@ -439,6 +439,16 @@
       "permanent": false
     },
     {
+      "source": "/capetassauras",
+      "destination": "/materias/capetassauras",
+      "permanent": false
+    },
+    {
+      "source": "/rugido",
+      "destination": "/materias/capetassauras",
+      "permanent": false
+    },
+    {
       "source": "/skamoondongos",
       "destination": "/materias/skamoondongos",
       "permanent": false
