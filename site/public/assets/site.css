@@ -1,5 +1,6 @@
-/* UnderBrazil, site v3 (refinado). Preto #0C0C0C, branco papel #F8FAF0, limão #F3FF03 (paleta 2027; limão sobre branco só em bloco, com contorno preto). Inter no texto, Hubot Condensed só em títulos curtos. */
-@font-face{font-family:Hubot;src:url('fonts/HubotSans-Black-Condensed.ttf') format('truetype');font-display:swap}
+/* UnderBrazil, site v3 (refinado). Preto #0C0C0C, branco papel #F8FAF0, limão #F3FF03 (paleta 2027; limão sobre branco só em bloco, com contorno preto). Inter no texto, Under 3 só em títulos (sempre maiúsculas, mesma entrelinha); Under 1 só em frases curtas e quotes. */
+@font-face{font-family:"Under 3";src:url('fonts/under-3.woff2') format('woff2');font-weight:900;font-display:swap;size-adjust:92%}
+@font-face{font-family:"Under 1";src:url('fonts/under-1.woff2') format('woff2');font-weight:700;font-display:swap}
 :root{--preto:#0C0C0C;--creme:#F8FAF0;--amarelo:#F3FF03;--branco:#FFFFFF;--cinza:#6E6E6E;--cinza2:#F1F3E9;--linha:#E4E2DE;--max:1320px;--gut:20px}
 @media (min-width:900px){:root{--gut:40px}}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -8,7 +9,7 @@ body{background:var(--branco);color:var(--preto);font:400 15px/1.55 Inter,system
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-.titulo{font-family:Hubot,Impact,sans-serif;text-transform:uppercase;font-weight:900;line-height:1;letter-spacing:.01em}
+.titulo{font-family:"Under 3",Impact,sans-serif;text-transform:uppercase;font-weight:900;line-height:1;letter-spacing:.01em}
 .link{font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .link:hover{text-decoration-thickness:2px}
 
@@ -312,7 +313,7 @@ a{color:inherit}
 .rodape .links h3::after{content:" :"}
 .rodape li{margin-bottom:10px}
 .rodape .links a{font:500 22px/1.2 Inter;letter-spacing:-.01em;color:var(--creme)}
-.rodape .news h3{font:900 clamp(44px,4.6vw,68px)/.92 Hubot,Impact,sans-serif;letter-spacing:.01em;text-transform:uppercase;color:var(--creme);border:0;padding:0;margin-bottom:18px}
+.rodape .news h3{font:900 clamp(44px,4.6vw,68px)/.92 "Under 3",Impact,sans-serif;letter-spacing:.01em;text-transform:uppercase;color:var(--creme);border:0;padding:0;margin-bottom:18px}
 .rodape .news p{font-size:16px;line-height:1.5}
 .rodape .base-linha{margin:72px 0 22px}
 .rodape .base-txt{grid-column:2;text-transform:uppercase;letter-spacing:.1em;font-size:11px}
@@ -616,8 +617,8 @@ html.shader-on .hero,html.shader-on .rodape,html.shader-on .aviso,html.shader-on
 .t-kicker{font:700 11px/1 "Courier New",Courier,monospace;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px dashed #0c0c0c;padding-bottom:6px}
 .recorte{display:flex;flex-wrap:wrap;gap:2px;margin:14px 0 12px;line-height:1}
 .recorte span{display:inline-block;transform:rotate(var(--r)) translateY(var(--y));padding:4px 4px 2px;font-size:clamp(30px,3.1vw,46px)}
-.recorte .r-a{font-family:Hubot,Impact,sans-serif;background:#0c0c0c;color:#F8FAF0}
-.recorte .r-b{font-family:Hubot,Impact,sans-serif;background:#F8FAF0;color:#0c0c0c;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.recorte .r-a{font-family:"Under 3",Impact,sans-serif;background:#0c0c0c;color:#F8FAF0}
+.recorte .r-b{font-family:"Under 3",Impact,sans-serif;background:#F8FAF0;color:#0c0c0c;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .recorte .r-c{font-family:Georgia,"Times New Roman",serif;font-weight:700;background:#F3FF03;color:#0c0c0c}
 .recorte .r-d{font-family:"Courier New",Courier,monospace;font-weight:700;background:#e9e3d8;color:#0c0c0c}
 .t-radar .recorte .r-c{background:#F8FAF0}
@@ -650,7 +651,7 @@ html.shader-on .hero h1 .faixa-am,html.shader-on .hero h1 .faixa-am *{text-shado
 .t-txt{font:400 15px/1.5 Inter}
 .t-preco{font:700 12px/1 Inter;letter-spacing:.04em;text-transform:uppercase}
 .t-titulo{display:block;margin:14px 0 12px}
-.t-titulo span{display:inline-block;font:900 clamp(30px,3vw,46px)/1 Hubot,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;background:#F3FF03;color:#0c0c0c;padding:.08em .18em .02em;transform:rotate(-1.2deg);transform-origin:0 50%}
+.t-titulo span{display:inline-block;font:900 clamp(30px,3vw,46px)/1 "Under 3",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;background:#F3FF03;color:#0c0c0c;padding:.08em .18em .02em;transform:rotate(-1.2deg);transform-origin:0 50%}
 .t-radar .t-titulo span{background:#0c0c0c;color:#F8FAF0}
 @media (max-width:860px){.t-titulo span{font-size:clamp(28px,9vw,38px)}}
 /* ingressos v3: sem mural preto, cards retos lado a lado */
@@ -982,7 +983,7 @@ html.selo-peel .selo:hover{transform:rotate(-4deg)}
 .rc-pill.preto{background:var(--preto);color:var(--creme)}
 .rc-meta{margin-left:auto;font:500 13px Inter;color:var(--cinza);white-space:nowrap}
 .rc-meta a{color:inherit;text-decoration:none}.rc-meta a:hover{color:var(--preto);text-decoration:underline}
-.rc-tit{font-family:Hubot,Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.6vw,36px);line-height:1;letter-spacing:.01em;margin-top:6px;text-wrap:balance}
+.rc-tit{font-family:"Under 3",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(28px,2.6vw,36px);line-height:1;letter-spacing:.01em;margin-top:6px;text-wrap:balance}
 .rc-sub,.rc-data{font:600 16px/1.4 Inter;color:var(--preto)}
 .rc-pe{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;border-top:1px solid var(--linha);padding-top:18px;margin-top:8px;text-decoration:none;color:var(--preto)}
 .rc-av{width:44px;height:44px;border-radius:50%;background:var(--preto);color:var(--amarelo);display:grid;place-items:center;font:800 15px Inter;letter-spacing:.02em}
@@ -1051,7 +1052,7 @@ a.dir-card:hover .rc-ver span{transform:translateX(4px)}
 a.dir-card:hover .dir-foto img{transform:scale(1.04)}
 .dir-foto figcaption,.casa-foto figcaption{position:absolute;right:0;bottom:0;background:rgba(12,12,12,.7);color:#E4E7DA;font:400 11px/1.3 Inter;padding:5px 9px;max-width:92%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dir-foto.sem,.casa-foto.sem{background:var(--preto);display:grid;place-items:center}
-.dir-foto.sem span,.casa-foto.sem span{font-family:Hubot,Impact,sans-serif;font-weight:900;font-size:64px;color:var(--amarelo);letter-spacing:.02em}
+.dir-foto.sem span,.casa-foto.sem span{font-family:"Under 3",Impact,sans-serif;font-weight:900;font-size:64px;color:var(--amarelo);letter-spacing:.02em}
 .dir-mini h4 a{color:inherit;text-decoration:none}.dir-mini h4 a:hover{text-decoration:underline;text-underline-offset:3px}
 .dir-sec-cab .link{font:600 14px Inter;color:var(--preto)}
 /* Página da casa */

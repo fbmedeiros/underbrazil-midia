@@ -567,7 +567,7 @@ void main(){
     raf = ativo ? requestAnimationFrame(quadro) : 0; if (!raf) t0 = 0;
   }
   async function liga() {
-    try { await document.fonts.ready; await document.fonts.load('900 100px Hubot'); } catch (e) {}
+    try { await document.fonts.ready; await document.fonts.load('900 100px "Under 3"'); } catch (e) {}
     await Promise.all([...grupo.querySelectorAll('img')].map((im) => im.decode ? im.decode().catch(() => {}) : null));
     mede(); rasteriza();
     cv.className = 'mq-gl'; cv.setAttribute('aria-hidden', 'true');
