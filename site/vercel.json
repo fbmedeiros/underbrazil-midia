@@ -14,6 +14,16 @@
       "permanent": false
     },
     {
+      "source": "/credencial",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
+      "source": "/egokilltalent",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
       "source": "/walkman",
       "destination": "/materias/dead-nomads",
       "permanent": false
