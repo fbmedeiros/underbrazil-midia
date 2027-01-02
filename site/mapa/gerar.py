@@ -37,7 +37,8 @@ at = D['atualizado'].split('-'); ATUAL = '%d de %s de %s' % (int(at[2]), MESES[i
 # ---------- pedaços ----------
 def iniciais(nome):
     ps = [w for w in re.split(r'[^\wÀ-ÿ]+', nome) if w and w.lower() not in ('de', 'do', 'da', 'dos', 'das', 'e', 'o', 'a', 'the')]
-    return ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    i = ''.join(w[0] for w in ps[:2]).upper() or nome[:1].upper()
+    return ps[1][:2].upper() if i in ('CU',) else i  # evita sigla que vira palavrão
 
 def foto_tag(c, cls='dir-foto', lazy=True):
     if not c.get('foto'):
@@ -135,6 +136,7 @@ def nota_reg(r):
     if r not in D['regioes']: return ''
     g = D['regioes'][r]
     bt = ''.join('<a class="btn%s" href="%s" target="_blank" rel="noopener">%s</a> ' % (' escuro' if b['escuro'] else '', e(b['url']), e(b['txt'])) for b in g['botoes'])
+    if not bt: return '<aside class="dir-nota"><h2>O rock no %s</h2><p>%s</p></aside>' % (r, g['nota'])  # edição ainda sem post no Instagram
     return '<aside class="dir-nota"><h2>A edição %s no Instagram</h2><p>%s</p><p class="dir-nota-bt">%s</p></aside>' % ('do ' + r if r != 'Centro-Oeste' else 'do Centro-Oeste', g['nota'], bt)
 
 def edicao_uf(r, u):
@@ -279,7 +281,7 @@ def casa(c, cc, cs):
     viz = [x for x in cc if x is not c and x['status'] == 'aberta'] or [x for x in cs if x is not c and x['status'] == 'aberta']
     viz = sorted(viz, key=ORDEM_TAG)[:3]
     mais = ('<section class="dir-sec"><div class="dir-sec-cab"><h2>Mais casas %s</h2><a class="link" href="%s">Ver todas</a></div><div class="dir-grade">%s</div></section>'
-            % (('em ' + e(c['cidade'])) if any(x['cidade'] == c['cidade'] for x in viz) else ('em ' + nome), url_cid(u, c['cidade']) if any(x['cidade'] == c['cidade'] for x in viz) else url_uf(u),
+            % (('em ' + e(c['cidade'])) if any(x['cidade'] == c['cidade'] for x in viz) else em_uf(u), url_cid(u, c['cidade']) if any(x['cidade'] == c['cidade'] for x in viz) else url_uf(u),
                ''.join(card(x, 'cidade') for x in viz))) if viz else ''
     corpo = ('<div class="casa-grade"><article class="casa-art">%s<div class="casa-txt">%s%s%s</div></article>%s</div>%s'
              % (foto_tag(c, 'casa-foto', False), texto, extra, fonte, aside, mais))

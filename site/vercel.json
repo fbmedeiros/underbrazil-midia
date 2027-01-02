@@ -4,6 +4,61 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/arpoador",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
+      "source": "/menoresatos",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
+      "source": "/credencial",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
+      "source": "/egokilltalent",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
+      "source": "/walkman",
+      "destination": "/materias/dead-nomads",
+      "permanent": false
+    },
+    {
+      "source": "/deadnomads",
+      "destination": "/materias/dead-nomads",
+      "permanent": false
+    },
+    {
+      "source": "/confete",
+      "destination": "/materias/bloco-77",
+      "permanent": false
+    },
+    {
+      "source": "/bloco77",
+      "destination": "/materias/bloco-77",
+      "permanent": false
+    },
+    {
+      "source": "/switch-stance",
+      "destination": "/materias/switch-stance",
+      "permanent": false
+    },
+    {
+      "source": "/metaleiras",
+      "destination": "/materias/deb-babilonia",
+      "permanent": false
+    },
+    {
+      "source": "/deb",
+      "destination": "/materias/deb-babilonia",
+      "permanent": false
+    },
+    {
       "source": "/discada",
       "destination": "/materias/discada-fa-de-rock-2007",
       "permanent": false
@@ -46,6 +101,11 @@
     {
       "source": "/descarga",
       "destination": "/materias/merda-volta",
+      "permanent": false
+    },
+    {
+      "source": "/adolescentes",
+      "destination": "/materias/nova-geracao-do-rock-7-bandas",
       "permanent": false
     },
     {
@@ -131,6 +191,71 @@
     {
       "source": "/malvada",
       "destination": "/materias/malvada",
+      "permanent": false
+    },
+    {
+      "source": "/css",
+      "destination": "/materias/cansei-de-ser-sexy",
+      "permanent": false
+    },
+    {
+      "source": "/gravacd",
+      "destination": "/materias/cansei-de-ser-sexy",
+      "permanent": false
+    },
+    {
+      "source": "/repertorio",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
+      "source": "/panteranaescola",
+      "destination": "/materias/black-pantera-escola",
+      "permanent": false
+    },
+    {
+      "source": "/janela",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
+      "source": "/killi",
+      "destination": "/materias/killi",
+      "permanent": false
+    },
+    {
+      "source": "/forgottenboys",
+      "destination": "/materias/forgotten-boys",
+      "permanent": false
+    },
+    {
+      "source": "/canivete",
+      "destination": "/materias/forgotten-boys",
+      "permanent": false
+    },
+    {
+      "source": "/bronze",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
+      "source": "/mundo-livre",
+      "destination": "/materias/mundo-livre-sa",
+      "permanent": false
+    },
+    {
+      "source": "/sankara",
+      "destination": "/materias/sankara",
+      "permanent": false
+    },
+    {
+      "source": "/maguerbes",
+      "destination": "/materias/maguerbes",
+      "permanent": false
+    },
+    {
+      "source": "/obrigadovida",
+      "destination": "/materias/maguerbes",
       "permanent": false
     },
     {
@@ -354,6 +479,36 @@
       "permanent": false
     },
     {
+      "source": "/capetassauras",
+      "destination": "/materias/capetassauras",
+      "permanent": false
+    },
+    {
+      "source": "/rugido",
+      "destination": "/materias/capetassauras",
+      "permanent": false
+    },
+    {
+      "source": "/skamoondongos",
+      "destination": "/materias/skamoondongos",
+      "permanent": false
+    },
+    {
+      "source": "/bufalo",
+      "destination": "/materias/skamoondongos",
+      "permanent": false
+    },
+    {
+      "source": "/emoponto",
+      "destination": "/materias/emoponto",
+      "permanent": false
+    },
+    {
+      "source": "/tiragem",
+      "destination": "/materias/emoponto",
+      "permanent": false
+    },
+    {
       "source": "/pense",
       "destination": "/materias/pense-casa-natura",
       "permanent": false
@@ -547,6 +702,16 @@
       "source": "/p/:slug",
       "destination": "/materias/:slug",
       "permanent": true
+    },
+    {
+      "source": "/moicano",
+      "destination": "/materias/tributo-gritando-hc",
+      "permanent": false
+    },
+    {
+      "source": "/regrava",
+      "destination": "/materias/kerplunk-tributo",
+      "permanent": false
     }
   ]
 }

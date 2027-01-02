@@ -49,6 +49,7 @@ def agenda_html():
         pilulas = '<span class="rc-pill top">%s %s</span>' % (dt.strftime('%d'), MESES[dt.month-1][:3]) + ''.join(tags)
         casa = s.get('casa') or 'Local a confirmar'
         ini = ''.join(w[0] for w in [w for w in casa.replace('-', ' ').split() if w.lower() not in ('de','do','da','dos','das','e','o','a')][:2]).upper() if s.get('casa') else '?'
+        if ini == 'CU': ini = casa.replace('-', ' ').split()[-1][:2].upper()  # evita sigla que vira palavrão
         alvo = s.get('ingresso') or s['fonte']
         pe = ('<a class="rc-pe" href="%s" target="_blank" rel="noopener" aria-label="%s"><span class="rc-av" aria-hidden="true">%s</span>'
               '<span class="rc-quem"><b>%s</b><small>%s</small></span><span class="rc-seta" aria-hidden="true">→</span></a>'
