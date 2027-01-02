@@ -113,7 +113,7 @@
      "botoes": []
     },
     "SP": {
-     "nota": "São 29 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), 74 Club (Santo André), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "nota": "São 29 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), Cine Joia (Liberdade), 74 Club (Santo André) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
      "botoes": []
     }
    }
@@ -4641,7 +4641,7 @@
   {
    "id": "74-club",
    "nome": "74 Club",
-   "tag": "Top 5",
+   "tag": "Top 6",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -4697,7 +4697,7 @@
   {
    "id": "asteroid",
    "nome": "Asteroid",
-   "tag": "Top 6",
+   "tag": "",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -5100,22 +5100,30 @@
   {
    "id": "cine-joia",
    "nome": "Cine Joia",
-   "tag": "",
+   "tag": "Top 5",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
    "cidade": "São Paulo",
    "local": "São Paulo · Praça Carlos Gomes, 82, Liberdade",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-sp-cine-joia.jpg",
+    "alt": "Close de baixista do Supercombo tocando no palco do Cine Joia, sob luz vermelha",
+    "w": "836",
+    "h": "650",
+    "legenda": "Supercombo no Cine Joia, em 2026. Foto: @mondelsole",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Antigo cinema na Liberdade. Em 2027, recebe Gang of Four em março e Toy Dolls, com Cólera, em setembro."
+    "Abriu em 1952 para exibir filmes japoneses, na Liberdade. Fechou nos anos 80 e voltou em 2011, como casa de shows. O prédio é tombado pela Prefeitura.",
+    "Em 2027, recebe Gang of Four em março e Toy Dolls, com Cólera, em setembro."
    ],
    "instagram": {
     "handle": "@cine_joia",
     "url": "https://www.instagram.com/cine_joia/"
    },
    "extra": [],
-   "fonte": "Fastix; Blog n’ Roll; perfil da casa"
+   "fonte": "ABC do ABC; IstoÉ Dinheiro (tombamento); Fastix; Blog n’ Roll; perfil da casa"
   },
   {
    "id": "picles",
