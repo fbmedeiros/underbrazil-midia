@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2027-01-02",
  "ufs_regiao": {
   "AC": "Norte",
   "AP": "Norte",
@@ -31,7 +31,7 @@
  },
  "regioes": {
   "Nordeste": {
-   "nota": "Última atualização: 29 de dezembro de 2026. O mapa cresce com vocês: na parte 1 recebemos 301 comentários, e as casas mais cobradas viraram a <strong>Parte 2 · Vocês pediram</strong> (marcadas com a etiqueta \"Parte 2\"). Entraram Rex Jazz Bar (Maceió) e Metal Beer (Caruaru). No carrossel da parte 2, seis casas ganharam destaque: Darkside (Recife), Backstage (Natal), Rex Jazz Bar (Maceió), Caravela Cultural (João Pessoa), Freedom Discos (Aracaju) e Bueiro do Rock (Teresina).",
+   "nota": "Última atualização: 2 de janeiro de 2027. O mapa cresce com vocês: na parte 1 recebemos 301 comentários, e as casas mais cobradas viraram a <strong>Parte 2 · Vocês pediram</strong> (marcadas com a etiqueta \"Parte 2\"). Entraram Rex Jazz Bar (Maceió) e Metal Beer (Caruaru). No carrossel da parte 2, seis casas ganharam destaque: Darkside (Recife), Backstage (Natal), Rex Jazz Bar (Maceió), Caravela Cultural (João Pessoa), Freedom Discos (Aracaju) e Bueiro do Rock (Teresina). A Bahia agora tem 16 palcos abertos em 7 cidades, de Salvador a Vitória da Conquista.",
    "botoes": [
     {
      "txt": "Ver a parte 2 no Instagram",
@@ -43,7 +43,13 @@
      "url": "https://www.instagram.com/p/DggLfdMj8-y/",
      "escuro": false
     }
-   ]
+   ],
+   "estados": {
+    "BA": {
+     "nota": "São 16 palcos em 7 cidades, do litoral ao sertão. Para começar: Casa 141, Brothers of Metal e Quadra's Bar (Salvador), Área 75 (Serrinha), Casa Noise (Feira de Santana) e Toca do Carcará (Vitória da Conquista). Bandas baianas com mulheres para ouvir: Cobra de Coleira, de Salvador, e Autolesão, de Vitória da Conquista. Itabuna, Juazeiro e Barreiras ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "botoes": []
+    }
+   }
   },
   "Sul": {
    "nota": "Última atualização: 30 de dezembro de 2026. O Sul começou por Santa Catarina (Célula, Desgosto, Hangar 7, Meteoro e Ahoy!) e agora tem o Rio Grande do Sul: Opinião e Caos (Porto Alegre), Trilha Hub Cultural (Sapucaia do Sul), Rocket Club (São Leopoldo), São Patrício (Caxias do Sul) e Gárgula (Santa Maria). O Paraná é o terceiro estado: 92 Graus e Jokers Pub (Curitiba), Tribo's Bar (Maringá), Cativeiro (Londrina) e Capivara's (Ponta Grossa). Bandas com mulheres da cena catarinense para ouvir: Bubônica e Cacofonia (Joinville), Dirty Grills, Inpurge e Cruciate (Florianópolis) e Pressure Gain (Blumenau). Da cena gaúcha: Asterisma (Porto Alegre), com Sofia Tonolli na bateria e na voz. Da cena paranaense: Capetassauras (Curitiba) e Catïça (Londrina).",
@@ -606,54 +612,69 @@
   },
   {
    "id": "hora-do-rock-quadras-bar",
-   "nome": "Hora do Rock / Quadras Bar",
-   "tag": "Top 5",
+   "nome": "Quadra's Bar / A Hora do Rock",
+   "tag": "Top 4",
    "status": "aberta",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Quadra de São Caetano",
    "foto": {
-    "src": "/assets/img/mapa-hora-do-rock-quadras-bar.jpg",
-    "alt": "Divinora, cofundadora do Hora do Rock",
-    "w": "1050",
-    "h": "700",
-    "legenda": "Divinora, cofundadora do Hora do Rock. Foto: divulgação",
-    "pos": "50% 30%"
+    "src": "/assets/img/mapa-quadras-bar.jpg",
+    "alt": "Público na calçada do Quadra's Bar durante show, em São Caetano",
+    "w": "1000",
+    "h": "625",
+    "legenda": "A Hora do Rock no Quadra's Bar, 2026. Foto: reprodução / A Hora do Rock",
+    "pos": "50% 50%"
    },
    "texto": [
-    "Coletivo das bandas Divinora, The Zero e Vernal na periferia de Salvador. Entrada: pague quanto puder."
+    "Bar de bairro que virou palco do coletivo A Hora do Rock, das bandas Divinora, The Zero e Vernal. Entrada: pague quanto puder.",
+    "Foram 19 bandas e projetos autorais em 2026, e a última edição do ano teve dez horas de show."
    ],
-   "instagram": null,
+   "instagram": {
+    "handle": "@quadrasbar",
+    "url": "https://www.instagram.com/quadrasbar/"
+   },
    "extra": [],
-   "fonte": "A Tarde (02/09/2026 e 25/09/2026)"
+   "fonte": "A Tarde (02/09, 25/09 e 08/12/2026); perfil do coletivo, @ahoradorock.oficial"
   },
   {
    "id": "brothers-of-metal",
    "nome": "Brothers of Metal",
-   "tag": "",
+   "tag": "Top 3",
    "status": "aberta",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Salvador",
-   "local": "Salvador · Rua Jornalista Marcos Vita, 999, Cajazeiras X",
-   "foto": null,
+   "local": "Salvador · Rua Jornalista Marcos Vita, 999, sala 01, Cajazeiras X",
+   "foto": {
+    "src": "/assets/img/mapa-brothers-of-metal.jpg",
+    "alt": "Vocalista da Necröth canta ao lado de guitarrista no palco do Brothers of Metal",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Necröth no Brothers of Metal, em 11 de dezembro de 2026. Foto: reprodução / Necröth",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Casa de periferia, aberta por volta de 2021, que acolhe o público LGBTQIAPN+. Fundada por Tonzinho."
+    "Casa de periferia que acolhe o público LGBTQIAPN+ e abre espaço de ensaio para as bandas. O dono é Tonzinho, baterista da drag Midorii Kido.",
+    "Em dezembro de 2026, recebeu o festival Boqueirão, que chegou à capital pela primeira vez."
    ],
-   "instagram": null,
+   "instagram": {
+    "handle": "@brothersofmetalbeerlive",
+    "url": "https://www.instagram.com/brothersofmetalbeerlive/"
+   },
    "extra": [],
-   "fonte": "A Tarde (07/07/2024 e 10/07/2026)"
+   "fonte": "A Tarde (07/07/2024 e 10/07/2026); perfil da casa (dezembro de 2026)"
   },
   {
    "id": "discodelia",
    "nome": "Discodelia",
    "tag": "",
-   "status": "aberta",
+   "status": "fechou",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Salvador",
-   "local": "Salvador · Rua do Meio, Rio Vermelho",
+   "local": "Salvador · Rua do Meio, 141, Rio Vermelho, 2025 a 2026",
    "foto": {
     "src": "/assets/img/mapa-discodelia.jpg",
     "alt": "Banda tocando no meio do público no Discodelia",
@@ -663,48 +684,59 @@
     "pos": "50% 50%"
    },
    "texto": [
-    "Loja de vinil e pub com shows de quinta a domingo."
+    "Pub com shows e loja de vinil. O endereço virou a Casa 141 em maio de 2026. A loja de discos continua, no Shopping Colonial."
    ],
-   "instagram": null,
+   "instagram": {
+    "handle": "@discodelia_",
+    "url": "https://www.instagram.com/discodelia_/"
+   },
    "extra": [],
-   "fonte": "Correio (30/03/2025)"
+   "fonte": "Correio (30/03/2025); perfil da loja (2026)"
   },
   {
    "id": "141",
    "nome": "Casa 141",
-   "tag": "",
+   "tag": "Top 1",
    "status": "aberta",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Rua do Meio, 141, Rio Vermelho",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-casa-141.jpg",
+    "alt": "Público com os braços para cima posa na Casa 141",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Noite da NHL Produções na Casa 141, em 19 de novembro de 2026. Foto: Breno Salões",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Recebeu o Conchudas Fest II em julho de 2026."
+    "Já foi Blá Blá Blá e Discodelia Pub. Desde maio de 2026 é Casa 141: três nomes em menos de dois anos, no mesmo endereço, e o rock ficou.",
+    "Em outubro de 2026, o Conchudas Fest pôs no palco Las Fokin Biches, do México, Giovanna Moraes e Cobra de Coleira."
    ],
    "instagram": {
     "handle": "@casa141.ruadomeio",
     "url": "https://www.instagram.com/casa141.ruadomeio/"
    },
    "extra": [],
-   "fonte": "A Tarde (10/07/2026)"
+   "fonte": "El Cabong (2025); A Tarde (10/07/2026); perfil da casa (outubro a dezembro de 2026)"
   },
   {
    "id": "taverna-estudio-bar",
    "nome": "Taverna Estúdio Bar",
    "tag": "",
-   "status": "aberta",
+   "status": "fila",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Salvador",
    "local": "Salvador · Rua Campinas de Brotas, 96",
    "foto": null,
    "texto": [
-    "Shows autorais e tributos."
+    "Shows autorais e tributos. Em dezembro de 2026, a casa anunciou uma pausa nos shows. Voltou? Conta para a gente."
    ],
    "instagram": null,
    "extra": [],
-   "fonte": "A Tarde (10/07/2026)"
+   "fonte": "A Tarde (10/07/2026); post de 14/12/2026"
   },
   {
    "id": "popfuzz-pub",
@@ -1634,22 +1666,277 @@
   {
    "id": "noise",
    "nome": "Casa Noise",
-   "tag": "",
+   "tag": "Top 5",
    "status": "aberta",
    "uf": "BA",
    "regiao": "Nordeste",
    "cidade": "Feira de Santana",
    "local": "Feira de Santana · Rua Domingos Barbosa de Araújo, 900, Ponto Central",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-casa-noise.jpg",
+    "alt": "Guitarrista no palco da Casa Noise, em Feira de Santana",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Show na Casa Noise em 2026. Imagem: Tokyo Videomaker",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Palco do interior baiano. Em 15 de janeiro de 2027 recebe três bandas do metal do estado: Erasy, que lança o disco Unbound, Malefactor e GaiaBeta. A agenda também tem samba, festas e tributo."
+    "A turma do festival Feira Noise abriu a casa em março de 2022. Cabem 500 pessoas, e o Black Pantera já tocou lá.",
+    "Em 15 de janeiro de 2027 recebe três bandas do metal do estado: Erasy, que lança o disco Unbound, Malefactor e GaiaBeta. A agenda também tem samba, festas e tributo."
    ],
    "instagram": {
     "handle": "@casanoisefsa",
     "url": "https://www.instagram.com/casanoisefsa/"
    },
    "extra": [],
-   "fonte": "Perfil da casa no Instagram (dez/2026); indicação nos comentários do Mapa"
+   "fonte": "El Cabong (06/09/2022); perfil da casa (dezembro de 2026); indicação nos comentários do Mapa"
+  },
+  {
+   "id": "area-75",
+   "nome": "Área 75",
+   "tag": "Top 2",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Serrinha",
+   "local": "Serrinha · Av. Getúlio Vargas, 1447, Estação",
+   "foto": {
+    "src": "/assets/img/mapa-area-75.jpg",
+    "alt": "Banda toca atrás dos galhos da árvore que fica na frente do palco do Área 75",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Último Rock do Ano, em 19 de dezembro de 2026. Imagem: reprodução / Área 75",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Uma árvore cresce bem na frente do palco, e o show acontece atrás dela.",
+    "A casa abriu em maio de 2026, anunciada como o primeiro bar de rock de Serrinha. Em novembro, recebeu o death metal do Escarnium."
+   ],
+   "instagram": {
+    "handle": "@area75rockbeerpub",
+    "url": "https://www.instagram.com/area75rockbeerpub/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (maio a dezembro de 2026)"
+  },
+  {
+   "id": "toca-do-carcara",
+   "nome": "Toca do Carcará",
+   "tag": "Top 6",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Vitória da Conquista",
+   "local": "Vitória da Conquista · Av. Jesiel Norberto, 1010A, Candeias",
+   "foto": {
+    "src": "/assets/img/mapa-toca-do-carcara.jpg",
+    "alt": "Maurício, da Mórficos, de jaqueta de couro e óculos, na Toca do Carcará",
+    "w": "1000",
+    "h": "625",
+    "legenda": "Maurício, da Mórficos, na Toca do Carcará. Foto: Ádson Ramallho",
+    "pos": "50% 50%"
+   },
+   "texto": [
+    "Casa cultural, pub e estúdio de tatuagem no mesmo lugar.",
+    "Foi ali que o músico e produtor Maurício criou o Rock in Toca. Na escalação de estreia: Outra Conduta, Preá e DJ ARQ-X."
+   ],
+   "instagram": {
+    "handle": "@tocadocarcara.studio",
+    "url": "https://www.instagram.com/tocadocarcara.studio/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa (2026)"
+  },
+  {
+   "id": "coro-comeu",
+   "nome": "Côro Comeu",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua do Couro, Barroquinha",
+   "foto": null,
+   "texto": [
+    "Palco da música independente no centro. Esgotou com o Tangolo Mangos."
+   ],
+   "instagram": {
+    "handle": "@coro.comeu",
+    "url": "https://www.instagram.com/coro.comeu/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "sesi-casa-branca",
+   "nome": "SESI Casa Branca",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Caminho de Areia, Cidade Baixa",
+   "foto": null,
+   "texto": [
+    "Teatro que já recebeu o Grito Rock e o Abismo Metal Fest."
+   ],
+   "instagram": {
+    "handle": "@sesicasabranca",
+    "url": "https://www.instagram.com/sesicasabranca/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "astro-bar",
+   "nome": "Astro Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua das Angélicas, Pituba",
+   "foto": null,
+   "texto": [
+    "Palco do Astro Rock Bahia."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Agenda do Astro Rock Bahia (2026)"
+  },
+  {
+   "id": "green-house",
+   "nome": "Green House",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua Conselheiro Pedro Luiz, 369, Rio Vermelho",
+   "foto": null,
+   "texto": [
+    "Recebeu o death metal do Escarnium em 2026."
+   ],
+   "instagram": {
+    "handle": "@greenhouse.salvador",
+    "url": "https://www.instagram.com/greenhouse.salvador/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "30-segundos",
+   "nome": "30 Segundos",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua Ilhéus, 21, Rio Vermelho",
+   "foto": null,
+   "texto": [
+    "A agenda tem bastante cover, mas abre para o autoral: o Pense já tocou lá."
+   ],
+   "instagram": {
+    "handle": "@30segundosbar",
+    "url": "https://www.instagram.com/30segundosbar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "area-51",
+   "nome": "Área 51 Studio Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Travessa Basílio de Magalhães, 90, Rio Vermelho",
+   "foto": null,
+   "texto": [
+    "Clássicos do rock ao vivo."
+   ],
+   "instagram": {
+    "handle": "@area51studiobar",
+    "url": "https://www.instagram.com/area51studiobar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "casa-da-felicidade",
+   "nome": "Casa da Felicidade",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Salvador",
+   "local": "Salvador · Rua da Paciência, s/n, Rio Vermelho",
+   "foto": null,
+   "texto": [
+    "Vai de DJ a metal: a Obscura já passou por lá."
+   ],
+   "instagram": {
+    "handle": "@casadafelicidaderv",
+    "url": "https://www.instagram.com/casadafelicidaderv/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "espaco-tempo",
+   "nome": "Espaço Tempo Stúdio Bar",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Simões Filho",
+   "local": "Simões Filho · 2ª Travessa Belarmino Ribeiro, 41, Pitanguinha",
+   "foto": null,
+   "texto": [
+    "Recebeu o Manger Cadavre?."
+   ],
+   "instagram": {
+    "handle": "@espacotempostudiobar",
+    "url": "https://www.instagram.com/espacotempostudiobar/"
+   },
+   "extra": [],
+   "fonte": "Perfil da casa no Instagram (2026)"
+  },
+  {
+   "id": "pub-599",
+   "nome": "Pub 599",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Dias d'Ávila",
+   "local": "Dias d'Ávila · Travessa Hortência Sá, 599, Genaro",
+   "foto": null,
+   "texto": [
+    "Teve Demo Tape e MAEV em novembro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Divulgação dos shows (novembro de 2026)"
+  },
+  {
+   "id": "a-toca-do-raul",
+   "nome": "A Toca do Raul",
+   "tag": "",
+   "status": "aberta",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "cidade": "Jequié",
+   "local": "Jequié · Rua Dois de Julho, 352, Centro",
+   "foto": null,
+   "texto": [
+    "O Outra Conduta tocou na casa em 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Solutudo (endereço); perfil do Outra Conduta (2026)"
   },
   {
    "id": "anarchy-pub",
