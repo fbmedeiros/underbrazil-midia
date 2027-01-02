@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/credencial",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
+      "source": "/egokilltalent",
+      "destination": "/materias/ego-kill-talent",
+      "permanent": false
+    },
+    {
       "source": "/confete",
       "destination": "/materias/bloco-77",
       "permanent": false
