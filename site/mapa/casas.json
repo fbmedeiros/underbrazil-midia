@@ -118,7 +118,7 @@
      "botoes": []
     },
     "SP": {
-     "nota": "São 29 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), Cine Joia (Liberdade), 74 Club (Santo André) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "nota": "São 30 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), Cine Joia (Liberdade), 74 Club (Santo André) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
      "botoes": [
       {
        "txt": "Ver no Instagram",
@@ -5209,6 +5209,27 @@
    "instagram": null,
    "extra": [],
    "fonte": "Perfil da Magarude; Songkick"
+  },
+  {
+   "id": "madame",
+   "nome": "Madame",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Conselheiro Ramalho, 873, Bela Vista",
+   "foto": null,
+   "texto": [
+    "Porão do pós-punk e do gótico na Bela Vista. O endereço foi do Madame Satã, aberto em 1983, e voltou como Madame em 2012.",
+    "No Carnaval de 2027, em 6 de fevereiro, recebe The March Violets, Bragolin e Carrellee. Casa indicada nos comentários do mapa."
+   ],
+   "instagram": {
+    "handle": "@madameclub",
+    "url": "https://www.instagram.com/madameclub/"
+   },
+   "extra": [],
+   "fonte": "BaresSP; perfil da casa"
   },
   {
    "id": "nomades-beer-garden",
