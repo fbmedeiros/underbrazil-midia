@@ -281,7 +281,7 @@ def casa(c, cc, cs):
     viz = [x for x in cc if x is not c and x['status'] == 'aberta'] or [x for x in cs if x is not c and x['status'] == 'aberta']
     viz = sorted(viz, key=ORDEM_TAG)[:3]
     mais = ('<section class="dir-sec"><div class="dir-sec-cab"><h2>Mais casas %s</h2><a class="link" href="%s">Ver todas</a></div><div class="dir-grade">%s</div></section>'
-            % (('em ' + e(c['cidade'])) if any(x['cidade'] == c['cidade'] for x in viz) else ('em ' + nome), url_cid(u, c['cidade']) if any(x['cidade'] == c['cidade'] for x in viz) else url_uf(u),
+            % (('em ' + e(c['cidade'])) if any(x['cidade'] == c['cidade'] for x in viz) else em_uf(u), url_cid(u, c['cidade']) if any(x['cidade'] == c['cidade'] for x in viz) else url_uf(u),
                ''.join(card(x, 'cidade') for x in viz))) if viz else ''
     corpo = ('<div class="casa-grade"><article class="casa-art">%s<div class="casa-txt">%s%s%s</div></article>%s</div>%s'
              % (foto_tag(c, 'casa-foto', False), texto, extra, fonte, aside, mais))
