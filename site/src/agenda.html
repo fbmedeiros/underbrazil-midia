@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda de shows de rock underground · UnderBrazil</title>
+<meta name="description" content="Agenda de shows de punk, hardcore e rock underground no Brasil, com filtro por estado e cidade. Todo show com fonte e link de ingresso.">
+<meta property="og:title" content="Agenda de shows · UnderBrazil">
+<meta property="og:description" content="Os próximos shows de punk, hardcore e rock underground no Brasil, estado por estado.">
+<meta property="og:image" content="/assets/img/og-underbrazil.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="pg-agenda">
+<!--TOPO-->
+
+<header class="dir-topo"><div class="wrap">
+<p class="dir-serie">Shows de rock pelo Brasil</p>
+<h1 class="titulo">Agenda</h1>
+<p class="dir-lede">Os próximos shows de punk, hardcore e rock underground no Brasil. Só rock, com fonte em todo show. Antes de ir, confira no perfil da casa ou da banda.</p>
+<ul class="dir-num"><li><span id="ag-n"><!--AGENDA-N--></span> shows</li><li><a href="/mapa">Ver as casas no Mapa do Rock</a></li></ul>
+<p class="dir-atual">Atualizada em <!--AGENDA-DATA--> · Os shows que já passaram saem sozinhos</p>
+</div></header>
+<div class="dir-barra"><div class="wrap">
+  <div class="dir-filtros ag-filtros" id="filtros">
+    <label class="dir-f"><span>Estado</span><select id="ag-uf"><!--AGENDA-UF--></select></label>
+    <label class="dir-f"><span>Cidade</span><select id="ag-cidade"><option value="">Todas as cidades</option></select></label>
+    <div class="dir-f ag-chips"><span>Destaques</span><div><button type="button" class="ag-chip" id="ag-mulheres" aria-pressed="false">Com mulheres no line-up</button><button type="button" class="ag-chip" id="ag-eixo" aria-pressed="false">Fora do eixo Rio-SP</button></div></div>
+  </div>
+</div></div>
+<main class="wrap dir agenda-pag">
+  <div class="ag-vazio" hidden><p>Nenhum show com esse filtro por enquanto. Sabe de algum? Manda no Direct do <a href="https://www.instagram.com/underbrazil.com.br/" target="_blank" rel="noopener">@underbrazil.com.br</a>.</p></div>
+  <div class="agenda">
+<!--AGENDA-->
+  </div>
+</main>
+<section class="fechamento">
+  <h2>Seu show não tá aqui?</h2>
+  <p>Manda o cartaz, a data, a cidade e o link do ingresso no Direct do @underbrazil.com.br. Entra show de rock (punk, hardcore, metal, rock alternativo), de banda pequena ou grande, de qualquer canto do Brasil.</p>
+  <a class="btn escuro" href="https://ig.me/m/underbrazil.com.br" target="_blank" rel="noopener">Mandar pelo Direct</a>
+</section>
+
+<!--RODAPE-->
+</body>
+</html>
