@@ -87,9 +87,14 @@
    "nota": "Última atualização: 29 de dezembro de 2026. No Rio de Janeiro: Garage Grindhouse e Heavy Beer Bar (Rua Ceará, Praça da Bandeira), Audio Rebel (Botafogo), Calabouço Rock Bar (Vila Isabel) e La Esquina (Lapa), além de palcos em Niterói, na Baixada, em Maricá e na serra. Bandas com mulheres da cena carioca para ouvir: Witch Sisters, Venuz, Fake Honey e Trash No Star, do palco Rock Girls do Dia do Rock, Korja e Perereca do Brejo, da Pink Punk Party das Undergirls. E o Roque Pense!, festival feminista que põe mulheres no palco do rock carioca. Em Minas Gerais, 17 casas em 10 cidades: Garajão (Ipatinga), A Obra e Caverna Rock Pub (Belo Horizonte), Laboratório 96 (Uberaba) e Cultural Bar (Juiz de Fora), além de palcos em Betim, Uberlândia, Sete Lagoas, Coronel Fabriciano, Conselheiro Lafaiete e Montes Claros. Bandas mineiras com mulheres para ouvir: Celulites, Bertha Lutz, Instance e Miêta. Poços de Caldas, Varginha e Governador Valadares ainda estão sem casa no mapa: conhece alguma? Manda para a gente. No Espírito Santo, 12 casas em 8 cidades, do mar à serra: Correria, Oldskull, Casa da Gruta, Drakkar, Red Rock e Planet Rock abrem a lista. Em São Paulo, 22 casas em 13 cidades: Hangar 110 e Veganaassoo (capital), 74 Club (Santo André), Mucha Breja (Santos), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos) abrem a lista.",
    "botoes": [
     {
+     "txt": "Ver São Paulo no Instagram",
+     "url": "https://www.instagram.com/p/DhshBwPm1lW/",
+     "escuro": true
+    },
+    {
      "txt": "Ver Minas Gerais no Instagram",
      "url": "https://www.instagram.com/p/DhYS1pdCGYx/",
-     "escuro": true
+     "escuro": false
     },
     {
      "txt": "Ver o Rio de Janeiro no Instagram",
@@ -114,7 +119,13 @@
     },
     "SP": {
      "nota": "São 29 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), Cine Joia (Liberdade), 74 Club (Santo André) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
-     "botoes": []
+     "botoes": [
+      {
+       "txt": "Ver no Instagram",
+       "url": "https://www.instagram.com/p/DhshBwPm1lW/",
+       "escuro": true
+      }
+     ]
     }
    }
   },
