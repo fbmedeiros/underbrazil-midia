@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/arpoador",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
+      "source": "/menoresatos",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
       "source": "/credencial",
       "destination": "/materias/ego-kill-talent",
       "permanent": false
