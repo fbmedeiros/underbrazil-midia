@@ -14,6 +14,16 @@
       "permanent": false
     },
     {
+      "source": "/walkman",
+      "destination": "/materias/dead-nomads",
+      "permanent": false
+    },
+    {
+      "source": "/deadnomads",
+      "destination": "/materias/dead-nomads",
+      "permanent": false
+    },
+    {
       "source": "/confete",
       "destination": "/materias/bloco-77",
       "permanent": false
