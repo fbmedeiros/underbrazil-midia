@@ -107,7 +107,7 @@
      "botoes": []
     },
     "SP": {
-     "nota": "São 22 casas em 13 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), 74 Club (Santo André), Mucha Breja (Santos), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Piracicaba, Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
+     "nota": "São 29 casas em 14 cidades, da zona leste da capital a Ribeirão Preto. Para começar: Hangar 110 (Bom Retiro), Veganaassoo (Ermelino Matarazzo), Jai Club (Vila Mariana), FFFront (Sumarezinho), 74 Club (Santo André), Asteroid (Sorocaba) e Hocus Pocus (São José dos Campos). Bandas do estado com mulheres para ouvir: Jonabug, de Marília, The Mönic, da capital, e Eskröta, de Rio Claro. Marília e Presidente Prudente ainda estão sem casa no mapa: conhece alguma? Manda para a gente.",
      "botoes": []
     }
    }
@@ -4354,7 +4354,7 @@
   {
    "id": "74-club",
    "nome": "74 Club",
-   "tag": "Top 3",
+   "tag": "Top 5",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -4382,7 +4382,7 @@
   {
    "id": "mucha-breja",
    "nome": "Mucha Breja",
-   "tag": "Top 4",
+   "tag": "",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -4410,7 +4410,7 @@
   {
    "id": "asteroid",
    "nome": "Asteroid",
-   "tag": "Top 5",
+   "tag": "Top 6",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -4438,7 +4438,7 @@
   {
    "id": "hocus-pocus",
    "nome": "Hocus Pocus",
-   "tag": "Top 6",
+   "tag": "Top 7",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
@@ -4526,22 +4526,30 @@
   {
    "id": "fffront",
    "nome": "FFFront",
-   "tag": "",
+   "tag": "Top 4",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
    "cidade": "São Paulo",
    "local": "São Paulo · R. Purpurina, 199, Sumarezinho",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-sp-fffront.jpg",
+    "alt": "Hurtmold tocando no FFFront, em foto em preto e branco",
+    "w": "1000",
+    "h": "667",
+    "legenda": "Hurtmold no FFFront, em dezembro de 2026. Foto: Caio / @caiosus80",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Do Hurtmold ao sludge, a programação é de música independente."
+    "O duo Test, de grind, chama o bar de “uma das nossas casas”. O Hurtmold tocou lá em dezembro de 2026.",
+    "Em 21 de janeiro de 2027, tem o sludge da Morto, de Minas."
    ],
    "instagram": {
     "handle": "@seufffront",
     "url": "https://www.instagram.com/seufffront/"
    },
    "extra": [],
-   "fonte": "Perfil da casa"
+   "fonte": "Site do Test (janeiro de 2026); perfil da casa"
   },
   {
    "id": "a-porta-maldita",
@@ -4566,22 +4574,30 @@
   {
    "id": "jai-club",
    "nome": "Jai Club",
-   "tag": "",
+   "tag": "Top 3",
    "status": "aberta",
    "uf": "SP",
    "regiao": "Sudeste",
    "cidade": "São Paulo",
    "local": "São Paulo · R. Vergueiro, 2676, Vila Mariana",
-   "foto": null,
+   "foto": {
+    "src": "/assets/img/mapa-sp-jai-club.jpg",
+    "alt": "Maestrick no palco da Jai Club, com o letreiro da casa ao fundo",
+    "w": "1000",
+    "h": "749",
+    "legenda": "Maestrick na Jai Club, em 19 de abril de 2026. Foto: Alexandre Veronesi",
+    "pos": "50% 50%"
+   },
    "texto": [
-    "Recebe o Evergreen Terrace em 30 de janeiro de 2027."
+    "Os punks italianos do Los Fastidios dizem que é a casa favorita deles em São Paulo. Em abril de 2026, tocaram com os ingressos esgotados.",
+    "Em 30 de janeiro de 2027, é a vez do Evergreen Terrace."
    ],
    "instagram": {
     "handle": "@jaiclub",
     "url": "https://www.instagram.com/jaiclub/"
    },
    "extra": [],
-   "fonte": "Perfil da casa"
+   "fonte": "Raro Zine (Los Fastidios, abril de 2026); SoundQuest; perfil da casa"
   },
   {
    "id": "sweet-mogi",
@@ -4773,6 +4789,140 @@
    },
    "extra": [],
    "fonte": "Perfil da casa"
+  },
+  {
+   "id": "red-star-studios",
+   "nome": "Red Star Studios",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Teodoro Sampaio, 512, Pinheiros",
+   "foto": null,
+   "texto": [
+    "Estúdio de ensaio e gravação com palco. Em 9 de janeiro de 2027, recebe Necromante, Herege e Descerebration."
+   ],
+   "instagram": {
+    "handle": "@redstar.audio",
+    "url": "https://www.instagram.com/redstar.audio/"
+   },
+   "extra": [],
+   "fonte": "Programação no site da casa"
+  },
+  {
+   "id": "cine-joia",
+   "nome": "Cine Joia",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · Praça Carlos Gomes, 82, Liberdade",
+   "foto": null,
+   "texto": [
+    "Antigo cinema na Liberdade. Em 2027, recebe Gang of Four em março e Toy Dolls, com Cólera, em setembro."
+   ],
+   "instagram": {
+    "handle": "@cine_joia",
+    "url": "https://www.instagram.com/cine_joia/"
+   },
+   "extra": [],
+   "fonte": "Fastix; Blog n’ Roll; perfil da casa"
+  },
+  {
+   "id": "picles",
+   "nome": "Picles",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Cardeal Arcoverde, 1838, Pinheiros",
+   "foto": null,
+   "texto": [
+    "Em maio de 2026, recebeu a festa Não Tem Banda com Mina, com The Mönic, Swave e Polly Noise and The Cracks."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Shotgun; Songkick"
+  },
+  {
+   "id": "porta",
+   "nome": "Porta",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Horácio Lane, 95, Pinheiros",
+   "foto": null,
+   "texto": [
+    "Noise, pós-punk e experimental. A Rakta tocou lá em dezembro de 2026."
+   ],
+   "instagram": {
+    "handle": "@_____porta_____",
+    "url": "https://www.instagram.com/_____porta_____/"
+   },
+   "extra": [],
+   "fonte": "Shotgun"
+  },
+  {
+   "id": "casa-algohits",
+   "nome": "Casa AlgoHits",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Patizal, 38, Vila Madalena",
+   "foto": null,
+   "texto": [
+    "Casa do canal AlgoHits, com noites indie e shows de bandas novas."
+   ],
+   "instagram": {
+    "handle": "@algohits",
+    "url": "https://www.instagram.com/algohits/"
+   },
+   "extra": [],
+   "fonte": "Meaple; Sympla; perfil da casa"
+  },
+  {
+   "id": "fabrique",
+   "nome": "Fabrique",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "São Paulo",
+   "local": "São Paulo · R. Barra Funda, Barra Funda",
+   "foto": null,
+   "texto": [
+    "Recebeu o Fishbone, com abertura da Magarude, em 31 de outubro de 2026."
+   ],
+   "instagram": null,
+   "extra": [],
+   "fonte": "Perfil da Magarude; Songkick"
+  },
+  {
+   "id": "nomades-beer-garden",
+   "nome": "Nômades Beer Garden",
+   "tag": "",
+   "status": "aberta",
+   "uf": "SP",
+   "regiao": "Sudeste",
+   "cidade": "Piracicaba",
+   "local": "Piracicaba · Av. Dr. João Conceição, 429, Paulista",
+   "foto": null,
+   "texto": [
+    "Rock bar que recebe o hardcore do interior. Em 30 de janeiro de 2027, tem Stress Concentrado, Joker, Arize, Infortuno e Em Chamas."
+   ],
+   "instagram": {
+    "handle": "@nomadesbeergarden",
+    "url": "https://www.instagram.com/nomadesbeergarden/"
+   },
+   "extra": [],
+   "fonte": "Fastix; perfil da casa"
   },
   {
    "id": "ninho-de-caba",
