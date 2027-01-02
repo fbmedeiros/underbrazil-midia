@@ -4,6 +4,16 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/arpoador",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
+      "source": "/menoresatos",
+      "destination": "/materias/menores-atos",
+      "permanent": false
+    },
+    {
       "source": "/confete",
       "destination": "/materias/bloco-77",
       "permanent": false
